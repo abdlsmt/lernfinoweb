@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gizlilik Politikası — Lernfino</title>
-  <meta name="description" content="Lernfino Gizlilik Politikası: Veri sorumlusu, hukuki dayanaklar ve saklama süreleri, ücretli Google Gemini API, AdMob UMP/ATT, AB AI Act şeffaflığı, KVKK m. 11 ve GDPR hakları." />
+  <meta name="description" content="Lernfino Gizlilik Politikası: Veri sorumlusu, hukuki dayanaklar ve saklama süreleri, ücretli Google Gemini API, Google AdMob / UMP, sosyal özellikler, AB AI Act şeffaflığı, KVKK m. 11 ve GDPR hakları." />
   <meta name="theme-color" content="#181E29" />
 
   <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
@@ -95,7 +95,7 @@
           Lernfino, gizliliğinizi en üst düzeyde korumak üzere 'önce-yerel' (local-first) mimariyle geliştirilmiştir. Verilerinizin sahibi daima sizsiniz.
         </p>
         <div class="legal-meta-row">
-          <span class="legal-meta-pill" data-i18n="meta.privacyUpdated">Son Güncelleme: 27 Kasım 2026</span>
+          <span class="legal-meta-pill" data-i18n="meta.privacyUpdated">Son Güncelleme: 1 Aralık 2026</span>
           <span class="legal-meta-pill" data-i18n="meta.controller">Veri Sorumlusu: Abdulsamet Saygı (Lernfino / Respecode)</span>
           <span class="legal-meta-pill" data-i18n="meta.supportEmail">Destek: support@lernfino.com</span>
         </div>
@@ -172,7 +172,7 @@
                   <td><strong>İsteğe Bağlı Yapay Zekâ Değerlendirmesi</strong><br />Yazma metinleri, konuşma ses kaydı, yazıya döküm (transkript), puan ve geri bildirim</td>
                   <td>Yetişkin (18+) kullanıcının talebi üzerine konuşma ve yazma geri bildirimi üretilmesi</td>
                   <td>Açık rıza (KVKK m. 5/1, GDPR m. 6(1)(a), Apple 5.1.2(i)) ve talep edilen hizmetin sunulması</td>
-                  <td>Ham ses kaydı bellekte işlenir ve değerlendirme sonrası silinir; transkript ve sonuçlar hesap silinene kadar (Google ücretli API kötüye kullanım kayıtları en fazla 55 gün)</td>
+                  <td>Ham ses Lernfino sunucu belleğinde işlenir ve kalıcı ses dosyası olarak saklanmaz; cihazdaki bekleyen ses kayıtları en fazla 7 gün tutulur; transkript ve sonuçlar hesap silinene kadar; Google ücretli API güvenlik/kötüye kullanım kayıtları sınırlı süre saklanır</td>
                 </tr>
                 <tr>
                   <td><strong>Abonelik ve Satın Alma Kayıtları</strong><br />İşlem kimliği, ürün/paket durumu, makbuz doğrulama (ödeme kartı bilgileriniz tarafımızca görülmez ve saklanmaz)</td>
@@ -181,10 +181,28 @@
                   <td>Abonelik/paket süresince ve ilgili mali/vergi ile zamanaşımı mevzuatının öngördüğü süreler boyunca</td>
                 </tr>
                 <tr>
-                  <td><strong>Reklam Verileri (Yalnız Ücretsiz Sürüm)</strong><br />Reklam kimliği (IDFA/AAID), yaklaşık IP tabanlı konum, cihaz bilgisi, reklam etkileşimleri (Google AdMob)</td>
-                  <td>Ücretsiz sürümün sunulması için reklam gösterimi ve ölçümü</td>
-                  <td>Kişiselleştirilmiş reklamlar için açık rıza (KVKK m. 5/1, GDPR m. 6(1)(a), ePrivacy m. 5/3, iOS ATT); rıza yoksa kişiselleştirilmemiş reklam (NPA)</td>
-                  <td>Tercih geri çekilene kadar ve Google AdMob saklama politikaları çerçevesinde</td>
+                  <td><strong>Reklam Verileri (Yalnız Ücretsiz Sürüm)</strong><br />IP adresi ve bundan türetilen yaklaşık konum, cihaz veya uygulama tanımlayıcıları, reklam etkileşimleri ve teknik tanılama bilgileri; Android reklam kimliği (mevcutsa ve geçerli izinler elveriyorsa) (Google AdMob)</td>
+                  <td>Ücretsiz sürümde reklam sunumu, gösterim sıklığını yönetme, ölçüm ve sahtekârlığı önleme</td>
+                  <td>Kişiselleştirme ve mevzuatın gerektirdiği diğer işlemler için rıza (KVKK m. 5/1, GDPR m. 6(1)(a), ePrivacy m. 5/3); izinler elverdiğinde kişiselleştirilmemiş veya sınırlı reklamlar (iOS'ta yalnız kişiselleştirilmemiş reklam, ATT izni istenmez); sahtekârlığı önleme ve zorunlu ölçüm için uygulanabilir olduğu ölçüde meşru menfaat (KVKK m. 5/2-f, GDPR m. 6(1)(f))</td>
+                  <td>Google'ın kendi reklam verileri için uyguladığı saklama kuralları geçerlidir</td>
+                </tr>
+                <tr>
+                  <td><strong>Kullanım İstatistikleri</strong><br />Kurulum, öğrenme, sınav, AI gönderim türü, teklif, satın alma ve reklam olayları, zaman, uygulama sürümü, platform, arayüz dili, genel kategori veya süre ve rastgele kurulum kimliği (ad, hesap kimliği, e-posta, reklam kimliği, cevap/kayıt ve tablo içi IP içermez)</td>
+                  <td>Uygulamayı iyileştirme (yetişkinlik beyanı sonrası; Ayarlar → Gizlilik üzerinden kapatılabilir)</td>
+                  <td>Uygulanabilir olduğu ölçüde meşru menfaat veya mevzuatın gerektirdiği durumlarda açık rıza (KVKK m. 5/2-f, 5/1; GDPR m. 6(1)(f), 6(1)(a))</td>
+                  <td>Alındıktan sonra <strong>180 gün</strong> içinde Frankfurt'taki Supabase veritabanından silinir</td>
+                </tr>
+                <tr>
+                  <td><strong>Sosyal Profil, Arkadaşlar, Haftalık Ligler ve Düellolar</strong><br />Görünen ad, benzersiz @takma ad, yetişkinlik beyanı, davet kodu, arkadaşlık ilişkileri, hazır tepkiler, engeller, ilk geçerli saat dilimi, lig eşleşmesi/puan/deneme kayıtları, düello maç durumu ve sonucu</td>
+                  <td>Talep edilen sosyal özellikleri, arkadaş sıralamalarını, haftalık ligleri ve arkadaş düellolarını sunma</td>
+                  <td>Sözleşmenin ifası (KVKK m. 5/2-c, GDPR m. 6(1)(b), koşulları oluştuğunda)</td>
+                  <td>Hesap silinene kadar (haftalık lig denemeleri başlangıcından iki günden fazla zaman geçince bakım çalışmasında silinir; hesap silmede lig tercihi, üyelik, puan ve denemeler silinir)</td>
+                </tr>
+                <tr>
+                  <td><strong>Sosyal Bildirim ve Moderasyon Kayıtları</strong><br />Bildirim nedeni, tarih, inceleme durumu, ilgili hesap referansları ve bildirilen kişinin o andaki @takma adı ile görünen adı</td>
+                  <td>Şikâyetleri inceleme ve kötüye kullanımı önleme</td>
+                  <td>Meşru menfaat (KVKK m. 5/2-f, GDPR m. 6(1)(f))</td>
+                  <td>Hesap silinince hesap bağlantısı kaldırılır; bildirilen ad bilgileri ve moderasyon kaydı için otomatik silme süresi uygulanmadığından süresiz kalabilir</td>
                 </tr>
                 <tr>
                   <td><strong>Çökme ve Hata Raporları</strong><br />Uygulama/OS sürümü, parametresiz ekran yolu, hata türü, mesajı ve maskelenmiş teknik iz (en fazla 4 KB), arayüz dili, zaman, rastgele kurulum kimliği</td>
@@ -221,7 +239,7 @@
           </div>
 
           <p>
-            <strong>Hata raporları (takma adlandırılmış teknik veriler).</strong> Uygulama çökerse veya beklenmedik bir hata alırsa, sorunu çözebilmemiz için kısa bir teknik rapor gönderebilir. Rapor yalnızca uygulama sürümünü, platformu (Android, iOS veya web), işletim sistemi sürümünü, parametresiz ekran yolunu, hata türünü/mesajını ve en fazla 4 KB'lık teknik izi (e-posta adresleri, uzun sayılar ve belirteç benzeri diziler maskelenir), arayüz dilinizi, zamanı ve rastgele üretilmiş bir kurulum kimliğini (<code>install_id</code>) içerir. Kurulum kimliği hesabınızla ilişkilendirilmez ve IP adresi saklanmaz; ancak teknik kayıtlar cihaz veya kurulumla dolaylı olarak ilişkilendirilebileceğinden takma adlandırılmış kişisel veri korumasına tabi tutulur. Aynı hata 24 saatte en çok 1 kez, günde en çok 20 rapor gönderilir ve <strong>90 gün</strong> sonra otomatik silinir. Kullanım istatistiği toplanmaz. Raporlamayı istediğiniz zaman <strong>Ayarlar → Gizlilik → "Hata raporlarını gönder"</strong> bölümünden kapatabilirsiniz.
+            <strong>Hata raporları (takma adlandırılmış teknik veriler).</strong> Uygulama çökerse veya beklenmedik bir hata alırsa, sorunu çözebilmemiz için kısa bir teknik rapor gönderebilir. Rapor yalnızca uygulama sürümünü, platformu (Android, iOS veya web), işletim sistemi sürümünü, parametresiz ekran yolunu, hata türünü/mesajını ve en fazla 4 KB'lık teknik izi (e-posta adresleri, uzun sayılar ve belirteç benzeri diziler maskelenir), arayüz dilinizi, zamanı ve rastgele üretilmiş bir kurulum kimliğini (<code>install_id</code>) içerir. Kurulum kimliği hesabınızla ilişkilendirilmez ve IP adresi saklanmaz; ancak teknik kayıtlar cihaz veya kurulumla dolaylı olarak ilişkilendirilebileceğinden takma adlandırılmış kişisel veri korumasına tabi tutulur. Aynı hata 24 saatte en çok 1 kez, günde en çok 20 rapor gönderilir ve <strong>90 gün</strong> sonra otomatik silinir. Raporlamayı istediğiniz zaman <strong>Ayarlar → Gizlilik → "Hata raporlarını gönder"</strong> bölümünden kapatabilirsiniz.
           </p>
 
           <p>
@@ -231,28 +249,44 @@
             <strong>Yapay zekâ geri bildirimini bildirme.</strong> Geri bildirime ilişkin gönderilen alanlar yalnızca sonuç kimliği, görev kimliği ve seçtiğiniz sebeptir. Bildirime standart teknik üstveriler eşlik eder ve aynı 180 günlük saklama süresi uygulanır.
           </p>
           <p>
+            <strong>Kullanım istatistikleri.</strong> Lernfino; uygulamayı iyileştirmek için kurulum ve öğrenme adımlarının tamamlanması, sınavların bitirilmesi, AI değerlendirmesi gönderim türü, ön planda geçirilen süre, teklif ve satın alma adımları, plan türü, reklam gösterimi veya ödülü, reklamın yüklenememesi ve 1. ile 7. gün geri dönüşü gibi olayları sayar. Olay, zaman, uygulama sürümü, platform, arayüz dili, varsa genel kategori veya süre ve uygulamanın oluşturduğu rastgele kurulum kimliği gönderilir. Olaylara ad, hesap kimliği, e-posta, reklam kimliği, ders veya sınav kimliği, yanıt metni ya da ses kaydı eklenmez. Kurulum kimliği hesabınıza bağlanmaz. Supabase ağ bağlantı kayıtlarında IP adresini işleyebilir. Kullanım istatistiği tablosuna IP adresi yazılmaz.
+          </p>
+          <p>
+            Ölçüm, 18 yaşını doldurduğunuzu beyan ettikten sonra varsayılan olarak açıktır. Yaşınızı beyan etmediyseniz veya 18 yaş altındaysanız ölçüm kapalıdır ve bekleyen olaylar gönderilmeden silinir. Ayarlar → Gizlilik → Kullanım istatistiği gönder seçeneğini kapattığınızda bekleyen olaylar silinir ve yeni olay gönderilmez. Daha önce alınan olaylar Frankfurt'taki Supabase veritabanında alındıktan sonra 180 gün içinde silinir. Hesapla ilişkilendirilmeyen ölçüm, hesap dışa aktarma dosyasına eklenmez ve hesap silmeyle tek tek eşleştirilmez.
+          </p>
+          <p>
             <strong>Öğrenme verilerinin bulut eşitlemesi.</strong> Oturum açtığınızda Lernfino, öğrenme ilerlemenizin bir parçası olarak yazma taslaklarınızı ve form cevaplarınızı Supabase ile otomatik olarak eşitler. İsteğe bağlı yapay zekâ değerlendirmesi için bir cevabı Google Gemini'ye göndermek ayrı bir işlemdir ve açık rızanızı gerektirir.
+          </p>
+          <p>
+            <strong>Görünen ad, @takma ad ve arkadaşlar.</strong> Sosyal özellikleri kullandığınızda profilinizdeki görünen ad, benzersiz @takma ad, yetişkinlik beyanı, davet kodu, arkadaşlık istekleri ve ilişkileri, hazır tepkiler, engeller ve ilgili tarihler hesapla ilişkilendirilir. Yetişkin üyeler uygun hesaplara @takma adla istek gönderebilir. Davet kodunu paylaşmayı siz seçersiniz. Kabul edilen arkadaşlar @takma adınızı, görünür durumdaki görünen adınızı, seviyenizi, serinizi ve son yedi günün etkinlik özetini görebilir. Uygunsuz adlar filtrelenebilir veya gizlenebilir. E-posta adresiniz ve doğum tarihiniz arkadaş ekranlarında gösterilmez. Bu verileri talep ettiğiniz sosyal özellikleri sunmak için işleriz (KVKK m. 5/2-c, GDPR m. 6(1)(b), koşulları oluştuğunda).
+          </p>
+          <p>
+            <strong>Bildir ve engelle.</strong> Bildirim gönderildiğinde neden, tarih, inceleme durumu, ilgili hesap referansları ve bildirilen kişinin o andaki @takma adı ile görünen adı kaydedilir. Yetkili kişiler bu bilgileri şikâyeti incelemek ve kötüye kullanımı önlemek için kullanır (KVKK m. 5/2-f ve GDPR m. 6(1)(f) kapsamında, haklarınızla dengelenen meşru menfaat). Engelleme, ilgili hesaplarla sosyal etkileşimi sınırlar. Bir bildirim, bildirilen hesabı bildiren kişi için hemen engeller. Kısa sürede birden fazla farklı hesaptan bildirim alan @takma ad incelemeye kadar otomatik olarak gizlenebilir. Hesap silinince o hesaba ait bildiren veya bildirilen hesap bağlantısı kaldırılır. Bir ad kişiyi tanımlamaya devam edebilir. Bildirimdeki ad bilgileri ve moderasyon kaydı hesap silindikten sonra da tutulabilir. Bu kayıtlar için otomatik bir silme süresi uygulanmadığından kayıtlar süresiz kalabilir.
+          </p>
+          <p>
+            <strong>Haftalık ligler.</strong> Lig grup katılımı uygun hesaplar için varsayılan olarak açıktır. Puanınızı hesaplamak için uygun öğrenme görevlerindeki etkinliği ve deneme kayıtlarını hesabınızla ilişkilendiririz. Lig eşleşmesi, haftalık puan ve sıra kaydedilir. Aynı gruptaki katılımcılar, arkadaşınız olmasalar da, @takma adınızı, XP puanınızı ve sıranızı görebilir. Kabul ettiğiniz arkadaşlarınız bu bilgileri haftalık ve toplam arkadaş sıralamasında görebilir. Sistem tarafından oluşturulan bir takma adınız varsa sıralamada bu ad kullanılır. Ayarlar → Haftalık lig → Liglere katılma seçeneğini kapatarak grubunuzdaki görünürlüğü durdurabilirsiniz. Arkadaş sıralaması bu ayardan bağımsızdır.
+          </p>
+          <p>
+            Lig puanı ve üyelik kayıtları hesap silinene kadar kalabilir. Puan geçmişi için otomatik süre sınırı uygulanmaz. Haftalık bakım işi çalıştığında, başlangıcının üzerinden iki günden fazla zaman geçmiş denemeler silinir. Denemeler bir sonraki başarılı bakım çalışmasına kadar kalabilir. Hesabınızı sildiğinizde bu hesabın lig tercihi, üyelik, puan ve deneme kayıtları silinir.
+          </p>
+          <p>
+            <strong>Arkadaş düelloları.</strong> Düello yaptığınızda, daveti ve oyunu işletmek, sonucu göstermek ve anlaşmazlıkları incelemek için katılımcı hesabı referanslarını, maç durumunu, oyun etkinliğini ve sonucu işleriz. Rakibiniz düello ekranında @takma adınızı veya gösterilen yer tutucuyu, maç durumunu ve sonucu görebilir.
           </p>
 
           <h2>3. Yapay Zekâ Şeffaflığı (AB AI Act m. 50) ve Mikrofon Kullanımı</h2>
           <ul>
             <li><strong>Yapay Zekâ ile Üretilmiş Seslendirmeler:</strong> Lernfino'daki kelime sesleri, hikâye anlatımları ve dinleme parçalarının tamamı yapay zekâ ile üretilmiştir; gerçek kişilerin sesleri klonlanmaz.</li>
-            <li><strong>Mikrofon ve Sistem Konuşma Tanıma:</strong> Alıştırmalardaki yerel ses kayıtları cihazınızda kalır. Konuşma tanıma özelliği işletim sisteminizin (Apple/Google) kendi servisini kullanır ve cihaza göre internet bağlantısı gerektirebilir.</li>
-            <li><strong>Ücretli Google Gemini API Katmanı:</strong> İsteğe bağlı yazma ve konuşma değerlendirmeleri yalnızca önceden açık izin vermeniz hâlinde Supabase üzerinden <strong>ücretli Google Gemini API</strong> katmanına gönderilir. Ücretli API koşulları uyarınca değerlendirme girdi ve çıktılarınız Google'ın modellerini ve ürünlerini eğitmek veya geliştirmek için kullanılmaz; Google kötüye kullanımın önlenmesi amacıyla sınırlı süre (en fazla 55 gün) güvenlik kaydı tutabilir. Ham ses dosyası Lernfino sunucusu belleğinde anlık işlenir ve sonuç üretildikten sonra silinir; yazıya döküm ve geri bildirim hesabınızda kalır.</li>
-            <li><strong>Cihazdaki yapay zekâ ses kuyruğu.</strong> Bekleyen ses kayıtlarının kuyruk süresi en fazla 7 gündür. Uygulama kayıtları değerlendirme başarıyla tamamlandığında veya 7 gün dolduktan sonraki ilk kuyruk kontrolünde siler. Daha erken silmek için <strong>Pratik → Yapay zekâ konuşma sınavı → Gönderilmeyi bekliyor</strong> bölümünde ilgili kaydın <strong>Bekleyen kaydı sil</strong> seçeneğini kullanabilirsiniz.</li>
+            <li><strong>AI değerlendirmesi ve ses saklama.</strong> İsteğe bağlı konuşma değerlendirmesi için mikrofon izni ve ayrı açık rızanız gerekir. Ses kaydı veya yazma yanıtı ile görevi değerlendirmek için gereken bilgiler Supabase üzerinden ücretli Google Gemini API'ye gönderilir. Lernfino sunucusu ham sesi istek sırasında bellekte işler ve kalıcı ses dosyası olarak saklamaz. Gönderilmeyi bekleyen kayıtlar cihazdaki kuyrukta en fazla yedi günlük kullanım süresine sahiptir. Başarılı değerlendirmeden sonra veya süresi dolduğunda kuyruk tekrar kontrol edildiğinde kaldırılır. Bekleyen bir kaydı AI konuşma ekranındaki bekleyen gönderim bölümünden daha önce silebilirsiniz. Sonuç, transkript ve geri bildirim öğrenme geçmişinde tutulabilir ve hesap silme kapsamına girer. Ücretli API koşulları uyarınca Google değerlendirme girdilerini ve çıktılarını ürünlerini geliştirmek için kullanmaz. Google, güvenlik ve kötüye kullanımı önleme gibi amaçlarla istekleri ve yanıtları sınırlı süre kaydedebilir. Rızanızı uygulamadaki AI gizlilik ayarlarından geri çekebilirsiniz.</li>
             <li><strong>Biyometrik Veri ve Resmî Sınav Niteliği:</strong> Benzersiz kimlik doğrulama amacıyla ses izi (biyometrik veri) çıkarılmaz ve eğitim ortamında duygu tespiti yapılmaz. Yapay zekâ puanları yalnızca tahminî çalışma geri bildirimidir; resmî sınav sonucu değildir ve GDPR m. 22 kapsamında hukuki sonuç doğuran otomatik karar niteliği taşımaz. Alıştırmalarınıza sağlık, din, siyasi görüş veya üçüncü kişilere ait hassas bilgileri eklemeyiniz.</li>
           </ul>
 
-          <h2>4. Reklam Tercihleri, Google UMP ve Apple ATT</h2>
+          <h2>4. Reklamlar ve reklam gizliliği tercihleri</h2>
           <p>
-            Ücretsiz sürümde reklam gösterimi için <strong>Google AdMob</strong> kullanılır (Plus, Pro ve aktif Sınav Paketi kullanıcılarına reklam gösterilmez). Google'ın reklam ürünlerinde verileri nasıl kullandığı hakkında ayrıntılı bilgi için: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google İş Ortağı Siteleri ve Uygulamaları Politikası</a>.
+            Mobil uygulamanın ücretsiz katmanında, 18 yaşını doldurduğunu beyan etmiş ve ücretsiz statüsü doğrulanmış kullanıcılara Google AdMob üzerinden reklam gösterilebilir. Plus, Pro ve etkin Sınav Paketi bulunan kullanıcılara reklam gösterilmez. AdMob, reklam sunumu, gösterim sıklığını yönetme, ölçüm ve sahtekârlığı önleme için IP adresi ve bundan türetilen yaklaşık konum, cihaz veya uygulama tanımlayıcıları, reklam etkileşimleri ve teknik tanılama bilgilerini işleyebilir. Android reklam kimliği, cihazda mevcutsa ve geçerli izinler elveriyorsa işlenebilir. Google'ın kendi reklam verileri için uyguladığı saklama kuralları geçerlidir. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google reklam verilerini nasıl kullanır?</a>
           </p>
-          <ul>
-            <li><strong>AB/AEA, Birleşik Krallık ve İsviçre:</strong> Reklam gösterimi öncesinde Google sertifikalı <strong>UMP (User Messaging Platform)</strong> onay penceresi sunulur.</li>
-            <li><strong>Türkiye ve AB Dışı Bölgeler:</strong> Kişiselleştirilmiş reklam gösterilmeden önce uygulama içi açık onay istenir; onay verilmezse yalnızca <strong>kişiselleştirilmemiş reklamlar (NPA)</strong> gösterilir.</li>
-            <li><strong>iOS Uygulama Takibi Şeffaflığı (ATT):</strong> iOS cihazlarda Apple ATT izni verilmediği sürece izleme yapılmaz ve yalnızca kişiselleştirilmemiş reklamlar sunulur.</li>
-            <li><strong>Tercih Değiştirme:</strong> Reklam tercihlerinizi ve verdiğiniz rızayı dilediğiniz zaman <strong>Uygulama → Ayarlar → Gizlilik → Reklam gizlilik tercihleri</strong> üzerinden güncelleyebilir veya geri alabilirsiniz. Kişiselleştirilmiş reklamı reddetmek temel öğrenme özelliklerini kullanmanızı engellemez.</li>
-          </ul>
+          <p>
+            AEA, Birleşik Krallık ve İsviçre gibi bölgelerde reklam tercihleri gerektiğinde Google User Messaging Platform (UMP) aracılığıyla sorulur. UMP formu gerekmeyen Android akışında kişiselleştirme için ayrıca tercihiniz alınır. Kişiselleştirmeyi reddederseniz, izinler elverdiğinde kişiselleştirilmemiş veya sınırlı reklam gösterilebilir. iOS'ta farklı şirketlerin uygulama ve siteleri arasında takip yapmayız. Yalnız kişiselleştirilmemiş reklam isteriz. Apple'ın Uygulama Takibi Şeffaflığı (ATT) izni istenmez. Reklam tercihlerinizi <strong>Ayarlar → Gizlilik → Reklam gizlilik tercihleri</strong> bölümünden yönetebilirsiniz. Tercihiniz temel öğrenme özelliklerine erişiminizi etkilemez.
+          </p>
 
           <h2 id="waitlist-privacy-tr">5. Eski Bekleme Listesi Kayıtları</h2>
           <p>Lansman bildirimleri için açık rızanızla alınan kayıtlar e-posta adresi, kayıt zamanı, site dili ve paylaştıysanız hedef Almanca düzeyinizi içerir. Kayıtlar Google Apps Script aracılığıyla Google Sheets’e (Google LLC, ABD) kaydedildi. Bunlar lansmandan sonra en geç <strong>6 ay</strong> içinde veya rızanızı geri çektiğinizde derhâl silinir. Rızanızı geri çekmek için <a href="mailto:support@lernfino.com">support@lernfino.com</a> adresine yazabilirsiniz.</p>
@@ -260,9 +294,10 @@
           <h2>6. Alıcılar, Hizmet Sağlayıcılar ve Uluslararası Veri Aktarımı</h2>
           <p>Hizmetlerimizin çalışabilmesi için aşağıdaki hizmet sağlayıcılarla (veri işleyenler veya ilgili mağaza/OS hizmetlerinde bağımsız veri sorumluları) çalışılmaktadır:</p>
           <ul>
-            <li><strong>Supabase:</strong> Hesap oluşturma, kimlik doğrulama ve bulut ilerleme eşitlemesi (<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Politikası</a>).
+            <li><strong>Supabase:</strong> Hesap oluşturma, kimlik doğrulama, bulut ilerleme eşitlemesi, sosyal profil, ilişkiler, lig/düello ve moderasyon kayıtları ile kullanım istatistikleri (<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Politikası</a>).
               <div data-hosting-disclosure lang="tr">Lernfino, hesaplar ve bulut eşitlemesi için Supabase’in Frankfurt, Almanya (AB, AWS eu-central-1) bölgesini kullanır. Otomatik hata raporları da aynı bölgedeki Supabase sunucusuna gönderilir.</div>
             </li>
+            <li><strong>Diğer Lernfino Kullanıcıları:</strong> Sosyal özellikleri veya lig/düelloyu kullandığınızda ilgili özellik içinde veriyi görebilen diğer Lernfino kullanıcıları: kabul edilmiş arkadaşlarınız @takma adınızı, görünür durumdaki görünen adınızı, seviyenizi, serinizi ve son yedi günün etkinlik özetini; aynı lig grubundaki katılımcılar @takma adınızı, XP puanınızı ve sıranızı; düello rakipleriniz ise @takma adınızı veya gösterilen yer tutucuyu, maç durumunu ve sonucu görebilir.</li>
             <li><strong>Google LLC (ABD):</strong> Ücretli Gemini API (isteğe bağlı AI değerlendirmesi), Google AdMob (reklam — <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">partner-sites</a>), Google ile Giriş, Google Sheets (eski bekleme listesi kayıtları) (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Politikası</a>).</li>
             <li><strong>RevenueCat Inc. (ABD):</strong> Uygulama içi satın alma ve abonelik haklarının doğrulanması (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Politikası</a>).</li>
             <li><strong>Paddle.com Market Limited (Birleşik Krallık):</strong> Web satın alımları için ödeme sağlayıcısı ve Merchant of Record. Paddle, ödeme almak, fatura düzenlemek, sahtekârlığı önlemek ve iadeleri yürütmek için ödeme, faturalama ve vergi verilerini işler; bu amaçlarla ödeme verisi işleyicimiz, Merchant of Record olarak kendi yasal yükümlülükleri bakımından ise bağımsız veri sorumlusu olarak hareket eder. Lernfino yalnızca sipariş ve abonelik bilgisini alır, kart bilgilerinizin tamamını almaz (<a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Bildirimi</a>).</li>
@@ -273,26 +308,31 @@
           <p>
             <strong>Uluslararası Aktarım Güvenceleri:</strong> Yukarıdaki sağlayıcıların bir kısmı Türkiye ve Avrupa Ekonomik Alanı (AEA) dışında (başta ABD olmak üzere) faaliyet göstermektedir. AEA/BK dışına yapılan aktarımlar, ilgili sağlayıcının sertifikasyonu kapsamında AB-ABD Veri Gizliliği Çerçevesi (DPF), AB Standart Sözleşme Maddeleri (SCC 2021/914) ve Veri İşleme Sözleşmeleri (DPA) çerçevesinde yürütülür. Türkiye'den yurt dışına yapılan sürekli aktarımlar 6698 sayılı KVKK'nın 9. maddesi hükümlerine tabidir.
           </p>
+          <p>
+            <strong>AI verilerinin yurt dışına aktarımı:</strong> İsteğe bağlı AI değerlendirmesinde ses veya yazma yanıtı ve gerekli görev bilgileri, Supabase üzerinden ücretli Google Gemini API'ye iletilir. Google, bu verileri tesislerinin bulunduğu ülkelerde işleyebilir. Türkiye dışına iletilen kişisel veriler için KVKK m. 9, GDPR kapsamındaki üçüncü ülke aktarımları için GDPR Bölüm V uygulanır. Bunların öngördüğü uygun güvenceler arasında KVKK standart sözleşmeleri ve Avrupa Komisyonu standart sözleşme maddeleri bulunur. Aktarımda uygulanan güvence ve kopyasına erişim hakkında <a href="mailto:support@lernfino.com">support@lernfino.com</a> adresine başvurabilirsiniz.
+          </p>
 
           <h2>7. Yaş Sınırı (18+)</h2>
           <p>
-            Lernfino, <strong>18 yaş ve üzeri yetişkin</strong> kullanıcılar için tasarlanmıştır. 18 yaşından küçük kişilerin uygulamayı kullanmasına izin verilmez; ilk açılışta doğum yılı ile yaş kontrolü yapılır ve 18 yaş altı kullanıcıların devam etmesine izin verilmez. 18 yaşından küçük bir kişiye ait verinin işlendiğini fark ederseniz silinmesi için <code>support@lernfino.com</code> adresine yazabilirsiniz.
+            <strong>Yaş şartı.</strong> Lernfino 18 yaşını doldurmuş kişiler içindir. Uygulama doğum yılınızı ve eşikte gerekirse doğum ayı ve gününüzü sorar. Bu bilgiler ve sonuç cihazınızda saklanır. Yaş kendi beyanınıza dayanır. 18 yaş altı beyanında uygulama erişimi engellenir. Yetişkinlik beyanı öncesinde ve 18 yaş altı beyanında öğrenme verileri bulutla eşitlenmez, sosyal özellikler, düello ve kullanım ölçümü kapalıdır. Sosyal hesapta saklanan yetişkinlik durumu doğum tarihi yerine kullanılır. Sunucudaki ek önlemler, 18 yaş altı olarak bilinen hesaplarda serbest @takma ad seçimini, takma adla aramayı ve görünen adın paylaşılmasını kısıtlar. Yetişkinlik beyanı doğrulanmadan reklam istenmez. Bir çocuğa ait verinin işlendiğini düşünüyorsanız <a href="mailto:support@lernfino.com">support@lernfino.com</a> adresine yazın.
           </p>
 
           <h2>8. Kullanıcı Hakları (KVKK m. 11 ve GDPR m. 15–22)</h2>
           <p>
-            6698 sayılı KVKK'nın 11. maddesi uyarınca; (a) kişisel verilerinizin işlenip işlenmediğini öğrenme, (b) işlenmişse buna ilişkin bilgi talep etme, (c) işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme, (ç) yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, (d) eksik veya yanlış işlenmiş olması hâlinde düzeltilmesini isteme, (e) mevzuat çerçevesinde silinmesini veya yok edilmesini isteme, (f) düzeltme ve silme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme, (g) <strong>işlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme</strong> ve (ğ) <strong>kanuna aykırı işleme sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme</strong> haklarına sahipsiniz.
+            <strong>KVKK ve GDPR kapsamındaki haklarınız.</strong> KVKK m. 11 uyarınca verilerinizin işlenip işlenmediğini, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını, verilerin aktarıldığı alıcıları öğrenebilir, bilgi isteyebilir, yanlış veya eksik verilerin düzeltilmesini, koşulları oluştuğunda silinmesini veya yok edilmesini ve bunların alıcılara bildirilmesini isteyebilirsiniz. Yalnız otomatik analiz nedeniyle aleyhinize çıkan sonuca itiraz edebilir ve kanuna aykırı işleme nedeniyle doğan zararın giderilmesini talep edebilirsiniz. GDPR kapsamında, uygulanabilir olduğu ölçüde erişim, düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği, itiraz ve yalnız otomatik kararlarla ilgili haklarınızı kullanabilirsiniz. Rızanızı her zaman geri çekebilirsiniz. Bu, geri çekmeden önce rızaya dayanan işlemenin hukuka uygunluğunu etkilemez. Meşru menfaate dayalı işlemeye özel durumunuzla ilgili nedenlerle itiraz edebilirsiniz. Başvurular için <a href="mailto:support@lernfino.com">support@lernfino.com</a> adresine yazın. Geçerli usule göre Türkiye'de Kişisel Verileri Koruma Kurulu'na veya yetkili GDPR denetim makamına şikâyette bulunabilirsiniz.
           </p>
           <p>
-            GDPR (m. 15–22) uyarınca erişim, düzeltme, silme, işlemeyi kısıtlama, JSON formatında veri taşınabilirliği (<em>Ayarlar → Öğrenme verilerimi yedekle</em> veya <em>Ayarlar → Gizlilik → Verilerimi dışa aktar</em>) ve verdiğiniz rızayı dilediğiniz zaman geri çekme haklarınız mevcuttur.
+            <strong>Hesabınızı silme ve verilerinizi alma.</strong> Ayarlar → Hesabım → Hesabı sil yolundan silmeyi başlatabilir veya <a href="../delete-account/">Hesap Silme sayfasından</a> talep gönderebilirsiniz. Kimlik doğrulaması gerekebilir. Hesapla bağlantılı profil, öğrenme kayıtları ve sosyal ilişkiler silinir. Abonelik altyapısındaki (RevenueCat) müşteri kaydının silinmesi de istenir. Bu istek o anda başarısız olursa yeniden denenir. Moderasyon kayıtlarının ve hesap silme sonrasında kalabilen diğer kayıtların saklama koşulları bu politikada açıklanır. Mağaza aboneliğinizi ilgili mağazadan ayrıca iptal etmeniz gerekir. Öğrenme verilerinizi Ayarlar → Verilerim veya Ayarlar → Gizlilik üzerinden JSON olarak indirebilirsiniz. Hesap, sosyal veri ve yedekte bulunmayan diğer kişisel veriler için <a href="mailto:support@lernfino.com">support@lernfino.com</a> üzerinden doğrulanmış erişim veya taşınabilirlik talebi iletebilirsiniz.
+          </p>
+          <p>
+            <strong>Yedek kapsamı:</strong> Oturumunuz açıkken sosyal veriler alınabilirse öğrenme yedeğinin JSON dosyasına bir sosyal ek eklenir. Bu ek kendi @takma adınızı ve yetişkinlik beyanınızı, kabul edilmiş ve engellenmemiş arkadaşlarınızın paylaşılan @takma adlarını ve arkadaşlık başlangıç zamanlarını, ayrıca engellenmemiş hesaplarla gönderdiğiniz ve aldığınız tepkilerin türlerini, tarihlerini ve karşı tarafın paylaşılan @takma adını içerir. Ortak seri yalnız kabul edilmiş ve engellenmemiş arkadaşlığın iki tarafına görünür. Yedekte güncel ve en iyi ortak seri, bugün ortak çalışma olup olmadığı ve son doğrulanmış ortak gün yer alır. İlk geçerli cihaz saat dilimi, bilet başlangıcındaki çalışma gününü belirlemek için hesabınıza kaydedilir. Lig katılımınızla ilgili kendi lig tercihleriniz, üyelik, puan ve deneme kayıtlarınız da dışa aktarılabilir. Yedekte yer almayan sosyal veriler için bu bölümdeki doğrulanmış destek başvurusunu kullanabilirsiniz.
           </p>
           <div class="callout-box callout-navy">
             <strong>Özel İtiraz Hakkı (GDPR m. 21):</strong> Meşru menfaatimize (GDPR m. 6(1)(f) — örneğin çökme ve hata raporları) dayalı kişisel veri işlemelerine, özel durumunuzla ilgili gerekçelere dayanarak her zaman itiraz etme hakkına sahipsiniz. Ayrıca Ayarlar → Gizlilik üzerinden hata raporlamayı tek dokunuşla kapatabilirsiniz.
           </div>
           <ul>
-            <li><strong>Hesap Silme ve Abonelik Uyarısı:</strong> Uygulama içinden (<em>Ayarlar → Hesabım → Hesabı sil</em>) veya <a href="../delete-account/">lernfino.com/delete-account</a> üzerinden hesabınızı kalıcı olarak silebilirsiniz. <strong>Hesabınızı silmeniz aktif App Store veya Google Play aboneliğinizi otomatik olarak iptal etmez; ücretlendirmenin durması için aboneliğinizi mağaza hesap ayarlarından ayrıca iptal etmelisiniz.</strong></li>
             <li><strong>Apple ile Giriş yetkisinin iptali.</strong> Apple ile Giriş'e bağlı bir Lernfino hesabı silindiğinde Lernfino bu giriş yetkisini de iptal eder. Uygulama isterse silme işlemini tamamlamak için aynı Apple Hesabıyla yeniden giriş yapın.</li>
-            <li><strong>Başvuru ve Şikâyet Hakkı:</strong> Haklarınıza ilişkin taleplerinizi <code>support@lernfino.com</code> adresine iletebilirsiniz (yasal süre içinde, en geç 30 gün içinde yanıtlanır). Ayrıca Türkiye'de <strong>Kişisel Verileri Koruma Kurulu'na</strong>, AB/AEA'da ise ikamet ettiğiniz ülkedeki yetkili <strong>veri koruma denetim makamına</strong> şikâyette bulunabilirsiniz.</li>
+            <li><strong>Başvuru ve Şikâyet Süresi:</strong> Haklarınıza ilişkin talepler yasal süre içinde (en geç 30 gün / 1 ay) yanıtlanır.</li>
           </ul>
 
           <h2>9. Veri Güvenliği, Değişiklikler ve İletişim</h2>
@@ -300,7 +340,7 @@
             Tüm ağ iletişimleri TLS / HTTPS şifrelemesi ile korunur; bulut veritabanında satır düzeyinde erişim kontrolü (RLS) ve cihazda hassas oturum belirteçleri için güvenli depolama uygulanır. Bu Gizlilik Politikası mevzuat veya hizmet değişikliklerine göre güncellenebilir; önemli değişikliklerde kullanıcılar uygulama veya web üzerinden bilgilendirilir.
           </p>
           <p>
-            <strong>Yürürlük / Son Güncelleme Tarihi:</strong> 27 Kasım 2026<br />
+            <strong>Yürürlük / Son Güncelleme Tarihi:</strong> 1 Aralık 2026<br />
             <strong>E-posta:</strong> <a href="mailto:support@lernfino.com">support@lernfino.com</a>
           </p>
         </article>
@@ -359,7 +399,7 @@
                   <td><strong>Optional AI Evaluations</strong><br />Writing texts, spoken audio recordings, transcripts, scores, and AI feedback</td>
                   <td>Providing optional writing and speaking feedback when requested by an adult (18+) user</td>
                   <td>Explicit consent (GDPR Art. 6(1)(a), KVKK Art. 5/1, Apple 5.1.2(i)) and requested service delivery</td>
-                  <td>Raw audio is processed transiently in memory and deleted after evaluation; transcripts/feedback stay until account deletion (paid Google Gemini API abuse-monitoring logs up to 55 days)</td>
+                  <td>Raw audio is processed transiently in server memory and is not retained as a permanent audio file; pending on-device recordings expire after 7 days; transcripts, scores and feedback remain until account deletion; Google may log requests and responses for a limited period for purposes such as security and abuse prevention</td>
                 </tr>
                 <tr>
                   <td><strong>Subscriptions &amp; Purchases</strong><br />Transaction IDs, plan status, receipt validation (we never see or store payment card details)</td>
@@ -368,10 +408,28 @@
                   <td>Duration of subscription/pass plus statutory tax, accounting, and limitation periods</td>
                 </tr>
                 <tr>
-                  <td><strong>Advertising (Free Tier Only)</strong><br />Advertising ID (IDFA/AAID), approximate IP-based location, device info, ad interactions (Google AdMob)</td>
-                  <td>Displaying and measuring ads to support the free tier</td>
-                  <td>Explicit consent for personalized ads (GDPR Art. 6(1)(a), ePrivacy Art. 5(3), KVKK Art. 5/1, iOS ATT); non-personalized ads (NPA) if declined</td>
-                  <td>Until consent is withdrawn and in accordance with Google AdMob retention terms</td>
+                  <td><strong>Advertising (Free Tier Only)</strong><br />IP addresses and approximate location derived from them, device or app identifiers, ad interactions and diagnostic information; Android advertising ID where available and permitted (Google AdMob)</td>
+                  <td>Ad delivery, frequency management, measurement and fraud prevention in the free tier</td>
+                  <td>Consent for personalization and other processing where required by law (GDPR Art. 6(1)(a), ePrivacy Art. 5(3), KVKK Art. 5/1); non-personalized or limited ads where permitted (on iOS only non-personalized ads; ATT permission is not requested); legitimate interest where applicable for fraud prevention and measurement (GDPR Art. 6(1)(f), KVKK Art. 5/2-f)</td>
+                  <td>Google's retention rules apply to its advertising data</td>
+                </tr>
+                <tr>
+                  <td><strong>Usage Statistics</strong><br />Setup, learning, exam, AI submission type, offer, purchase and ad events, time, app version, platform, interface language, broad category or duration and a random installation identifier (no name, account ID, email, advertising ID, answers, recordings, or table IP addresses)</td>
+                  <td>Improving the app (enabled after adult declaration; can be turned off under Settings → Privacy)</td>
+                  <td>Legitimate interest where applicable, or consent where required by law (GDPR Art. 6(1)(f), 6(1)(a); KVKK Art. 5/2-f, 5/1)</td>
+                  <td>Deleted from the Supabase database in Frankfurt within <strong>180 days</strong> of receipt</td>
+                </tr>
+                <tr>
+                  <td><strong>Social Profile, Friends, Weekly Leagues &amp; Duels</strong><br />Display name, unique @handle, adult status declaration, invite code, friend requests and connections, preset reactions, blocks, first valid device time zone, league placement/points/attempts, duel match status and outcome</td>
+                  <td>Providing requested social features, friends rankings, weekly leagues and friend duels</td>
+                  <td>Performance of a contract (GDPR Art. 6(1)(b), KVKK Art. 5/2-c, where applicable)</td>
+                  <td>Until account deletion (league attempts started &gt;2 days before weekly maintenance are removed on the next successful maintenance run; deleting your account removes league preferences, membership, points and attempts)</td>
+                </tr>
+                <tr>
+                  <td><strong>Social Report &amp; Moderation Records</strong><br />Report reason, date, review status, relevant account references, and reported person's @handle and display name as they appeared at the time</td>
+                  <td>Reviewing complaints and preventing abuse</td>
+                  <td>Legitimate interests balanced against your rights (GDPR Art. 6(1)(f), KVKK Art. 5/2-f)</td>
+                  <td>Account references are removed upon account deletion; reported names and the moderation record can remain indefinitely because there is no automatic deletion deadline</td>
                 </tr>
                 <tr>
                   <td><strong>Crash &amp; Error Reports</strong><br />App/OS version, parameter-free screen path, error type/message/masked trace (max 4 KB), UI language, timestamp, random installation ID</td>
@@ -408,7 +466,7 @@
           </div>
 
           <p id="errorReportsPara">
-            <strong>Error reports (pseudonymized technical data).</strong> If the app crashes or hits an unexpected error, it can send a short technical report so we can fix the problem. A report contains only: app version, platform (Android, iOS or web), operating-system version, the screen path (without any parameters), the error type, message and technical trace (at most 4 KB, with email addresses, long numbers and token-like strings masked), your interface language, the time, and a random installation ID. The installation ID is not linked to your account, and we do not collect your name, email address, account ID, device identifier, answers or recordings, and we do not store IP addresses. Because technical traces with a random installation ID may still constitute pseudonymized data, they are handled under strict data-protection safeguards. The same error is sent at most once per 24 hours, and at most 20 reports per day. Reports are deleted automatically after 90 days. No usage statistics are collected. You can turn this off at any time under Settings → Privacy → "Send error reports".
+            <strong>Error reports (pseudonymized technical data).</strong> If the app crashes or hits an unexpected error, it can send a short technical report so we can fix the problem. A report contains only: app version, platform (Android, iOS or web), operating-system version, the screen path (without any parameters), the error type, message and technical trace (at most 4 KB, with email addresses, long numbers and token-like strings masked), your interface language, the time, and a random installation ID. The installation ID is not linked to your account, and we do not collect your name, email address, account ID, device identifier, answers or recordings, and we do not store IP addresses. Because technical traces with a random installation ID may still constitute pseudonymized data, they are handled under strict data-protection safeguards. The same error is sent at most once per 24 hours, and at most 20 reports per day. Reports are deleted automatically after 90 days. You can turn this off at any time under Settings → Privacy → "Send error reports".
           </p>
 
           <p data-legal-translation="privacy_content_reports">
@@ -417,29 +475,45 @@
           <p data-legal-translation="shared_ai_feedback_reports">
             <strong>Reporting AI feedback.</strong> The only feedback-related fields sent are the result ID, the task ID, and the reason you select. Standard technical metadata accompanies the report, and the same 180-day retention period applies.
           </p>
+          <p>
+            <strong>Usage statistics.</strong> Lernfino counts events such as setup and learning steps completed, exams finished, the type of AI evaluation submitted, time in the foreground, offer and purchase steps, plan type, ad impressions or rewards, ad loading failures, and returns on days 1 and 7 to improve the app. We send the event, time, app version, platform, interface language, a broad category or duration where applicable, and a random installation identifier generated by the app. Events do not include your name, account ID, email address, advertising ID, lesson or exam ID, answer text or recording. The installation identifier is not linked to your account. Supabase may process IP addresses in network connection logs. IP addresses are omitted from the usage statistics table.
+          </p>
+          <p>
+            Measurement is on by default after you declare that you are 18 or older. If you have not declared your age or are under 18, measurement is disabled and any pending events are cleared without sending them. Turn off Settings → Privacy → Send usage statistics to clear pending events and stop sending new events. Events already received are deleted from the Supabase database in Frankfurt within 180 days of receipt. Usage statistics that are not linked to your account are omitted from your account export and cannot be matched to an account deletion individually.
+          </p>
           <p data-legal-translation="privacy_learning_sync">
             <strong>Cloud sync of learning data.</strong> When you are signed in, Lernfino automatically syncs your writing drafts and form answers to Supabase as part of your learning progress. Sending a submission to Google Gemini for an optional AI evaluation is a separate step and requires your explicit consent.
+          </p>
+          <p>
+            <strong>Display name, @handle and friends.</strong> When you use social features, we link your display name, unique @handle, adult status declaration, invite code, friend requests and connections, preset reactions, blocks and relevant dates to your account. Adult members can send requests to eligible accounts by @handle. You decide whether to share your invite code. Accepted friends can see your @handle, your display name where visible, your level, streak and an activity summary for the last seven days. Objectionable names may be filtered or hidden. Your email address and date of birth are omitted from friend screens. We process these data to provide the social features you request (KVKK Art. 5(2)(c), GDPR Art. 6(1)(b), where applicable).
+          </p>
+          <p>
+            <strong>Report and block.</strong> A report records the reason, date, review status, relevant account references and the reported person's @handle and display name as they appeared at the time. Authorized staff use this information to review complaints and prevent abuse (legitimate interests balanced against your rights under KVKK Art. 5(2)(f) and GDPR Art. 6(1)(f)). Blocking limits social interactions with the relevant accounts. Submitting a report immediately blocks the reported account for you. An @handle reported by several different accounts within a short period may be hidden automatically pending review. Account deletion removes the deleted account's reference as a reporter or report subject. A name can still identify someone. Reported names and the moderation record may remain after account deletion. These records can remain indefinitely because there is no automatic deletion deadline.
+          </p>
+          <p>
+            <strong>Weekly leagues.</strong> League group participation is on by default for eligible accounts. We link activity and attempts from eligible learning tasks to your account to calculate your points. We record league placement, weekly points and rank. Members of your league group can see your @handle, XP and rank even if they are not your friends. Accepted friends can see this information in the weekly and all-time friends rankings. If the system assigned you a handle, that handle appears in the rankings. Turn off Settings → Weekly league → Join leagues to hide from your league group. Friends rankings are independent of this setting.
+          </p>
+          <p>
+            League points and membership records may remain until you delete your account. There is no automatic expiry for points history. The weekly maintenance job removes attempts started more than two days before it runs. Attempts may remain until the next successful maintenance run. Deleting your account removes its league preferences, membership, points and attempts.
+          </p>
+          <p>
+            <strong>Friend duels.</strong> When you play a duel, we process participant account references, match status, gameplay activity and the outcome to run the invitation and match, show results and review disputes. Your opponent can see your @handle or the displayed placeholder, match status and outcome on the duel screen.
           </p>
 
           <h2>3. AI Transparency (EU AI Act Art. 50) &amp; Microphone Use</h2>
           <ul>
             <li><strong>AI-Generated Voice Audio:</strong> All voice narrations, story audio, and word pronunciations in Lernfino are AI-generated; no real person's voice is cloned.</li>
-            <li><strong>Microphone &amp; OS Speech Recognition:</strong> Local speaking recordings remain on your device. Speech recognition uses your operating system's service (Apple/Google) and may require an internet connection depending on your device.</li>
-            <li><strong>Paid Google Gemini API Tier:</strong> Optional writing and speaking evaluations are sent via Supabase to the <strong>paid Google Gemini API</strong> tier only after your prior explicit consent. Under paid API terms, your inputs and outputs are not used to train or improve Google's models or products; Google may retain limited logs for up to 55 days for abuse and security monitoring. Raw audio is processed transiently in Lernfino server memory and deleted once feedback is generated; transcripts and feedback remain in your account until deleted.</li>
-            <li data-legal-translation="shared_local_ai_audio_queue"><strong>On-device AI audio queue.</strong> Pending audio recordings expire after 7 days. The app deletes them after a successful evaluation or the first time it checks the queue after expiry. To delete a recording sooner, go to <strong>Practice → AI speaking exam → Waiting to send</strong> and select <strong>Delete waiting submission</strong> for that recording.</li>
+            <li><strong>AI evaluations and audio retention.</strong> Optional speaking evaluations require microphone permission and separate explicit consent. The recording or writing response and the information needed to evaluate the task are sent through Supabase to the paid Google Gemini API. Lernfino processes raw audio in server memory for the request and does not retain it as a permanent audio file. A pending recording on your device expires after seven days. The app removes it after successful evaluation or when it next checks the queue after expiry. You can remove a pending recording sooner from the pending submissions area of the AI speaking screen. Results, transcripts and feedback may be kept in your learning history and are included in account deletion. Under the paid API terms, Google does not use evaluation inputs and outputs to improve its products. Google may log requests and responses for a limited period for purposes such as security and abuse prevention. You can withdraw consent in the app's AI privacy settings.</li>
             <li><strong>No Biometric Voiceprints &amp; No Official Scoring:</strong> We do not create voiceprints to uniquely identify users (GDPR Art. 9) and do not perform emotion recognition. AI scores are informal study estimates only, not official exam scores, and do not produce legal or similarly significant automated decisions (GDPR Art. 22). Please do not include sensitive personal or third-party data in your exercises.</li>
           </ul>
 
-          <h2>4. Advertising Choices, Google UMP &amp; Apple ATT</h2>
+          <h2>4. Ads and ad privacy choices</h2>
           <p>
-            The free tier displays ads via <strong>Google AdMob</strong> (Plus, Pro, and active Exam Pass users see no ads). To learn how Google uses data on partner sites and apps, visit: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+            Google AdMob may serve ads in the mobile app to users who declare that they are at least 18 and whose free-tier status has been verified. Users with Plus, Pro or an active Exam Pass do not receive ads. AdMob may process IP addresses and the approximate location derived from them, device or app identifiers, ad interactions and diagnostic information for ad delivery, frequency management, measurement and fraud prevention. The Android advertising ID may be processed where available and permitted. Google's retention rules apply to its advertising data. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a>
           </p>
-          <ul>
-            <li><strong>EEA, UK &amp; Switzerland:</strong> We request consent before showing ads via Google's certified <strong>UMP (User Messaging Platform)</strong> dialog.</li>
-            <li><strong>Outside the EEA (including Türkiye):</strong> Prior explicit consent is requested before showing personalized ads; if you decline, only <strong>non-personalized ads (NPA)</strong> are shown.</li>
-            <li><strong>iOS App Tracking Transparency (ATT):</strong> On iOS, tracking is never used and only non-personalized ads are served unless you grant Apple ATT permission.</li>
-            <li><strong>Managing Preferences:</strong> You can update or withdraw your ad preferences anytime under <strong>Settings → Privacy → Ad privacy choices</strong>. Declining personalized ads does not block core learning features.</li>
-          </ul>
+          <p>
+            Where required in regions such as the EEA, the United Kingdom and Switzerland, Google User Messaging Platform (UMP) presents ad privacy choices. On Android, where a UMP form is unnecessary, we separately ask whether you want personalized ads. If you decline, we may show non-personalized or limited ads where permitted. On iOS, we do not track you across other companies’ apps or websites. We request only non-personalized ads. The app does not request Apple’s App Tracking Transparency (ATT) permission. You can manage your choices in <strong>Settings → Privacy → Ad privacy choices</strong>. Your choice does not affect access to core learning features.
+          </p>
 
           <h2 id="waitlist-privacy-en">5. Former Waitlist Records</h2>
           <p>Records collected with your explicit consent for launch notifications include your email address, sign-up date and time, interface language and, if provided, target German level. The records were saved in Google Sheets (Google LLC, USA) via Google Apps Script. They are deleted within <strong>6 months</strong> of launch or immediately if you withdraw consent. To withdraw consent, email <a href="mailto:support@lernfino.com">support@lernfino.com</a>.</p>
@@ -447,9 +521,10 @@
           <h2>6. Service Providers &amp; International Data Transfers</h2>
           <p>We work with the following service providers (acting as processors, or independent controllers for store billing / OS speech services):</p>
           <ul>
-            <li><strong>Supabase:</strong> User accounts, authentication, and cloud sync (<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>).
+            <li><strong>Supabase:</strong> User accounts, authentication, cloud sync, social profiles, connections, league/duel and moderation records, and usage statistics (<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>).
               <div id="hostingDisclosureEn" data-hosting-disclosure lang="en">Lernfino uses Supabase in Frankfurt, Germany (EU, AWS eu-central-1) for accounts and cloud sync. Automatic error reports are sent to Supabase in the same region.</div>
             </li>
+            <li><strong>Other Lernfino Users:</strong> When you use social features, weekly leagues or friend duels, other Lernfino users who can view data within that feature: accepted friends can see your @handle, your display name where visible, your level, streak and an activity summary for the last seven days; members of your league group can see your @handle, XP and rank; and duel opponents can see your @handle or the displayed placeholder, match status and outcome.</li>
             <li><strong>Google LLC (USA):</strong> Paid Gemini API (optional AI evaluations), Google AdMob (ads — <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">partner-sites</a>), Sign in with Google, Google Sheets (former waitlist records) (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>).</li>
             <li><strong>RevenueCat Inc. (USA):</strong> In-app purchase validation and entitlement management (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>).</li>
             <li><strong>Paddle.com Market Limited (UK):</strong> Payment provider and Merchant of Record for web purchases. Paddle processes payment, billing and tax data to take payments, issue invoices, prevent fraud and handle refunds; for these purposes it acts as our payment-data processor and, for its own legal obligations as Merchant of Record, as an independent controller. Lernfino receives only order and subscription information, not your full card details (<a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener noreferrer">Privacy Notice</a>).</li>
@@ -460,23 +535,31 @@
           <p>
             <strong>Transfer Safeguards:</strong> Several providers process data outside Türkiye and the EEA (primarily in the USA). Transfers outside the EEA/UK rely on the EU–U.S. Data Privacy Framework (where certified), EU Standard Contractual Clauses (2021/914), and Data Processing Agreements (DPAs). Continuous transfers from Türkiye are governed by Article 9 of Turkish Law No. 6698 (KVKK).
           </p>
+          <p>
+            <strong>International transfers of AI data:</strong> For optional AI assessment, we send the recording or writing response and the necessary task information through Supabase to the paid Google Gemini API. Google may process these data in countries where it operates facilities. Article 9 of Türkiye’s KVKK applies to transfers of personal data outside Türkiye, and GDPR Chapter V applies to third-country transfers covered by the GDPR. Available safeguards include KVKK standard contracts and the European Commission’s standard contractual clauses. Contact <a href="mailto:support@lernfino.com">support@lernfino.com</a> to ask which safeguard applies and how to obtain a copy.
+          </p>
 
           <h2>7. Age Requirement (18+)</h2>
           <p>
-            Lernfino is intended exclusively for adults aged <strong>18 and over</strong>. Individuals under 18 are not permitted to use the application; a neutral birth-year check is shown at first launch and blocks access under 18. If you believe data of a person under 18 was collected, contact <code>support@lernfino.com</code> for deletion.
+            <strong>Age requirement.</strong> Lernfino is for people aged 18 and over. The app asks for your year of birth and, where necessary near the threshold, your month and day of birth. This information and the result are stored on your device. The check relies on the age you declare. The app blocks access when you declare that you are under 18. Until you declare you are an adult, cloud sync of learning data, social features, duels and usage measurement are disabled. Your social account stores your adult status in place of your birth date. Additional server safeguards restrict custom @handles, handle-based discovery and display-name sharing for accounts known to be under 18. The app requests ads only after an adult declaration. If you believe we have processed a child's data, contact <a href="mailto:support@lernfino.com">support@lernfino.com</a>.
           </p>
 
           <h2>8. Your Rights (GDPR Arts. 15–22 &amp; Turkish KVKK Art. 11)</h2>
           <p>
-            Under GDPR (Arts. 15–22), Turkish KVKK Art. 11, and applicable data protection laws, you have the right to learn whether your personal data is processed, request information, know the purpose of processing and third-party recipients domestically or abroad, request rectification of incomplete/inaccurate data, request erasure and notification to third parties, restrict processing, export your data in JSON format (<em>Settings → Backup my learning data</em> or <em>Settings → Privacy → Export my data</em>), object to solely automated decisions producing adverse effects, claim compensation for unlawful processing, and withdraw consent at any time.
+            <strong>Your rights under KVKK and GDPR.</strong> Under Article 11 of Türkiye's KVKK, you can ask whether your data is processed, request information about it and its purposes, ask about recipients, request correction of incomplete or inaccurate data and, where applicable, request erasure or destruction and notification to recipients. You can object to adverse outcomes from analysis solely by automated systems and seek compensation for damage caused by unlawful processing. Under the GDPR where applicable, you may have rights of access, rectification, erasure, restriction, portability, objection and safeguards concerning solely automated decisions. You can withdraw consent at any time, without affecting the lawfulness of processing based on consent before withdrawal. You can object on grounds relating to your particular situation to processing based on legitimate interests. Contact <a href="mailto:support@lernfino.com">support@lernfino.com</a> to exercise your rights. You can complain to the competent GDPR supervisory authority or Türkiye's Personal Data Protection Board, following the applicable procedure.
+          </p>
+          <p>
+            <strong>Deleting your account and obtaining your data.</strong> Start deletion in Settings → My account → Delete account or submit a request from the <a href="../delete-account/">Account Deletion page</a>. We may need to verify your identity. We delete the profile, learning records and social connections linked to the account. We also request deletion of the customer record held by our subscription provider (RevenueCat). If that request fails at the time, we retry it. This policy explains how we retain moderation records and other records that may remain after account deletion. Cancel store subscriptions separately through the relevant store. You can download learning data as JSON from Settings → My data or Settings → Privacy. To make a verified access or portability request for account data, social data or other personal data missing from the backup, contact <a href="mailto:support@lernfino.com">support@lernfino.com</a>.
+          </p>
+          <p>
+            <strong>Backup scope:</strong> When you are signed in and social data can be retrieved, your JSON learning backup includes a social section. It contains your own @handle and declared adult status, the shared @handles and friendship start times of accepted and unblocked friends, and the types, dates and shared @handles for reactions you sent to or received from unblocked accounts. Shared streaks are visible only to the two members of an accepted, unblocked friendship. The backup includes the current and best shared streaks, whether both people studied today and their last verified shared study day. The first valid device time zone is stored with your account to determine the study day when a ticket starts. You can also export your own league preferences, membership, points and attempts. For social data outside the backup, you can submit a verified support request as described in this section.
           </p>
           <div class="callout-box callout-navy">
             <strong>Right to Object (GDPR Art. 21):</strong> You have the right to object at any time, on grounds relating to your particular situation, to processing based on our legitimate interests (GDPR Art. 6(1)(f)), such as diagnostic error reporting. You may also disable error reporting anytime in Settings → Privacy.
           </div>
           <ul>
-            <li><strong>Account Deletion &amp; Subscriptions:</strong> Delete your account permanently in-app (<em>Settings → My account → Delete account</em>) or via <a href="../delete-account/">lernfino.com/delete-account</a>. <strong>Deleting your account does not automatically cancel an active App Store or Google Play subscription; you must cancel separately in your store account settings.</strong></li>
             <li data-legal-translation="shared_apple_revocation"><strong>Sign in with Apple revocation.</strong> When a Lernfino account linked to Sign in with Apple is deleted, Lernfino revokes its Sign in with Apple authorization. If prompted, sign in again with the same Apple Account to complete deletion.</li>
-            <li><strong>Contact &amp; Supervisory Authorities:</strong> Submit requests to <code>support@lernfino.com</code> (answered within statutory deadlines, at most 30 days / 1 month). You also have the right to lodge a complaint with an EU/EEA Data Protection Authority or the Turkish Personal Data Protection Board (KVKK Kurulu).</li>
+            <li><strong>Response Timeframe:</strong> Requests regarding your rights are answered within statutory deadlines (at most 30 days / 1 month).</li>
           </ul>
 
           <h2>9. Security, Updates &amp; Contact</h2>
@@ -484,7 +567,7 @@
             All network traffic is encrypted with TLS / HTTPS; cloud tables use Row-Level Security (RLS), and device credentials use secure native storage. We may update this Policy as laws or features evolve and notify users of material changes.
           </p>
           <p>
-            <bdi data-legal-translation="privacy_effective_date"><strong>Effective / Last Updated Date:</strong> November 27, 2026</bdi><br />
+            <bdi data-legal-translation="privacy_effective_date"><strong>Effective / Last Updated Date:</strong> December 1, 2026</bdi><br />
             <strong>Email:</strong> <a href="mailto:support@lernfino.com">support@lernfino.com</a>
           </p>
         </article>
@@ -542,8 +625,8 @@
                 <tr>
                   <td><strong>Optionale KI-Auswertung</strong><br />Schreibtexte, Sprachaufnahmen, Transkripte, Punktzahlen und KI-Feedback</td>
                   <td>Optionale Schreib- und Sprechrückmeldung auf Wunsch volljähriger (18+) Nutzer</td>
-                  <td>Ausdrückliche Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, Apple 5.1.2(i))</td>
-                  <td>Roh-Audio wird im Arbeitsspeicher verarbeitet und nach Auswertung gelöscht; Transkripte/Feedback bis zur Kontolöschung (Google-API-Missbrauchsprotokolle max. 55 Tage)</td>
+                  <td>Ausdrückliche Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, Apple 5.1.2(i)) und Erbringung des angeforderten Dienstes</td>
+                  <td>Roh-Audio wird vorübergehend im Server-Arbeitsspeicher verarbeitet und nicht dauerhaft gespeichert; wartende Aufnahmen auf dem Gerät laufen nach 7 Tagen ab; Transkripte, Ergebnisse und Feedback bis zur Kontolöschung; Google kann Anfragen und Antworten für Sicherheits- und Missbrauchsprüfungen begrenzt protokollieren</td>
                 </tr>
                 <tr>
                   <td><strong>Abonnements &amp; Käufe</strong><br />Transaktions-IDs, Tarifstatus, Belegprüfung (Zahlungskartendaten werden von uns nicht eingesehen oder gespeichert)</td>
@@ -552,10 +635,28 @@
                   <td>Laufzeit des Tarifs zuzüglich gesetzlicher steuerlicher/handelsrechtlicher Aufbewahrungsfristen</td>
                 </tr>
                 <tr>
-                  <td><strong>Werbung (nur Gratis-Tarif)</strong><br />Werbe-ID (IDFA/AAID), ungefähre IP-Standortangabe, Gerätedaten, Werbeinteraktionen (Google AdMob)</td>
-                  <td>Anzeige und Messung von Werbung im kostenlosen Tarif</td>
-                  <td>Ausdrückliche Einwilligung für personalisierte Werbung (Art. 6 Abs. 1 lit. a DSGVO, ePrivacy Art. 5(3), iOS ATT); ohne Einwilligung nur nicht-personalisierte Werbung (NPA)</td>
-                  <td>Bis zum Widerruf der Einwilligung gemäß Google-AdMob-Richtlinien</td>
+                  <td><strong>Werbung (nur Gratis-Tarif)</strong><br />IP-Adressen und daraus abgeleiteter ungefährer Standort, Geräte- oder App-Kennungen, Werbeinteraktionen und technische Diagnosedaten; Android-Werbe-ID sofern verfügbar und zulässig (Google AdMob)</td>
+                  <td>Auslieferung, Frequenzsteuerung, Messung und Betrugsprävention bei Werbung im kostenlosen Tarif</td>
+                  <td>Einwilligung für Personalisierung und sonstige gesetzlich einwilligungsbedürftige Verarbeitungen (Art. 6 Abs. 1 lit. a DSGVO, ePrivacy Art. 5 Abs. 3, Art. 5/1 KVKK); nicht-personalisierte oder eingeschränkte Werbung soweit zulässig (auf iOS nur nicht-personalisierte Werbung; ATT-Erlaubnis wird nicht angefragt); berechtigtes Interesse für Betrugsprävention und Messung soweit anwendbar (Art. 6 Abs. 1 lit. f DSGVO)</td>
+                  <td>Es gelten die Aufbewahrungsregeln von Google für dessen Werbedaten</td>
+                </tr>
+                <tr>
+                  <td><strong>Nutzungsstatistiken</strong><br />Einrichtungs-, Lern-, Prüfungs-, KI-Einreichungstyp-, Angebots-, Kauf- und Werbeereignisse, Zeitstempel, App-Version, Plattform, Oberflächensprache, allgemeine Kategorie oder Dauer sowie zufällige Installations-ID (ohne Namen, Konto-ID, E-Mail, Werbe-ID, Antworten, Aufnahmen oder IP-Adressen in der Tabelle)</td>
+                  <td>Verbesserung der App (nach Volljährigkeitserklärung aktiv; unter Einstellungen → Datenschutz deaktivierbar)</td>
+                  <td>Berechtigtes Interesse soweit anwendbar bzw. Einwilligung soweit gesetzlich erforderlich (Art. 6 Abs. 1 lit. f, a DSGVO; Art. 5/2-f, 5/1 KVKK)</td>
+                  <td>Löschung aus der Supabase-Datenbank in Frankfurt innerhalb von <strong>180 Tagen</strong> nach Eingang</td>
+                </tr>
+                <tr>
+                  <td><strong>Soziales Profil, Freunde, Wochenligen &amp; Duelle</strong><br />Anzeigename, eindeutiges @Handle, Volljährigkeitsangabe, Einladungscode, Freundschaftsanfragen und -verbindungen, vordefinierte Reaktionen, Blockierungen, erste gültige Zeitzone, Liga-Zuweisung/Punkte/Versuche, Duellstatus und -ergebnis</td>
+                  <td>Bereitstellung angeforderter sozialer Funktionen, Freundesranglisten, Wochenligen und Freundschaftsduelle</td>
+                  <td>Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO, Art. 5/2-c KVKK, soweit anwendbar)</td>
+                  <td>Bis zur Kontolöschung (Liga-Versuche, die &gt;2 Tage vor dem wöchentlichen Wartungslauf begonnen wurden, werden beim nächsten erfolgreichen Wartungslauf entfernt; bei Kontolöschung werden Liga-Einstellungen, Mitgliedschaft, Punkte und Versuche gelöscht)</td>
+                </tr>
+                <tr>
+                  <td><strong>Soziale Meldungen &amp; Moderationsprotokolle</strong><br />Meldegrund, Datum, Prüfstatus, betroffene Kontoreferenzen sowie zum Zeitpunkt angezeigtes @Handle und Anzeigename der gemeldeten Person</td>
+                  <td>Prüfung von Beschwerden und Missbrauchsprävention</td>
+                  <td>Gegen Ihre Rechte abgewogenes berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO, Art. 5/2-f KVKK)</td>
+                  <td>Kontoreferenzen werden bei Kontolöschung entfernt; gemeldete Namen und das Moderationsprotokoll können ohne automatische Löschfrist unbefristet bestehen bleiben</td>
                 </tr>
                 <tr>
                   <td><strong>Absturz- und Fehlerberichte</strong><br />App-/OS-Version, parameterfreier Bildschirmpfad, Fehlerart/-meldung/-Trace (max. 4 KB), Oberflächensprache, Zeitstempel, zufällige Installations-ID</td>
@@ -602,37 +703,54 @@
             <strong>KI-Feedback melden.</strong> Die einzigen übermittelten Angaben zum Feedback sind die Ergebnis-ID, die Aufgaben-ID und der von Ihnen ausgewählte Grund. Die Meldung enthält zusätzlich technische Standardmetadaten. Es gilt dieselbe Aufbewahrungsfrist von 180 Tagen.
           </p>
           <p>
+            <strong>Nutzungsstatistiken.</strong> Zur Verbesserung der App zählt Lernfino Ereignisse wie abgeschlossene Einrichtungs- und Lernschritte, beendete Prüfungen, den Typ eingereichter KI-Auswertungen, Nutzungsdauer im Vordergrund, Angebots- und Kaufschritte, Tarifart, Werbeeinblendungen oder -belohnungen, Ladefehler bei Werbung sowie Rückkehrer am 1. und 7. Tag. Übermittelt werden Ereignis, Zeitstempel, App-Version, Plattform, Oberflächensprache, ggf. eine allgemeine Kategorie oder Dauer sowie eine von der App erzeugte zufällige Installations-ID. Ereignisse enthalten weder Ihren Namen, Ihre Konto-ID, E-Mail-Adresse, Werbe-ID, Lektions-/Prüfungs-ID, Antworttexte noch Sprachaufnahmen. Die Installations-ID wird nicht mit Ihrem Konto verknüpft. Supabase kann IP-Adressen in Netzwerk-Verbindungsprotokollen verarbeiten; in die Tabelle für Nutzungsstatistiken werden keine IP-Adressen geschrieben.
+          </p>
+          <p>
+            Die Messung ist standardmäßig aktiv, nachdem Sie erklärt haben, mindestens 18 Jahre alt zu sein. Solange Sie Ihr Alter nicht erklärt haben oder unter 18 Jahre alt sind, bleibt die Messung deaktiviert und ausstehende Ereignisse werden ohne Versand gelöscht. Unter Einstellungen → Datenschutz → Nutzungsstatistiken senden können Sie die Messung abschalten, um wartende Ereignisse zu löschen und keine neuen Ereignisse mehr zu senden. Bereits eingegangene Ereignisse werden innerhalb von 180 Tagen nach Eingang aus der Supabase-Datenbank in Frankfurt gelöscht. Nicht mit Ihrem Konto verknüpfte Nutzungsstatistiken sind im Kontoexport nicht enthalten und können einer Kontolöschung nicht einzeln zugeordnet werden.
+          </p>
+          <p>
             <strong>Cloud-Synchronisierung von Lerndaten.</strong> Wenn Sie angemeldet sind, synchronisiert Lernfino Ihre Schreibentwürfe und Formularantworten als Teil Ihres Lernfortschritts automatisch mit Supabase. Eine Einreichung an Google Gemini zur optionalen KI-Auswertung ist ein eigener Schritt und erfordert Ihre ausdrückliche Einwilligung.
+          </p>
+          <p>
+            <strong>Anzeigename, @Handle und Freunde.</strong> Wenn Sie soziale Funktionen nutzen, verknüpfen wir Ihren Anzeigenamen, Ihr eindeutiges @Handle, Ihre Volljährigkeitserklärung, Ihren Einladungscode, Freundschaftsanfragen und -verbindungen, vordefinierte Reaktionen, Blockierungen und zugehörige Zeitpunkte mit Ihrem Konto. Volljährige Mitglieder können berechtigten Konten Anfragen per @Handle senden. Sie entscheiden selbst, ob Sie Ihren Einladungscode teilen. Akzeptierte Freunde können Ihr @Handle, Ihren Anzeigenamen sofern sichtbar, Ihr Niveau, Ihre Serie und eine Aktivitätsübersicht der letzten sieben Tage sehen. Unangemessene Namen können gefiltert oder ausgeblendet werden. Ihre E-Mail-Adresse und Ihr Geburtsdatum werden auf Freundesbildschirmen nicht angezeigt. Wir verarbeiten diese Daten zur Bereitstellung der von Ihnen angeforderten sozialen Funktionen (Art. 6 Abs. 1 lit. b DSGVO, Art. 5/2-c KVKK, soweit anwendbar).
+          </p>
+          <p>
+            <strong>Melden und Blockieren.</strong> Eine Meldung speichert Grund, Datum, Prüfstatus, betroffene Kontoreferenzen sowie das zum Zeitpunkt der Meldung geltende @Handle und den Anzeigenamen der gemeldeten Person. Autorisiertes Personal nutzt diese Angaben zur Prüfung von Beschwerden und zur Missbrauchsprävention (berechtigte Interessen im Abgleich mit Ihren Rechten gemäß Art. 6 Abs. 1 lit. f DSGVO und Art. 5/2-f KVKK). Durch Blockieren werden soziale Interaktionen mit den betreffenden Konten eingeschränkt. Das Absenden einer Meldung blockiert das gemeldete Konto für Sie sofort. Ein @Handle, das innerhalb kurzer Zeit von mehreren verschiedenen Konten gemeldet wird, kann bis zur Prüfung automatisch ausgeblendet werden. Bei Kontolöschung wird die Referenz des gelöschten Kontos als meldende oder gemeldete Person entfernt. Ein Name kann dennoch eine Person identifizierbar machen. Gemeldete Namensangaben und der Moderationseintrag können auch nach Kontolöschung erhalten bleiben. Da keine automatische Löschfrist besteht, können diese Aufzeichnungen unbefristet aufbewahrt werden.
+          </p>
+          <p>
+            <strong>Wochenligen.</strong> Die Teilnahme an einer Ligagruppe ist für berechtigte Konten standardmäßig aktiviert. Zur Berechnung Ihrer Punkte verknüpfen wir Aktivitäten und Versuche aus berechtigten Lernaufgaben mit Ihrem Konto. Liga-Zuweisung, Wochenpunkte und Rang werden gespeichert. Mitglieder Ihrer Ligagruppe können Ihr @Handle, Ihre XP und Ihren Rang auch dann sehen, wenn sie nicht mit Ihnen befreundet sind. Akzeptierte Freunde sehen diese Informationen in den wöchentlichen und gesamten Freundesranglisten. Hat das System Ihnen ein Handle zugewiesen, wird dieses in den Ranglisten angezeigt. Unter Einstellungen → Wochenliga → Ligen beitreten können Sie die Sichtbarkeit in Ihrer Ligagruppe deaktivieren. Freundesranglisten sind von dieser Einstellung unabhängig.
+          </p>
+          <p>
+            Liga-Punkte und Mitgliedschaftseinträge können bis zur Löschung Ihres Kontos bestehen bleiben. Für den Punkteverlauf gibt es keinen automatischen Ablauf. Der wöchentliche Wartungslauf entfernt Versuche, die mehr als zwei Tage vor seiner Ausführung begonnen wurden. Versuche können bis zum nächsten erfolgreichen Wartungslauf verbleiben. Beim Löschen Ihres Kontos werden Ihre Liga-Einstellungen, Mitgliedschaft, Punkte und Versuche entfernt.
+          </p>
+          <p>
+            <strong>Freundschaftsduelle.</strong> Wenn Sie ein Duell spielen, verarbeiten wir Referenzen der teilnehmenden Konten, den Spielstatus, Spielaktivitäten und das Ergebnis, um Einladung und Match auszuführen, Resultate anzuzeigen und Streitfälle zu prüfen. Ihr Gegner kann auf dem Duellbildschirm Ihr @Handle bzw. den angezeigten Platzhalter, den Matchstatus und das Ergebnis sehen.
           </p>
 
           <h2>3. KI-Transparenz (EU AI Act Art. 50) &amp; Mikrofonnutzung</h2>
           <ul>
             <li><strong>KI-generierte Sprachausgabe:</strong> Alle Wort-Audios, Hörgeschichten und Übungssprecher in Lernfino sind KI-generiert; es werden keine Stimmen realer Personen geklont.</li>
-            <li><strong>Mikrofon &amp; Spracherkennung:</strong> Lokale Sprachaufnahmen bleiben auf Ihrem Gerät. Die Spracherkennung nutzt den Dienst des jeweiligen Betriebssystems (Apple/Google) und benötigt je nach Gerät Internet.</li>
-            <li><strong>Kostenpflichtiger Google Gemini API-Tarif:</strong> Optionale Schreib- und Sprechauswertungen werden erst nach Ihrer ausdrücklichen Einwilligung über Supabase an den <strong>kostenpflichtigen Google Gemini API-Tarif</strong> gesendet. Gemäß diesen Bedingungen werden Ihre Eingaben und Ergebnisse nicht zum Training oder zur Verbesserung von Google-Modellen verwendet; Google kann zur Missbrauchs- und Sicherheitsprüfung Protokolle bis zu 55 Tage vorhalten. Roh-Audio wird im Server-Arbeitsspeicher verarbeitet und nach Auswertung gelöscht; Transkript und Feedback bleiben bis zur Kontolöschung im Konto gespeichert.</li>
-            <li><strong>KI-Audiowarteschlange auf dem Gerät.</strong> Wartende Sprachaufnahmen laufen nach 7 Tagen ab. Die App entfernt sie nach erfolgreicher Auswertung oder bei der ersten Prüfung der Warteschlange nach Ablauf der Frist. Zum vorzeitigen Löschen öffnen Sie <strong>Üben → KI-Sprechprüfung → Wartet auf Versand</strong> und wählen bei der Aufnahme <strong>Wartende Einreichung löschen</strong>.</li>
+            <li><strong>KI-Auswertung und Audiospeicherung.</strong> Optionale Sprechauswertungen erfordern eine Mikrofonberechtigung und Ihre gesonderte ausdrückliche Einwilligung. Die Sprachaufnahme oder Schreibantwort sowie die zur Bewertung der Aufgabe erforderlichen Angaben werden über Supabase an den kostenpflichtigen Google Gemini API-Tarif gesendet. Der Lernfino-Server verarbeitet Roh-Audio für die Anfrage im Arbeitsspeicher und speichert es nicht als dauerhafte Audiodatei. Eine auf Ihrem Gerät wartende Aufnahme läuft nach sieben Tagen ab. Die App löscht sie nach erfolgreicher Auswertung oder bei der ersten Prüfung der Warteschlange nach Ablauf der Frist. Sie können eine wartende Aufnahme im Bereich für wartende Einreichungen auf dem KI-Sprechbildschirm früher entfernen. Ergebnisse, Transkripte und Feedback können in Ihrem Lernverlauf gespeichert bleiben und werden bei Kontolöschung entfernt. Gemäß den Bedingungen für den kostenpflichtigen API-Tarif verwendet Google Ihre Eingaben und Ausgaben nicht zur Verbesserung seiner Produkte. Google kann Anfragen und Antworten für einen begrenzten Zeitraum unter anderem zu Sicherheits- und Missbrauchsprüfungen protokollieren. Sie können Ihre Einwilligung jederzeit in den KI-Datenschutzeinstellungen der App widerrufen.</li>
             <li><strong>Keine Biometrie &amp; keine amtlichen Noten:</strong> Es werden keine Stimmabdrücke zur eindeutigen Identifizierung erstellt (Art. 9 DSGVO) und keine Emotionserkennung durchgeführt. KI-Punktzahlen sind unverbindliche Lernhilfen, keine offiziellen Prüfungsergebnisse und keine automatisierten Entscheidungen mit rechtlicher Wirkung (Art. 22 DSGVO). Bitte teilen Sie keine sensiblen persönlichen Daten oder Daten Dritter in den Übungen.</li>
           </ul>
 
-          <h2>4. Werbeeinstellungen, Google UMP &amp; Apple ATT</h2>
+          <h2>4. Werbung und Datenschutzeinstellungen für Werbung</h2>
           <p>
-            In der kostenlosen Version wird Werbung über <strong>Google AdMob</strong> geschaltet (Plus, Pro und aktiver Exam Pass sind werbefrei). Informationen zur Datennutzung durch Google finden Sie unter: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Wie Google Daten von Websites oder Apps verwendet</a>.
+            Im kostenlosen Tarif der mobilen App kann Nutzern, die bestätigt haben, mindestens 18 Jahre alt zu sein, und deren Gratis-Status verifiziert wurde, Werbung über Google AdMob angezeigt werden. Nutzer mit Plus, Pro oder einem aktiven Exam Pass erhalten keine Werbung. AdMob kann für Auslieferung, Frequenzsteuerung, Messung und Betrugsprävention IP-Adressen sowie daraus abgeleitete ungefähre Standortdaten, Geräte- oder App-Kennungen, Werbeinteraktionen und technische Diagnosedaten verarbeiten. Die Android-Werbe-ID kann verarbeitet werden, sofern verfügbar und durch geltende Einwilligungen erlaubt. Für seine Werbedaten gelten die eigenen Aufbewahrungsregeln von Google. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Wie Google Informationen von Websites oder Apps verwendet, die unsere Dienste nutzen</a>
           </p>
-          <ul>
-            <li><strong>EWR, Vereinigtes Königreich &amp; Schweiz:</strong> Vor der Werbeschaltung wird der zertifizierte <strong>Google-UMP-Einwilligungsdialog</strong> angezeigt.</li>
-            <li><strong>Außerhalb des EWR (einschließlich Türkei):</strong> Vor personalisierter Werbung wird eine gesonderte Einwilligung eingeholt; bei Ablehnung wird ausschließlich <strong>nicht-personalisierte Werbung (NPA)</strong> angezeigt.</li>
-            <li><strong>iOS App Tracking Transparency (ATT):</strong> Auf iOS erfolgt kein Tracking und es wird nur nicht-personalisierte Werbung gezeigt, sofern Sie nicht über Apple ATT zustimmen.</li>
-            <li><strong>Widerruf:</strong> Sie können Ihre Einstellungen jederzeit unter <strong>Einstellungen → Datenschutz → Datenschutz für Werbung</strong> ändern oder widerrufen.</li>
-          </ul>
+          <p>
+            Wo erforderlich (z. B. im EWR, im Vereinigten Königreich und in der Schweiz), zeigt Google User Messaging Platform (UMP) Werbeeinstellungen an. Unter Android fragen wir dort, wo kein UMP-Formular nötig ist, gesondert nach Ihrer Präferenz zur Personalisierung. Wenn Sie ablehnen, wird – soweit zulässig – nicht-personalisierte oder eingeschränkte Werbung gezeigt. Auf iOS verfolgen wir Sie nicht über Apps oder Websites anderer Unternehmen hinweg und fordern ausschließlich nicht-personalisierte Werbung an. Eine Apple-ATT-Berechtigung (App Tracking Transparency) wird nicht angefragt. Ihre Einstellungen können Sie unter <strong>Einstellungen → Datenschutz → Datenschutz für Werbung</strong> verwalten. Ihre Auswahl beeinträchtigt nicht den Zugang zu den grundlegenden Lernfunktionen.
+          </p>
 
           <h2 id="waitlist-privacy-de">5. Einträge aus der früheren Warteliste</h2>
           <p>Die mit Ihrer ausdrücklichen Einwilligung für Start-Benachrichtigungen erhobenen Daten umfassen Ihre E-Mail-Adresse, den Anmeldezeitpunkt, die Sprache der Website und, falls angegeben, Ihr gewünschtes Deutschniveau. Die Einträge wurden über Google Apps Script in Google Sheets (Google LLC, USA) gespeichert. Sie werden spätestens <strong>6 Monate</strong> nach dem Start oder unverzüglich nach Widerruf Ihrer Einwilligung gelöscht. Zum Widerruf schreiben Sie an <a href="mailto:support@lernfino.com">support@lernfino.com</a>.</p>
 
           <h2>6. Dienstleister &amp; Drittlandübermittlung</h2>
           <ul>
-            <li><strong>Supabase:</strong> Kontoverwaltung, Authentifizierung und Cloud-Synchronisierung (<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>).
+            <li><strong>Supabase:</strong> Kontoverwaltung, Authentifizierung, Cloud-Synchronisierung, soziale Profile, Verbindungen, Liga-/Duell- und Moderationsprotokolle sowie Nutzungsstatistiken (<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>).
               <div data-hosting-disclosure lang="de">Lernfino nutzt für Konten und die Cloud-Synchronisierung Supabase am Standort Frankfurt am Main (Deutschland, EU, AWS eu-central-1). Automatische Fehlerberichte werden an Supabase in derselben Region gesendet.</div>
             </li>
+            <li><strong>Andere Lernfino-Nutzer:</strong> Bei Nutzung sozialer Funktionen, Wochenligen oder Freundschaftsduellen andere Lernfino-Nutzer, die Daten innerhalb der Funktion sehen können: Akzeptierte Freunde sehen Ihr @Handle, Ihren Anzeigenamen sofern sichtbar, Ihr Niveau, Ihre Serie und eine Aktivitätsübersicht der letzten sieben Tage; Mitglieder Ihrer Ligagruppe sehen Ihr @Handle, Ihre XP und Ihren Rang; Duellgegner sehen Ihr @Handle bzw. den Platzhalter, den Spielstatus und das Ergebnis.</li>
             <li><strong>Google LLC (USA):</strong> Kostenpflichtige Gemini API, Google AdMob (<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">partner-sites</a>), Mit Google anmelden, Google Sheets (Einträge aus der früheren Warteliste) (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>).</li>
             <li><strong>RevenueCat Inc. (USA):</strong> Validierung von In-App-Käufen (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>).</li>
             <li><strong>Paddle.com Market Limited (Vereinigtes Königreich):</strong> Zahlungsdienstleister und Merchant of Record für Web-Käufe. Paddle verarbeitet Zahlungs-, Abrechnungs- und Steuerdaten, um Zahlungen einzuziehen, Rechnungen auszustellen, Betrug zu verhindern und Erstattungen abzuwickeln; dabei handelt es sich für uns um einen Auftragsverarbeiter für Zahlungsdaten und, hinsichtlich der eigenen gesetzlichen Pflichten als Merchant of Record, um einen eigenständigen Verantwortlichen. Lernfino erhält nur Bestell- und Abodaten, nicht deine vollständigen Kartendaten (<a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener noreferrer">Datenschutzhinweise</a>).</li>
@@ -643,23 +761,31 @@
           <p>
             <strong>Übermittlungsgarantien:</strong> Übermittlungen außerhalb des EWR/UK stützen sich auf das EU-US Data Privacy Framework (sofern zertifiziert), EU-Standardvertragsklauseln (2021/914) und Auftragsverarbeitungsverträge (DPA). Übermittlungen aus der Türkei unterliegen Art. 9 KVKK.
           </p>
+          <p>
+            <strong>Internationale Übermittlung von KI-Daten:</strong> Für die optionale KI-Auswertung werden die Sprachaufnahme oder Schreibantwort sowie die erforderlichen Aufgabeninformationen über Supabase an die kostenpflichtige Google Gemini API gesendet. Google kann diese Daten in Ländern verarbeiten, in denen das Unternehmen Einrichtungen betreibt. Für Übermittlungen personenbezogener Daten außerhalb der Türkei gilt Art. 9 des türkischen KVKK, und für Drittlandübermittlungen im Anwendungsbereich der DSGVO gilt Kapitel V DSGVO. Zu den verfügbaren Garantien gehören KVKK-Standardverträge und Standardvertragsklauseln der Europäischen Kommission. Wenden Sie sich an <a href="mailto:support@lernfino.com">support@lernfino.com</a>, um Auskunft über die jeweils eingesetzte Garantie und den Zugang zu einer Kopie zu erhalten.
+          </p>
 
           <h2>7. Altersgrenze (18+)</h2>
           <p>
-            Lernfino richtet sich ausschließlich an Erwachsene ab <strong>18 Jahren</strong>. Beim ersten Öffnen erfolgt eine neutrale Altersprüfung über das Geburtsjahr; Personen unter 18 Jahren erhalten keinen Zugang. Bei Kenntnis über Daten Minderjähriger wenden Sie sich bitte an <code>support@lernfino.com</code>.
+            <strong>Altersanforderung.</strong> Lernfino richtet sich an Personen ab 18 Jahren. Die App fragt nach Ihrem Geburtsjahr und im Schwellenbereich gegebenenfalls nach Geburtsmonat und -tag. Diese Angaben sowie das Ergebnis werden auf Ihrem Gerät gespeichert. Die Prüfung beruht auf dem von Ihnen angegebenen Alter. Bei Angabe eines Alters unter 18 Jahren sperrt die App den Zugang. Bis zu Ihrer Volljährigkeitserklärung und bei Angabe unter 18 Jahren sind Cloud-Synchronisierung von Lerndaten, soziale Funktionen, Duelle und Nutzungsmessung deaktiviert. In Ihrem sozialen Konto wird statt des Geburtsdatums Ihr Volljährigkeitsstatus gespeichert. Zusätzliche serverseitige Schutzmaßnahmen beschränken bei als minderjährig bekannten Konten die freie Wahl von @Handles, die Handle-Suche und das Teilen von Anzeigenamen. Werbung wird erst nach einer Volljährigkeitserklärung angefordert. Wenn Sie vermuten, dass wir Daten eines Kindes verarbeitet haben, schreiben Sie an <a href="mailto:support@lernfino.com">support@lernfino.com</a>.
           </p>
 
           <h2>8. Ihre Rechte (DSGVO Art. 15–22 &amp; türkisches KVKK Art. 11)</h2>
           <p>
-            Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit als JSON (<em>Einstellungen → Lernfortschritt sichern</em> bzw. <em>Einstellungen → Datenschutz → Meine Daten exportieren</em>), Widerruf erteilter Einwilligungen sowie auf die gesetzlichen Auskunfts-, Berichtigungs-, Löschungs-, Widerspruchs- und Schadensersatzrechte gemäß Art. 11 des türkischen KVKK.
+            <strong>Ihre Rechte nach KVKK und DSGVO.</strong> Nach Art. 11 des türkischen KVKK können Sie Auskunft darüber verlangen, ob Ihre Daten verarbeitet werden, Informationen über Verarbeitung und Zwecke sowie Empfänger verlangen, die Berichtigung unvollständiger oder unrichtiger Daten sowie gegebenenfalls Löschung oder Vernichtung und Benachrichtigung der Empfänger beantragen. Sie können nachteiligen Ergebnissen aus ausschließlich automatisierter Analyse widersprechen und bei unrechtmäßiger Verarbeitung Schadensersatz verlangen. Nach der DSGVO stehen Ihnen – soweit anwendbar – die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch sowie Schutzmaßnahmen bei ausschließlich automatisierten Entscheidungen zu. Erteilte Einwilligungen können Sie jederzeit widerrufen, ohne dass die Rechtmäßigkeit bis zum Widerruf berührt wird. Verarbeitungen auf Grundlage berechtigter Interessen können Sie aus Gründen Ihrer besonderen Situation widersprechen. Zur Ausübung Ihrer Rechte kontaktieren Sie bitte <a href="mailto:support@lernfino.com">support@lernfino.com</a>. Sie können Beschwerde bei der zuständigen DSGVO-Aufsichtsbehörde oder beim türkischen Datenschutzrat (KVKK Kurulu) einlegen.
+          </p>
+          <p>
+            <strong>Kontolöschung &amp; Datenexport.</strong> Starten Sie die Löschung unter Einstellungen → Mein Konto → Konto löschen oder über die <a href="../delete-account/">Konto-Löschseite</a>. Gegebenenfalls ist eine Identitätsprüfung erforderlich. Wir löschen das mit dem Konto verknüpfte Profil, Lernaufzeichnungen und soziale Verbindungen. Außerdem beantragen wir die Löschung des Kundendatensatzes bei unserem Abo-Anbieter (RevenueCat); schlägt diese Anfrage fehl, wird sie erneut versucht. Wie Moderationsprotokolle und andere nach Kontolöschung verbleibende Aufzeichnungen aufbewahrt werden, ist in dieser Erklärung beschrieben. Store-Abonnements müssen gesondert über den jeweiligen Store gekündigt werden. Lerndaten können Sie unter Einstellungen → Meine Daten oder Einstellungen → Datenschutz als JSON herunterladen. Für einen verifizierten Auskunfts- oder Übertragbarkeitsantrag zu Kontodaten, sozialen Daten oder sonstigen nicht im Backup enthaltenen Daten wenden Sie sich an <a href="mailto:support@lernfino.com">support@lernfino.com</a>.
+          </p>
+          <p>
+            <strong>Backup-Umfang:</strong> Wenn Sie angemeldet sind und soziale Daten abgerufen werden können, enthält Ihr JSON-Lernbackup einen sozialen Abschnitt. Dieser enthält Ihr eigenes @Handle und Ihren erklärten Volljährigkeitsstatus, die geteilten @Handles und Freundschaftsbeginnzeiten akzeptierter, nicht blockierter Freunde sowie Art, Datum und geteilte @Handles von Reaktionen, die Sie mit nicht blockierten Konten ausgetauscht haben. Gemeinsame Serien sind nur für die beiden Mitglieder einer akzeptierten, nicht blockierten Freundschaft sichtbar. Das Backup enthält die aktuelle und beste gemeinsame Serie, ob beide heute gelernt haben, und den letzten verifizierten gemeinsamen Lerntag. Die erste gültige Gerätezeitzone wird in Ihrem Konto gespeichert, um den Lerntag beim Start eines Tickets zu bestimmen. Sie können außerdem Ihre eigenen Liga-Einstellungen, Mitgliedschaften, Punkte und Versuche exportieren. Für soziale Daten außerhalb des Backups nutzen Sie bitte den oben beschriebenen verifizierten Support-Antrag.
           </p>
           <div class="callout-box callout-navy">
             <strong>Besonderes Widerspruchsrecht (Art. 21 DSGVO):</strong> Sie haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung Ihrer Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (z. B. Fehlerberichte) Widerspruch einzulegen. Fehlerberichte lassen sich zudem direkt unter Einstellungen → Datenschutz deaktivieren.
           </div>
           <ul>
-            <li><strong>Kontolöschung &amp; Abonnements:</strong> Sie können Ihr Konto in der App (<em>Einstellungen → Mein Konto → Konto löschen</em>) oder über <a href="../delete-account/">lernfino.com/delete-account</a> dauerhaft löschen. <strong>Die Kontolöschung kündigt aktive App-Store- oder Google-Play-Abonnements nicht automatisch; diese müssen gesondert im Store gekündigt werden.</strong></li>
             <li><strong>Widerruf der Apple-Anmeldeberechtigung.</strong> Bei Löschung eines Lernfino-Kontos, das mit „Mit Apple anmelden“ verknüpft ist, widerruft Lernfino auch diese Anmeldeberechtigung. Wenn die App Sie dazu auffordert, melden Sie sich mit demselben Apple Account erneut an, um die Löschung abzuschließen.</li>
-            <li><strong>Kontakt &amp; Beschwerderecht:</strong> Anfragen an <code>support@lernfino.com</code> werden innerhalb der gesetzlichen Fristen (spätestens 30 Tage / 1 Monat) beantwortet. Sie haben zudem das Recht auf Beschwerde bei einer EU/EWR-Datenschutzaufsichtsbehörde sowie beim türkischen Datenschutzrat (<strong>KVKK Kurulu</strong>).</li>
+            <li><strong>Antwortfrist:</strong> Anfragen zu Ihren Rechten an <a href="mailto:support@lernfino.com">support@lernfino.com</a> werden innerhalb der gesetzlichen Fristen (spätestens 30 Tage / 1 Monat) beantwortet.</li>
           </ul>
 
           <h2>9. Datensicherheit, Änderungen &amp; Kontakt</h2>
@@ -667,7 +793,7 @@
             Alle Verbindungen sind per TLS / HTTPS verschlüsselt; Cloud-Daten sind durch Row-Level Security (RLS) geschützt. Über wesentliche Änderungen dieser Datenschutzerklärung informieren wir Sie rechtzeitig.
           </p>
           <p>
-            <strong>Stand / Aktualisiert am:</strong> 27. November 2026<br />
+            <strong>Stand / Aktualisiert am:</strong> 1. Dezember 2026<br />
             <strong>E-Mail:</strong> <a href="mailto:support@lernfino.com">support@lernfino.com</a>
           </p>
         </article>
