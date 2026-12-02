@@ -1,4 +1,25 @@
 User-agent: *
 Allow: /
 
+User-agent: ia_archiver
+Disallow: /imprint/
+
+User-agent: archive.org_bot
+Disallow: /imprint/
+
+User-agent: CCBot
+Disallow: /imprint/
+
+User-agent: GPTBot
+Disallow: /imprint/
+
+User-agent: Google-Extended
+Disallow: /imprint/
+
+User-agent: ClaudeBot
+Disallow: /imprint/
+
+User-agent: PerplexityBot
+Disallow: /imprint/
+
 Sitemap: https://lernfino.com/sitemap.xml

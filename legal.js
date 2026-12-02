@@ -558,6 +558,24 @@ const HOSTING_DISCLOSURES = {
   "zh": "Lernfino 使用位于德国法兰克福（欧盟，AWS eu-central-1）的 Supabase 服务处理账户和云同步。自动错误报告会发送至同一区域的 Supabase 服务器。"
 };
 
+const IMPRINT_ADDRESS_LABELS = {
+  tr: "Posta adresini göster",
+  en: "Show postal address",
+  de: "Postanschrift anzeigen",
+  es: "Mostrar dirección postal",
+  pt: "Mostrar endereço postal",
+  fr: "Afficher l’adresse postale",
+  it: "Mostra indirizzo postale",
+  pl: "Pokaż adres pocztowy",
+  ar: "إظهار العنوان البريدي",
+  ru: "Показать почтовый адрес",
+  uk: "Показати поштову адресу",
+  hi: "डाक पता दिखाएँ",
+  vi: "Hiện địa chỉ bưu chính",
+  id: "Tampilkan alamat pos",
+  zh: "显示邮寄地址"
+};
+
 let legalCurrentLang = "tr";
 const legalPolicyOriginals = new WeakMap();
 
@@ -679,13 +697,19 @@ function setLegalLanguage(chosen) {
     btn.setAttribute("aria-pressed", String(active));
   });
 
-  // 3. Show/hide language-specific content blocks: [data-lang-content="tr|en|de"]
+  // 3. Show the matching article and move the address control to it.
+  const imprintControl = document.getElementById("imprint-address-control");
   document.querySelectorAll("[data-lang-content]").forEach((block) => {
-    const targetLang = block.getAttribute("data-lang-content");
-    if (targetLang === lang) {
-      block.style.display = "";
-    } else {
-      block.style.display = "none";
+    const active = block.getAttribute("data-lang-content") === lang;
+    block.style.display = active ? "" : "none";
+    const addressSlot = block.querySelector("[data-imprint-address]");
+    if (active && imprintControl && addressSlot) {
+      const button = imprintControl.querySelector("button");
+      button.textContent = IMPRINT_ADDRESS_LABELS[chosen];
+      button.lang = chosen;
+      button.dir = direction;
+      addressSlot.append(imprintControl);
+      addressSlot.hidden = false;
     }
   });
 
@@ -797,6 +821,23 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   window.addEventListener("hashchange", scrollToWaitlistPrivacy);
+
+  const imprintControl = document.getElementById("imprint-address-control");
+  if (imprintControl) {
+    const button = imprintControl.querySelector("button");
+    const address = document.getElementById("imprint-address");
+    button.addEventListener("click", () => {
+      const decoder = new TextDecoder();
+      address.textContent = imprintControl.dataset.addressParts.split(" ").map((part) => {
+        const bytes = atob([...part].reverse().join(""));
+        return decoder.decode(Uint8Array.from(bytes, (byte) => byte.charCodeAt(0)));
+      }).join(", ");
+      address.hidden = false;
+      button.setAttribute("aria-expanded", "true");
+      address.focus();
+      button.hidden = true;
+    }, { once: true });
+  }
 
   // 5. Initial language render
   setLegalLanguage(detectLegalLang());
