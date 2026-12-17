@@ -26,6 +26,7 @@ const LEGAL_I18N = {
     "meta.version": "Sürüm: 1.0 (Mağaza Yayını)",
     "meta.termsUpdated": "Son Güncelleme: 1 Aralık 2026",
     "meta.paddleUpdated": "Son Güncelleme: 27 Kasım 2026",
+    "meta.v44Updated": "Son güncelleme 13 Aralık 2026",
     "meta.seller": "Web satıcısı: Paddle (Merchant of Record)",
 
     // Footer
@@ -81,7 +82,7 @@ const LEGAL_I18N = {
     "imprint.title": "Künye",
     "imprint.subtitle": "DDG § 5, MStV § 18 ve 6563 sayılı Kanun kapsamında lernfino.com ve Lernfino mobil uygulamalarına ilişkin işletmeci ve iletişim bilgileri.",
     "pricing.title": "Fiyatlandırma",
-    "pricing.subtitle": "Lernfino Ücretsiz, Plus, Pro ve 12 haftalık Sınav Pass: kapsamlar, fiyatlar, ücretsiz deneme, yenileme ve iptal koşulları.",
+    "pricing.subtitle": "Lernfino Ücretsiz, Plus, Pro ve 12 haftalık Sınav Pass: kapsamlar, fiyatlar, lansman teklifi, yenileme ve iptal koşulları.",
     "pricing.cardBadge": "LERNFINO PLANLARI VE FİYATLAR",
     "refund.title": "İade Politikası",
     "refund.subtitle": "Web satın alımlarında 14 gün içinde iade talebi, mağaza satın alımları ve yasal cayma hakkı. Web satıcısı: Paddle (Merchant of Record).",
@@ -109,6 +110,7 @@ const LEGAL_I18N = {
     "meta.version": "Version: 1.0 (Store Release)",
     "meta.termsUpdated": "Last Updated: December 1, 2026",
     "meta.paddleUpdated": "Last Updated: November 27, 2026",
+    "meta.v44Updated": "Last updated December 13, 2026",
     "meta.seller": "Web seller: Paddle (Merchant of Record)",
 
     // Footer
@@ -164,7 +166,7 @@ const LEGAL_I18N = {
     "imprint.title": "Legal Notice",
     "imprint.subtitle": "Operator and contact disclosures pursuant to German DDG § 5, MStV § 18, and Turkish Law No. 6563 for lernfino.com and the Lernfino mobile applications.",
     "pricing.title": "Pricing",
-    "pricing.subtitle": "Lernfino Free, Plus, Pro and the 12-week Exam Pass: what is included, prices, free trial, renewal and cancellation terms.",
+    "pricing.subtitle": "Lernfino Free, Plus, Pro and the 12-week Exam Pass: what is included, prices, the launch offer, renewal and cancellation terms.",
     "pricing.cardBadge": "LERNFINO PLANS & PRICING",
     "refund.title": "Refund Policy",
     "refund.subtitle": "Refund requests within 14 days for web purchases, store purchases and the statutory right of withdrawal. Web seller: Paddle (Merchant of Record).",
@@ -247,7 +249,7 @@ const LEGAL_I18N = {
     "imprint.title": "Impressum",
     "imprint.subtitle": "Angaben gemäß § 5 DDG, § 18 Abs. 2 MStV sowie dem türkischen Gesetz Nr. 6563 für lernfino.com und die mobilen Lernfino-Apps.",
     "pricing.title": "Preise",
-    "pricing.subtitle": "Lernfino Kostenlos, Plus, Pro und der 12-Wochen-Prüfungs-Pass: Leistungsumfang, Preise, Gratis-Testphase, Verlängerung und Kündigung.",
+    "pricing.subtitle": "Lernfino Kostenlos, Plus, Pro und der 12-Wochen-Prüfungs-Pass: Leistungsumfang, Preise, Startangebot, Verlängerung und Kündigung.",
     "pricing.cardBadge": "LERNFINO PLÄNE & PREISE",
     "refund.title": "Erstattungsrichtlinie",
     "refund.subtitle": "Erstattungsanfragen innerhalb von 14 Tagen bei Web-Käufen, Store-Käufe und das gesetzliche Widerrufsrecht. Verkäufer im Web: Paddle (Merchant of Record).",
@@ -661,7 +663,7 @@ function setLegalLanguage(chosen) {
   // 1. Update text elements with [data-i18n]
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    const val = LEGAL_I18N[lang][key];
+    const val = LEGAL_I18N[lang][key] ?? (key === "meta.v44Updated" ? LEGAL_I18N.en[key] : undefined);
     const translation = policyTranslations?.[key];
     if (translation !== undefined) {
       el.textContent = translation;
@@ -669,6 +671,7 @@ function setLegalLanguage(chosen) {
       el.dir = direction;
     } else if (val !== undefined) {
       el.innerHTML = val;
+      if (key === "meta.v44Updated") el.lang = lang === "tr" ? "tr" : "en";
       if (key === "meta.dataPolicyUpdated" || key === "meta.privacyUpdated") {
         el.removeAttribute("lang");
         el.removeAttribute("dir");
@@ -700,7 +703,7 @@ function setLegalLanguage(chosen) {
   // 3. Show the matching article and move the address control to it.
   const imprintControl = document.getElementById("imprint-address-control");
   document.querySelectorAll("[data-lang-content]").forEach((block) => {
-    const active = block.getAttribute("data-lang-content") === lang;
+    const active = block.dataset.langContent.split(" ").includes(lang);
     block.style.display = active ? "" : "none";
     const addressSlot = block.querySelector("[data-imprint-address]");
     if (active && imprintControl && addressSlot) {

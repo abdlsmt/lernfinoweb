@@ -1,5 +1,7 @@
 # SITE-PADDLE metin çevirisi (12 dil)
 
+> 27 Kasım 2026 çeviri arşivi. V44 fiyatlandırma ve ürün metinleri için `v44-site-guncelle.json` kullanılır.
+
 Kapsam: lernfino.com ana sayfası, /pricing/, /refund/, /terms/ 3. bölüm (web abonelikleri ve Paddle), /privacy/ Paddle satırı ve sağlayıcı maddesi, ortak yasal sayfa anahtarları. Şu an bu 12 dilde ilgili sayfalar **İngilizce** gösterilir; çeviriler gelince sayfalara işlenecektir.
 
 ## Talimat

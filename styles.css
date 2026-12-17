@@ -2051,6 +2051,10 @@ html:has(.app-gallery-dialog[open]) {
   white-space: nowrap;
 }
 
+.legal-table tbody th[scope="row"] {
+  text-align: start;
+}
+
 .legal-table tbody tr:last-child td {
   border-bottom: 0;
 }
@@ -3319,6 +3323,19 @@ html:has(.app-gallery-dialog[open]) {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
   margin-top: 28px;
+}
+
+.product-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.pricing-plan-grid {
+  margin-bottom: 24px;
+}
+
+.product-ai-label {
+  color: var(--ink-secondary);
+  font-weight: 700;
 }
 
 .live-feature-card {
