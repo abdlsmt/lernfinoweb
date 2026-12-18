@@ -1,22 +1,22 @@
 /* ==========================================================================
-   Lernfino Official Coming Soon Website — Interactive Engine (TR | EN | DE)
+   Lernfino Website — Interactive Engine (TR | EN | DE)
    Features German audio and contextual dictionary preview
    ========================================================================== */
 
 const I18N = {
   tr: {
-    pageTitle: "Lernfino · A1–C1 Almanca ve Sınav Hazırlığı · Çok yakında",
+    pageTitle: "Lernfino · A1–C1 Almanca ve Sınav Hazırlığı · Yayında",
     "nav.demo": "Canlı Demo",
     "nav.features": "Özellikler",
     "nav.how": "Nasıl Çalışır?",
     "nav.channel": "YouTube",
     "nav.launch": "Lansman",
     "nav.tools": "Çalışma Araçları",
-    "nav.cta": "Haberdar Ol",
+
     "nav.compare": "Uygulamada Bugün",
     "compare.eyebrow": "UYGULAMADA BUGÜN",
     "compare.title": "Lernfino'da Öne Çıkanlar",
-    "compare.subtitle": "Uygulamada seni bekleyen temel modüller. Android ve iOS için herkese açık yayın çok yakında.",
+    "compare.subtitle": "Lernfino’da kullanabileceğiniz özellikleri keşfedin.",
     "compare.c1Title": "Öğrenme yolu (A1–C1)",
     "compare.c1Desc": "Diyalog, hikâye, kelime ve gramer üniteleri. Yazma, konuşma ve rol oyunları için ücretsiz, cihaz içi otomatik değerlendirme.",
     "compare.c2Title": "Sağlık Almancası (Beta)",
@@ -57,10 +57,10 @@ const I18N = {
     "plans.passDesc": "12 hafta boyunca reklamsız Pro erişimi ve toplam 120 yapay zekâ yazma ile 40 konuşma değerlendirmesi içerir. Sınav Pass otomatik yenilenmez.",
     "plans.cta": "Fiyatlandırmayı Gör",
 
-    "hero.badge": "Çok yakında · Android ve iOS",
+    "hero.badge": "Yayında · %50 Lansman Fırsatı 15 Ocak 2027’ye kadar",
     "hero.title": "Fino ile adım adım <span class=\"highlight-gold\">Almanca</span>",
     "hero.subtitle": "Almancayı C1 dâhil A1–C1 öğrenme yolunda adım adım öğrenin. Süreli denemeler ve isteğe bağlı yapay zekâ yazma ve konuşma değerlendirmesiyle sınavlara hazırlanın.",
-    "hero.ctaPrimary": "Lansmandan Haberdar Ol",
+    "hero.ctaPrimary": "Web’de Hemen Başla (Ücretsiz)",
     "hero.ctaSecondary": "Canlı Demoyu Dene",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Öğrenme yolu",
@@ -77,9 +77,6 @@ const I18N = {
     "hero.floatDict": "Tıkla-Öğren Sözlük",
     "hero.floatExamTitle": "Sınav denemeleri",
     "hero.floatExam": "Bağımsız hazırlık",
-
-    "store.soon": "Çok Yakında",
-    "store.web": "Web Sürümü",
 
     "demo.eyebrow": "CANLI UYGULAMA ÖNİZLEMESİ",
     "demo.title": "Nasıl Çalıştığını Şimdi Deneyin",
@@ -165,9 +162,9 @@ const I18N = {
     "yt.ctaNote": "Çok Dilli Altyazı · Bağımsız Çalışma",
     "yt.disclaimer": "* Bağımsız sınav formatında çalışma materyalidir; Goethe-Institut, ÖSD veya telc gGmbH'nin resmî ürünü değildir, bu kurumlarla bağlantılı değildir.",
 
-    "launch.eyebrow": "LANSMAN BİLDİRİMİ",
-    "launch.title": "Lansmandan haberdar olun",
-    "launch.desc": "Lernfino, Android ve iOS için çok yakında. Bekleme listesine katılarak yayınlandığında e-posta alın.",
+    "launch.eyebrow": "Yayında",
+    "launch.title": "Lernfino yayında",
+    "launch.desc": "Web’de ücretsiz Almanca öğrenmeye başlayın veya Lernfino’yu Google Play’den indirin.",
     "launch.card1Tag": "A1–C1",
     "launch.card1Title": "Öğrenme yolu",
     "launch.card1Desc": "Diyalog, hikâye, kelime ve gramer. Yazma, konuşma ve rol oyununda cihaz içi değerlendirme.",
@@ -180,27 +177,9 @@ const I18N = {
     "launch.card4Tag": "Öğrenme araçları",
     "launch.card4Title": "Fino ile pratik",
     "launch.card4Desc": "Fino yapay zekâ asistanından yardım alın, kitap okuyucuda tek dokunuşla sözlüğü açın veya podcast ve Kulaklık Modu ile yoldayken dinleyin.",
-    "launch.vipNotice": "<strong>Lansman Teklifi.</strong> Uygun Plus ve Pro aboneliklerinde ilk fatura dönemine %50 indirim uygulanır. Uygunluk ve ilk tutar ödeme ekranında gösterilir. Ücretsiz plandaki günlük kullanım sınırları abonelikle kalkar.",
-    "launch.formTitle": "Lansman Bildirimi",
-    "launch.formSub": "Lansman haberlerini ve ilk dönem teklifinin ayrıntılarını alın. Dilediğiniz zaman listeden çıkabilirsiniz.",
-    "launch.emailLabel": "E-posta Adresiniz",
-    "launch.emailPlaceholder": "ornek@eposta.com",
-    "launch.consentHtml": "Lernfino'dan lansman, ürün haberleri ve lansman indirimi duyurusu e-postaları almayı kabul ediyorum. İstediğim zaman listeden çıkabileceğimi biliyorum. <a href=\"{privacyUrl}\">Gizlilik Politikası</a>.",
-    "launch.consentError": "Devam etmek için lütfen lansman, ürün haberleri ve lansman indirimi duyurusu onay kutusunu işaretleyin.",
-    "launch.levelLabel": "Hedeflediğiniz Almanca Seviyesi",
-    "launch.optA1": "A1 — Başlangıç (Anfänger)",
-    "launch.optA2": "A2 — Temel (Grundlagen)",
-    "launch.optB1": "B1 — Orta / Sertifika (Mittelstufe)",
-    "launch.optB2": "B2 — İleri Orta (Gute Mittelstufe)",
-    "launch.submitBtn": "Lansmanı İlk Sen Öğren 🦊",
-    "launch.pendingMsg": "E-posta adresiniz doğrulanıyor ve bekleme listesine iletiliyor...",
-    "launch.successMsg": "Harika! Fino e-posta adresinizi lansman listesine kaydetti ({email}). Uygulama yayınlandığında size haber vereceğiz.",
-    "launch.duplicateMsg": "Bu e-posta adresi için talebiniz zaten sistemde görünüyor. Yinelenen bir bildirim gönderilmeyecektir.",
-    "launch.errorMsg": "Kayıt şu anda doğrulanamadı ({reason}). E-posta adresiniz korundu, lütfen tekrar deneyin.",
-    "launch.retryBtn": "Tekrar Dene",
-    "launch.unsubscribeHtml": "Listeden çıkmak veya kaydınızı sildirmek mi istiyorsunuz? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Bekleme%20Listesi%20Abonelikten%20Cikma\">Abonelikten çık / support@lernfino.com</a>",
+    "launch.vipNotice": "<strong>%50 Lansman Fırsatı 15 Ocak 2027’ye kadar</strong> Uygun Plus ve Pro aboneliklerinde ilk fatura dönemine %50 indirim uygulanır. Yenilemede standart fiyat geçerlidir. Uygunluğu ve fiyatları ödeme ekranında kontrol edin.",
 
-    "footer.tagline": "A1–C1 Almanca. Android ve iOS için çok yakında.",
+    "footer.tagline": "A1–C1 Almanca ve sınav hazırlığı. Web’de ve Google Play’de.",
     "footer.rights": "Tüm hakları saklıdır.",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD ve telc, ilgili sahiplerinin markalarıdır. Lernfino bağımsız bir eğitim platformudur; Goethe-Institut, ÖSD veya telc gGmbH'nin resmî bir materyali, ortağı veya ürünü değildir.",
     "footer.toolsLabel": "Çalışma Araçları:",
@@ -227,21 +206,23 @@ const I18N = {
     "plans.plusPrice": "Aylık 9,99 € · yıllık 59,99 €",
     "plans.proPrice": "Aylık 19,99 € · yıllık 119,99 €",
     "plans.passPrice": "Tek seferlik 34,99 €",
+    "store.play": "Google Play’den İndir",
+    "store.apple": "App Store (İncelemede · Çok Yakında)"
   },
 
   en: {
-    pageTitle: "Lernfino · A1–C1 German and Exam Practice · Coming soon",
+    pageTitle: "Lernfino · A1–C1 German and Exam Practice · Now Available",
     "nav.demo": "Live Demo",
     "nav.features": "Features",
     "nav.how": "How It Works",
     "nav.channel": "YouTube",
-    "nav.launch": "Launch Status",
+    "nav.launch": "Launch",
     "nav.tools": "Study Tools",
-    "nav.cta": "Notify Me",
+
     "nav.compare": "In the App Today",
     "compare.eyebrow": "IN THE APP TODAY",
     "compare.title": "What’s Inside Lernfino",
-    "compare.subtitle": "Key modules waiting for you in the app. Public release for Android and iOS is coming soon.",
+    "compare.subtitle": "Explore the features available in Lernfino.",
     "compare.c1Title": "Learning path (A1–C1)",
     "compare.c1Desc": "Dialogue, story, vocabulary and grammar units, with free automatic on-device assessment for writing, speaking and role-play.",
     "compare.c2Title": "German for Healthcare (Beta)",
@@ -282,10 +263,10 @@ const I18N = {
     "plans.passDesc": "Get 12 weeks of ad-free Pro access with 120 AI writing and 40 AI speaking evaluations in total. The pass does not renew.",
     "plans.cta": "See Pricing",
 
-    "hero.badge": "Coming soon · Android and iOS",
+    "hero.badge": "Now Available · 50% Launch Offer through 15 January 2027",
     "hero.title": "Learn <span class=\"highlight-gold\">German</span> step by step with Fino",
     "hero.subtitle": "Follow the full A1–C1 German learning path, including C1. Prepare for exams with timed practice and optional AI feedback on writing and speaking.",
-    "hero.ctaPrimary": "Notify Me at Launch",
+    "hero.ctaPrimary": "Start Free on Web",
     "hero.ctaSecondary": "Try Interactive Demo",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Learning path",
@@ -302,9 +283,6 @@ const I18N = {
     "hero.floatDict": "Tap-to-Learn Dictionary",
     "hero.floatExamTitle": "Mock exams",
     "hero.floatExam": "Independent exam practice",
-
-    "store.soon": "Coming Soon",
-    "store.web": "Web Version",
 
     "demo.eyebrow": "INTERACTIVE APP PREVIEW",
     "demo.title": "Experience How Lernfino Works Right Now",
@@ -390,9 +368,9 @@ const I18N = {
     "yt.ctaNote": "Multilingual Subtitles · Independent Practice",
     "yt.disclaimer": "* Independent exam-format practice; not official material of and not affiliated with or endorsed by Goethe-Institut, ÖSD or telc gGmbH.",
 
-    "launch.eyebrow": "LAUNCH NOTIFICATION",
-    "launch.title": "Get notified at launch",
-    "launch.desc": "Lernfino is coming soon to Android and iOS. Join the waitlist for an email when it launches.",
+    "launch.eyebrow": "Now Available",
+    "launch.title": "Lernfino is now available",
+    "launch.desc": "Start learning German for free on the web or get Lernfino on Google Play.",
     "launch.card1Tag": "A1–C1",
     "launch.card1Title": "Learning path",
     "launch.card1Desc": "Dialogues, stories, vocabulary and grammar, with on-device assessment for writing, speaking and role-play.",
@@ -405,27 +383,9 @@ const I18N = {
     "launch.card4Tag": "Study tools",
     "launch.card4Title": "Practise with Fino",
     "launch.card4Desc": "Ask the Fino AI assistant for help, look up words in the book reader with one tap or listen to podcasts and use Commute Mode on the go.",
-    "launch.vipNotice": "<strong>Launch Offer.</strong> Eligible Plus and Pro subscriptions get 50% off the first billing period. Check eligibility and the first charge at checkout. The free plan has daily usage limits that are removed with a subscription.",
-    "launch.formTitle": "Launch Notification",
-    "launch.formSub": "Get launch news and information about the first-period offer. Unsubscribe anytime.",
-    "launch.emailLabel": "Your Email Address",
-    "launch.emailPlaceholder": "you@example.com",
-    "launch.consentHtml": "I agree to receive launch, product update, and launch discount announcement emails from Lernfino. I can unsubscribe at any time. See our <a href=\"{privacyUrl}\">Privacy Policy</a>.",
-    "launch.consentError": "Please tick the consent checkbox to receive launch, product, and launch discount updates.",
-    "launch.levelLabel": "Your Target German Level",
-    "launch.optA1": "A1 — Beginner (Anfänger)",
-    "launch.optA2": "A2 — Elementary (Grundlagen)",
-    "launch.optB1": "B1 — Intermediate / Certificate (Mittelstufe)",
-    "launch.optB2": "B2 — Upper-Intermediate (Gute Mittelstufe)",
-    "launch.submitBtn": "Notify Me at Launch 🦊",
-    "launch.pendingMsg": "Confirming your registration with the server...",
-    "launch.successMsg": "Confirmed! Fino saved your email ({email}) to the launch waitlist. We will notify you when the app launches.",
-    "launch.duplicateMsg": "Your request for this address is already on file. No duplicate notification will be sent.",
-    "launch.errorMsg": "Could not confirm registration right now ({reason}). Your email was kept — please try again.",
-    "launch.retryBtn": "Try Again",
-    "launch.unsubscribeHtml": "Need to unsubscribe or delete your waitlist entry? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Unsubscribe / support@lernfino.com</a>",
+    "launch.vipNotice": "<strong>50% Launch Offer through 15 January 2027</strong> Eligible Plus and Pro subscriptions get 50% off the first billing period. Standard pricing applies on renewal. Check eligibility and pricing at checkout.",
 
-    "footer.tagline": "A1–C1 German. Coming soon to Android and iOS.",
+    "footer.tagline": "A1–C1 German and exam practice. Available on the web and Google Play.",
     "footer.rights": "All rights reserved.",
     "footer.toolsLabel": "Study Tools:",
     "footer.toolCalc": "Goethe/ÖSD Score Calculator",
@@ -452,21 +412,23 @@ const I18N = {
     "plans.plusPrice": "€9.99 monthly · €59.99 annually",
     "plans.proPrice": "€19.99 monthly · €119.99 annually",
     "plans.passPrice": "€34.99 one time",
+    "store.play": "Get it on Google Play",
+    "store.apple": "App Store (In Review · Soon)"
   },
 
   de: {
-    pageTitle: "Lernfino · Deutsch A1–C1 und Prüfungstraining · Demnächst",
+    pageTitle: "Lernfino · Deutsch A1–C1 und Prüfungstraining · Jetzt verfügbar",
     "nav.demo": "Live-Demo",
     "nav.features": "Funktionen",
     "nav.how": "Ablauf",
     "nav.channel": "YouTube",
-    "nav.launch": "Startstatus",
+    "nav.launch": "Startangebot",
     "nav.tools": "Lern-Tools",
-    "nav.cta": "Benachrichtigen",
+
     "nav.compare": "Heute in der App",
     "compare.eyebrow": "HEUTE IN DER APP",
     "compare.title": "Was dich in Lernfino erwartet",
-    "compare.subtitle": "Die wichtigsten Bereiche in der App. Der öffentliche Start für Android und iOS folgt demnächst.",
+    "compare.subtitle": "Entdecken Sie die Funktionen von Lernfino.",
     "compare.c1Title": "Lernpfad (A1–C1)",
     "compare.c1Desc": "Einheiten mit Dialogen, Geschichten, Wortschatz und Grammatik. Schreiben, Sprechen und Rollenspiele werden kostenlos direkt auf dem Gerät ausgewertet.",
     "compare.c2Title": "Deutsch für Gesundheitsberufe (Beta)",
@@ -507,10 +469,10 @@ const I18N = {
     "plans.passDesc": "Einmalzahlung für 12 Wochen werbefreien Pro-Zugang mit insgesamt 120 Schreiben- und 40 Sprechen-KI-Auswertungen. Verlängert sich nicht automatisch.",
     "plans.cta": "Preise ansehen",
 
-    "hero.badge": "Demnächst · Android und iOS",
+    "hero.badge": "Jetzt verfügbar · 50 % Startangebot bis zum 15. Januar 2027",
     "hero.title": "Mit Fino Schritt für Schritt <span class=\"highlight-gold\">Deutsch</span> lernen",
     "hero.subtitle": "Lernen Sie Deutsch auf dem vollständigen Lernpfad A1–C1, einschließlich C1. Bereiten Sie sich mit Probeprüfungen unter Zeitvorgabe und optionalem KI-Feedback zu Schreiben und Sprechen vor.",
-    "hero.ctaPrimary": "Zum Start benachrichtigen",
+    "hero.ctaPrimary": "Kostenlos im Web starten",
     "hero.ctaSecondary": "Live-Demo ausprobieren",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Lernpfad",
@@ -527,9 +489,6 @@ const I18N = {
     "hero.floatDict": "Tipp-Wörterbuch",
     "hero.floatExamTitle": "Probeprüfungen",
     "hero.floatExam": "Unabhängige Prüfungsvorbereitung",
-
-    "store.soon": "Demnächst",
-    "store.web": "Web-Version",
 
     "demo.eyebrow": "INTERAKTIVE APP-VORSCHAU",
     "demo.title": "Probieren Sie Lernfino direkt hier aus",
@@ -615,9 +574,9 @@ const I18N = {
     "yt.ctaNote": "Mehrsprachige Untertitel · Unabhängiges Training",
     "yt.disclaimer": "* Unabhängiges Training im Prüfungsformat; kein offizielles Produkt des Goethe-Instituts, des ÖSD oder der telc gGmbH und nicht mit diesen verbunden.",
 
-    "launch.eyebrow": "START-BENACHRICHTIGUNG",
-    "launch.title": "Zum Start benachrichtigt werden",
-    "launch.desc": "Lernfino erscheint demnächst für Android und iOS. Tragen Sie sich in die Warteliste ein, um zum Start eine E-Mail zu erhalten.",
+    "launch.eyebrow": "Jetzt verfügbar",
+    "launch.title": "Lernfino ist jetzt verfügbar",
+    "launch.desc": "Lernen Sie kostenlos Deutsch im Web oder laden Sie Lernfino bei Google Play herunter.",
     "launch.card1Tag": "A1–C1",
     "launch.card1Title": "Lernpfad",
     "launch.card1Desc": "Dialoge, Geschichten, Wortschatz und Grammatik mit Auswertung auf dem Gerät für Schreiben, Sprechen und Rollenspiele.",
@@ -630,27 +589,9 @@ const I18N = {
     "launch.card4Tag": "Lernwerkzeuge",
     "launch.card4Title": "Mit Fino üben",
     "launch.card4Desc": "Fragen Sie den KI-Assistenten Fino, öffnen Sie beim Lesen das Wörterbuch mit einem Tipp oder hören Sie Podcasts und nutzen Sie unterwegs den Kopfhörermodus.",
-    "launch.vipNotice": "<strong>Startangebot.</strong> Für berechtigte Plus- und Pro-Abos gibt es 50 % Rabatt auf den ersten Abrechnungszeitraum. Berechtigung und erster Zahlbetrag werden beim Bezahlen angezeigt. Die täglichen Limits des kostenlosen Tarifs entfallen mit einem Abo.",
-    "launch.formTitle": "Start-Benachrichtigung",
-    "launch.formSub": "Erhalten Sie Neuigkeiten zum Start und Informationen zum Angebot für den ersten Abrechnungszeitraum. Sie können sich jederzeit abmelden.",
-    "launch.emailLabel": "Ihre E-Mail-Adresse",
-    "launch.emailPlaceholder": "name@beispiel.de",
-    "launch.consentHtml": "Ich möchte Start-, Produkt- und Startrabatt-Ankündigungen von Lernfino per E-Mail erhalten. Ich kann mich jederzeit abmelden. Hinweise in der <a href=\"{privacyUrl}\">Datenschutzerklärung</a>.",
-    "launch.consentError": "Bitte aktivieren Sie das Einwilligungsfeld, um Start-, Produkt- und Startrabatt-Nachrichten zu erhalten.",
-    "launch.levelLabel": "Ihr gewünschtes Sprachniveau",
-    "launch.optA1": "A1 — Anfänger (A1)",
-    "launch.optA2": "A2 — Grundlagen (A2)",
-    "launch.optB1": "B1 — Mittelstufe / Zertifikat (B1)",
-    "launch.optB2": "B2 — Gute Mittelstufe (B2)",
-    "launch.submitBtn": "Zum Start benachrichtigen 🦊",
-    "launch.pendingMsg": "Ihre Anmeldung wird über den Server bestätigt...",
-    "launch.successMsg": "Bestätigt! Fino hat Ihre E-Mail-Adresse ({email}) eingetragen. Wir benachrichtigen Sie zum Start.",
-    "launch.duplicateMsg": "Für diese E-Mail-Adresse liegt bereits eine Anmeldung vor. Es wird keine doppelte Nachricht gesendet.",
-    "launch.errorMsg": "Anmeldung konnte gerade nicht bestätigt werden ({reason}). Ihre Eingabe blieb erhalten – bitte erneut versuchen.",
-    "launch.retryBtn": "Erneut versuchen",
-    "launch.unsubscribeHtml": "Möchten Sie sich abmelden oder Ihren Eintrag löschen lassen? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Warteliste%20Abmelden\">Abmelden / support@lernfino.com</a>",
+    "launch.vipNotice": "<strong>50 % Startangebot bis zum 15. Januar 2027</strong> Für berechtigte Plus- und Pro-Abos gibt es 50 % Rabatt auf den ersten Abrechnungszeitraum. Bei Verlängerung gilt der Standardpreis. Berechtigung und Preise sehen Sie beim Bezahlen.",
 
-    "footer.tagline": "Deutsch A1–C1. Demnächst für Android und iOS.",
+    "footer.tagline": "Deutsch A1–C1 und Prüfungstraining. Im Web und bei Google Play.",
     "footer.rights": "Alle Rechte vorbehalten.",
     "footer.toolsLabel": "Lern-Tools:",
     "footer.toolCalc": "Goethe/ÖSD-Punkterechner",
@@ -668,24 +609,26 @@ const I18N = {
     "plans.plusPrice": "9,99 € monatlich · 59,99 € jährlich",
     "plans.proPrice": "19,99 € monatlich · 119,99 € jährlich",
     "plans.passPrice": "Einmalig 34,99 €",
+    "store.play": "Bei Google Play herunterladen",
+    "store.apple": "App Store (In Prüfung · Demnächst)"
   }
 };
 
 /* WEB2-LANGS-START */
 Object.assign(I18N, {
   es: {
-    "pageTitle": "Lernfino — Un poco de alemán en cada página con Fino | Próximamente",
+    "pageTitle": "Lernfino — Un poco de alemán en cada página con Fino · Ya disponible",
     "nav.demo": "Demo en vivo",
     "nav.features": "¿Qué incluye?",
     "nav.how": "Cómo funciona",
     "nav.channel": "YouTube",
-    "nav.launch": "Estado del lanzamiento",
+    "nav.launch": "Lanzamiento",
     "nav.tools": "Herramientas de estudio",
-    "nav.cta": "Avísame",
+
     "nav.compare": "Ya en la app",
     "compare.eyebrow": "YA DISPONIBLE EN LA APP",
     "compare.title": "Lo que Lernfino ofrece hoy",
-    "compare.subtitle": "Todo lo que ves aquí ya forma parte de Lernfino: unidades de la ruta de aprendizaje A1–C1, historias de audio por niveles, un diccionario contextual y práctica independiente en formato Goethe/ÖSD.",
+    "compare.subtitle": "Descubre las funciones de Lernfino.",
     "compare.c1Title": "Historias por niveles (A1–C1)",
     "compare.c1Desc": "Versiones de las historias de A1 a B2 con resaltado sincronizado palabra por palabra, traducciones de las frases y cuestionarios de comprensión.",
     "compare.c2Title": "Cada frase y cada palabra con audio",
@@ -698,10 +641,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Exámenes de práctica de Hören y Lesen con tiempo, series de ejercicios, tareas de Schreiben y series de Sprechen. Formato de práctica independiente; no es material oficial del Goethe-Institut ni del ÖSD.",
     "compare.c6Title": "Empieza gratis · Planes de pago en las tiendas",
     "compare.c6Desc": "Empieza gratis con las historias A1 y capítulos de muestra de A2–B2; el plan gratuito tiene límites de uso diarios que se eliminan con una suscripción.",
-    "hero.badge": "PRÓXIMAMENTE · iOS y Android (versión web próximamente)",
+    "hero.badge": "Ya disponible · 50 % de descuento de lanzamiento hasta el 15 de enero de 2027",
     "hero.title": "Un poco de <span class=\"highlight-gold\">alemán</span> en cada página con Fino. Pasos pequeños, grandes historias.",
     "hero.subtitle": "Aprende alemán con historias de audio por niveles (A1–C1), un episodio de vídeo interactivo, un diccionario contextual de un toque y exámenes de práctica y series de ejercicios independientes en formato Goethe/ÖSD. Empieza gratis; el plan gratuito tiene límites de uso diarios que se eliminan con una suscripción.",
-    "hero.ctaPrimary": "Avísame en el lanzamiento",
+    "hero.ctaPrimary": "Empieza gratis en la web",
     "hero.ctaSecondary": "Probar la demo interactiva",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Diccionario con audio",
@@ -709,6 +652,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Cientos de módulos en formatos oficiales de examen",
     "hero.stat2Sub": "Preparación independiente para Goethe, telc, ÖSD, DTZ, telc C1 Hochschule y TestDaF",
+
     "hero.stat3Num": "Formato",
     "hero.stat3Label": "Formato Goethe y ÖSD",
     "hero.stat3Sub": "Exámenes de práctica de Hören y Lesen (independientes)",
@@ -719,8 +663,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Diccionario de un toque",
     "hero.floatExamTitle": "Formato Goethe y ÖSD",
     "hero.floatExam": "Hören · Lesen (independiente)",
-    "store.soon": "Próximamente",
-    "store.web": "Versión web",
+
     "demo.eyebrow": "VISTA PREVIA INTERACTIVA DE LA APP",
     "demo.title": "Descubre ahora mismo cómo funciona Lernfino",
     "demo.subtitle": "Cambia el nivel MCER (A1–B2) en la frase de la historia, toca cualquier palabra para ver su ficha gramatical contextual o escucha el audio en alemán.",
@@ -793,9 +736,9 @@ Object.assign(I18N, {
     "yt.btn": "Visita nuestro canal de YouTube",
     "yt.ctaNote": "Subtítulos en varios idiomas · Práctica independiente",
     "yt.disclaimer": "* Práctica independiente en formato de examen; no es material oficial ni está afiliada ni respaldada por el Goethe-Institut, el ÖSD ni telc gGmbH.",
-    "launch.eyebrow": "AVISO DE LANZAMIENTO",
-    "launch.title": "¡Entérate el primero del lanzamiento!",
-    "launch.desc": "Lernfino reúne historias de audio por niveles, lecciones de vídeo interactivas, un diccionario contextual y práctica independiente en formato de examen. El plan gratuito tiene límites de uso diarios que se eliminan con una suscripción.",
+    "launch.eyebrow": "Ya disponible",
+    "launch.title": "Lernfino ya está disponible",
+    "launch.desc": "Empieza a aprender alemán gratis en la web o descarga Lernfino en Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Historias y lectura por niveles",
     "launch.card1Desc": "Historias de A1 a B2 con una pronunciación clara en alemán.",
@@ -808,26 +751,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Diccionario con audio · A1–C1",
     "launch.card4Title": "Diccionario contextual y SRS",
     "launch.card4Desc": "Audio de palabras, guía de artículos y SRS.",
-    "launch.vipNotice": "<strong>Descuento especial de lanzamiento:</strong> las personas de la lista de espera recibirán un descuento especial de lanzamiento en su primera suscripción. El porcentaje, la duración y la forma de canjearlo se anunciarán en esta página y por correo electrónico antes del lanzamiento. El plan gratuito tiene límites de uso diarios que se eliminan con una suscripción.",
-    "launch.formTitle": "Aviso de lanzamiento",
-    "launch.formSub": "Las personas de la lista de espera recibirán un descuento especial de lanzamiento en su primera suscripción. El porcentaje, la duración y la forma de canjearlo se anunciarán en esta página y por correo electrónico antes del lanzamiento. Sin spam; puedes darte de baja en cualquier momento.",
-    "launch.emailLabel": "Tu correo electrónico",
-    "launch.emailPlaceholder": "tu@ejemplo.com",
-    "launch.consentHtml": "Acepto recibir de Lernfino correos con anuncios del lanzamiento, novedades del producto y del descuento de lanzamiento. Puedo darme de baja en cualquier momento. Consulta nuestra <a href=\"{privacyUrl}\">Política de privacidad</a>.",
-    "launch.consentError": "Marca la casilla de consentimiento para recibir las novedades del lanzamiento, del producto y del descuento de lanzamiento.",
-    "launch.levelLabel": "Tu nivel de alemán objetivo",
-    "launch.optA1": "A1 — Principiante (Anfänger)",
-    "launch.optA2": "A2 — Elemental (Grundlagen)",
-    "launch.optB1": "B1 — Intermedio / Certificado (Mittelstufe)",
-    "launch.optB2": "B2 — Intermedio alto (Gute Mittelstufe)",
-    "launch.submitBtn": "Avísame en el lanzamiento 🦊",
-    "launch.pendingMsg": "Confirmando tu registro con el servidor...",
-    "launch.successMsg": "¡Confirmado! Fino ha guardado tu correo ({email}) en la lista de espera del lanzamiento. Te avisaremos cuando salga la app.",
-    "launch.duplicateMsg": "Ya tenemos tu solicitud para esta dirección. No se enviará ningún aviso duplicado.",
-    "launch.errorMsg": "No se pudo confirmar el registro en este momento ({reason}). Tu correo se ha conservado; inténtalo de nuevo.",
-    "launch.retryBtn": "Intentar de nuevo",
-    "launch.unsubscribeHtml": "¿Quieres darte de baja o eliminar tu registro de la lista de espera? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Darse de baja / support@lernfino.com</a>",
-    "footer.tagline": "Una página cálida que se abre al alemán. Próximamente en iOS y Android (web próximamente).",
+    "launch.vipNotice": "<strong>50 % de descuento de lanzamiento hasta el 15 de enero de 2027</strong> Las suscripciones Plus y Pro elegibles tienen un 50 % de descuento en el primer período de facturación. Las renovaciones se cobran al precio estándar. Consulta los requisitos y precios al pagar.",
+
+    "footer.tagline": "Alemán A1–C1 y práctica de exámenes. En la web y en Google Play.",
     "footer.rights": "Todos los derechos reservados.",
     "footer.toolsLabel": "Herramientas de estudio:",
     "footer.toolCalc": "Calculadora de puntuación Goethe/ÖSD",
@@ -841,21 +767,24 @@ Object.assign(I18N, {
     "footer.pricing": "Precios",
     "footer.refund": "Política de reembolsos",
     "footer.contact": "Contacto: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD y telc son marcas de sus respectivos titulares. Lernfino es una plataforma de aprendizaje independiente y no es material oficial del Goethe-Institut, del ÖSD ni de telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD y telc son marcas de sus respectivos titulares. Lernfino es una plataforma de aprendizaje independiente y no es material oficial del Goethe-Institut, del ÖSD ni de telc gGmbH.",
+    "store.play": "Descargar en Google Play",
+    "store.apple": "App Store (En revisión · Próximamente)",
+    "plans.cta": "Ver precios"
   },
   pt: {
-    "pageTitle": "Lernfino — Um pouco de alemão em cada página com o Fino | Em breve",
+    "pageTitle": "Lernfino — Um pouco de alemão em cada página com o Fino · Já disponível",
     "nav.demo": "Demo ao vivo",
     "nav.features": "O que tem dentro?",
     "nav.how": "Como funciona",
     "nav.channel": "YouTube",
-    "nav.launch": "Status do lançamento",
+    "nav.launch": "Lançamento",
     "nav.tools": "Ferramentas de estudo",
-    "nav.cta": "Avise-me",
+
     "nav.compare": "Já no app",
     "compare.eyebrow": "JÁ DISPONÍVEL NO APP",
     "compare.title": "O que o Lernfino oferece hoje",
-    "compare.subtitle": "Tudo o que está aqui já faz parte do Lernfino: unidades da trilha de aprendizagem A1–C1, histórias em áudio por níveis, um dicionário contextual e prática independente no formato Goethe/ÖSD.",
+    "compare.subtitle": "Conheça os recursos do Lernfino.",
     "compare.c1Title": "Histórias por níveis (A1–C1)",
     "compare.c1Desc": "Versões das histórias de A1 a B2 com destaque sincronizado palavra por palavra, traduções das frases e questionários de compreensão.",
     "compare.c2Title": "Cada frase e cada palavra com áudio",
@@ -868,10 +797,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Simulados cronometrados de Hören e Lesen, séries de exercícios, tarefas de Schreiben e séries de Sprechen. Formato de prática independente; não é material oficial do Goethe-Institut nem do ÖSD.",
     "compare.c6Title": "Comece grátis · Planos pagos pelas lojas",
     "compare.c6Desc": "Comece grátis com as histórias A1 e capítulos de amostra de A2–B2; o plano gratuito tem limites diários de uso, que são removidos com uma assinatura.",
-    "hero.badge": "EM BREVE · iOS e Android (versão web em breve)",
+    "hero.badge": "Já disponível · 50% de desconto de lançamento até 15 de janeiro de 2027",
     "hero.title": "Um pouco de <span class=\"highlight-gold\">alemão</span> em cada página com o Fino. Passos pequenos, grandes histórias.",
     "hero.subtitle": "Aprenda alemão com histórias em áudio por níveis (A1–C1), um episódio de vídeo interativo, um dicionário contextual de um toque e simulados e séries de exercícios independentes no formato Goethe/ÖSD. Comece grátis; o plano gratuito tem limites diários de uso, que são removidos com uma assinatura.",
-    "hero.ctaPrimary": "Avise-me no lançamento",
+    "hero.ctaPrimary": "Comece grátis na web",
     "hero.ctaSecondary": "Experimentar a demo interativa",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Dicionário com áudio",
@@ -879,6 +808,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Centenas de módulos nos formatos oficiais dos exames",
     "hero.stat2Sub": "Preparação independente para Goethe, telc, ÖSD, DTZ, telc C1 Hochschule e TestDaF",
+
     "hero.stat3Num": "Formato",
     "hero.stat3Label": "Formato Goethe e ÖSD",
     "hero.stat3Sub": "Simulados de Hören e Lesen (independentes)",
@@ -889,8 +819,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Dicionário de um toque",
     "hero.floatExamTitle": "Formato Goethe e ÖSD",
     "hero.floatExam": "Hören · Lesen (independente)",
-    "store.soon": "Em breve",
-    "store.web": "Versão web",
+
     "demo.eyebrow": "PRÉVIA INTERATIVA DO APP",
     "demo.title": "Veja agora como o Lernfino funciona",
     "demo.subtitle": "Troque o nível do QECR (A1–B2) na frase da história, toque em qualquer palavra para ver a ficha gramatical contextual ou ouça o áudio em alemão.",
@@ -963,9 +892,9 @@ Object.assign(I18N, {
     "yt.btn": "Visite nosso canal do YouTube",
     "yt.ctaNote": "Legendas em vários idiomas · Prática independente",
     "yt.disclaimer": "* Prática independente no formato de prova; não é material oficial nem é afiliada ou endossada pelo Goethe-Institut, pelo ÖSD ou pela telc gGmbH.",
-    "launch.eyebrow": "AVISO DE LANÇAMENTO",
-    "launch.title": "Seja a primeira pessoa a saber do lançamento!",
-    "launch.desc": "O Lernfino reúne histórias em áudio por níveis, lições em vídeo interativas, um dicionário contextual e prática independente no formato de prova. O plano gratuito tem limites diários de uso, que são removidos com uma assinatura.",
+    "launch.eyebrow": "Já disponível",
+    "launch.title": "Lernfino já está disponível",
+    "launch.desc": "Comece a aprender alemão grátis na web ou baixe o Lernfino no Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Histórias e leitura por níveis",
     "launch.card1Desc": "Histórias de A1 a B2 com pronúncia clara em alemão.",
@@ -978,26 +907,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Dicionário com áudio · A1–C1",
     "launch.card4Title": "Dicionário contextual e SRS",
     "launch.card4Desc": "Áudio das palavras, guia de artigos e SRS.",
-    "launch.vipNotice": "<strong>Desconto especial de lançamento:</strong> quem estiver na lista de espera receberá um desconto especial de lançamento na primeira assinatura. O percentual, a duração e a forma de resgatá-lo serão anunciados nesta página e por e-mail antes do lançamento. O plano gratuito tem limites diários de uso, que são removidos com uma assinatura.",
-    "launch.formTitle": "Aviso de lançamento",
-    "launch.formSub": "Quem estiver na lista de espera receberá um desconto especial de lançamento na primeira assinatura. O percentual, a duração e a forma de resgatá-lo serão anunciados nesta página e por e-mail antes do lançamento. Sem spam; cancele quando quiser.",
-    "launch.emailLabel": "Seu e-mail",
-    "launch.emailPlaceholder": "voce@exemplo.com",
-    "launch.consentHtml": "Concordo em receber e-mails do Lernfino com anúncios do lançamento, novidades do produto e do desconto de lançamento. Posso cancelar a qualquer momento. Veja nossa <a href=\"{privacyUrl}\">Política de Privacidade</a>.",
-    "launch.consentError": "Marque a caixa de consentimento para receber as novidades do lançamento, do produto e do desconto de lançamento.",
-    "launch.levelLabel": "Seu nível de alemão desejado",
-    "launch.optA1": "A1 — Iniciante (Anfänger)",
-    "launch.optA2": "A2 — Elementar (Grundlagen)",
-    "launch.optB1": "B1 — Intermediário / Certificado (Mittelstufe)",
-    "launch.optB2": "B2 — Intermediário avançado (Gute Mittelstufe)",
-    "launch.submitBtn": "Avise-me no lançamento 🦊",
-    "launch.pendingMsg": "Confirmando seu cadastro com o servidor...",
-    "launch.successMsg": "Confirmado! O Fino salvou seu e-mail ({email}) na lista de espera do lançamento. Avisaremos quando o app for lançado.",
-    "launch.duplicateMsg": "Seu pedido para este endereço já está registrado. Nenhum aviso duplicado será enviado.",
-    "launch.errorMsg": "Não foi possível confirmar o cadastro agora ({reason}). Seu e-mail foi mantido; tente novamente.",
-    "launch.retryBtn": "Tentar novamente",
-    "launch.unsubscribeHtml": "Quer cancelar ou excluir seu cadastro na lista de espera? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Cancelar / support@lernfino.com</a>",
-    "footer.tagline": "Uma página acolhedora que se abre para o alemão. Em breve para iOS e Android (web em breve).",
+    "launch.vipNotice": "<strong>50% de desconto de lançamento até 15 de janeiro de 2027</strong> Assinaturas Plus e Pro elegíveis têm 50% de desconto no primeiro período de cobrança. A renovação segue o preço padrão. Consulte a elegibilidade e os preços no pagamento.",
+
+    "footer.tagline": "Alemão A1–C1 e preparação para provas. Na web e no Google Play.",
     "footer.rights": "Todos os direitos reservados.",
     "footer.toolsLabel": "Ferramentas de estudo:",
     "footer.toolCalc": "Calculadora de pontuação Goethe/ÖSD",
@@ -1011,21 +923,24 @@ Object.assign(I18N, {
     "footer.pricing": "Preços",
     "footer.refund": "Política de Reembolso",
     "footer.contact": "Contato: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD e telc são marcas de seus respectivos titulares. O Lernfino é uma plataforma de aprendizagem independente e não é material oficial do Goethe-Institut, do ÖSD nem da telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD e telc são marcas de seus respectivos titulares. O Lernfino é uma plataforma de aprendizagem independente e não é material oficial do Goethe-Institut, do ÖSD nem da telc gGmbH.",
+    "store.play": "Baixar no Google Play",
+    "store.apple": "App Store (Em análise · Em breve)",
+    "plans.cta": "Ver preços"
   },
   fr: {
-    "pageTitle": "Lernfino — Un peu d'allemand sur chaque page avec Fino | Bientôt disponible",
+    "pageTitle": "Lernfino — Un peu d'allemand sur chaque page avec Fino · Disponible dès maintenant",
     "nav.demo": "Démo en direct",
     "nav.features": "Au programme",
     "nav.how": "Comment ça marche",
     "nav.channel": "YouTube",
-    "nav.launch": "État du lancement",
+    "nav.launch": "Lancement",
     "nav.tools": "Outils d'étude",
-    "nav.cta": "Me prévenir",
+
     "nav.compare": "Déjà dans l'app",
     "compare.eyebrow": "DÉJÀ DANS L'APP AUJOURD'HUI",
     "compare.title": "Ce que Lernfino propose aujourd'hui",
-    "compare.subtitle": "Tout ce qui suit fait déjà partie de Lernfino : unités du parcours d'apprentissage A1–C1, histoires audio par niveaux, dictionnaire contextuel et entraînement indépendant au format Goethe/ÖSD.",
+    "compare.subtitle": "Découvrez les fonctionnalités de Lernfino.",
     "compare.c1Title": "Histoires par niveaux (A1–C1)",
     "compare.c1Desc": "Versions des histoires de A1 à B2 avec surlignage synchronisé mot par mot, traductions des phrases et quiz de compréhension.",
     "compare.c2Title": "Chaque phrase et chaque mot en audio",
@@ -1038,10 +953,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Examens blancs chronométrés de Hören et Lesen, séries d'exercices, tâches de Schreiben et séries de Sprechen. Format d'entraînement indépendant ; ce n'est pas du matériel officiel du Goethe-Institut ni de l'ÖSD.",
     "compare.c6Title": "Commencez gratuitement · Abonnements via les stores",
     "compare.c6Desc": "Commencez gratuitement avec les histoires A1 et des chapitres d'essai A2–B2 ; l'offre gratuite a des limites d'utilisation quotidiennes, levées avec un abonnement.",
-    "hero.badge": "BIENTÔT · iOS et Android (version web bientôt)",
+    "hero.badge": "Disponible dès maintenant · 50 % de remise de lancement jusqu’au 15 janvier 2027",
     "hero.title": "Un peu d'<span class=\"highlight-gold\">allemand</span> sur chaque page avec Fino. Petits pas, grandes histoires.",
     "hero.subtitle": "Apprenez l'allemand avec des histoires audio par niveaux (A1–C1), un épisode vidéo interactif, un dictionnaire contextuel en un clic et des examens blancs et séries d'exercices indépendants au format Goethe/ÖSD. Commencez gratuitement ; l'offre gratuite a des limites d'utilisation quotidiennes, levées avec un abonnement.",
-    "hero.ctaPrimary": "Me prévenir au lancement",
+    "hero.ctaPrimary": "Commencer gratuitement sur le web",
     "hero.ctaSecondary": "Essayer la démo interactive",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Dictionnaire audio",
@@ -1049,6 +964,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Des centaines de modules aux formats officiels des examens",
     "hero.stat2Sub": "Préparation indépendante aux examens Goethe, telc, ÖSD, DTZ, telc C1 Hochschule et TestDaF",
+
     "hero.stat3Num": "Format",
     "hero.stat3Label": "Format Goethe et ÖSD",
     "hero.stat3Sub": "Examens blancs de Hören et Lesen (indépendants)",
@@ -1059,8 +975,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Dictionnaire en un clic",
     "hero.floatExamTitle": "Format Goethe et ÖSD",
     "hero.floatExam": "Hören · Lesen (indépendant)",
-    "store.soon": "Bientôt",
-    "store.web": "Version web",
+
     "demo.eyebrow": "APERÇU INTERACTIF DE L'APP",
     "demo.title": "Découvrez dès maintenant comment fonctionne Lernfino",
     "demo.subtitle": "Changez de niveau CECR (A1–B2) dans la phrase de l'histoire, touchez n'importe quel mot pour voir sa fiche de grammaire contextuelle, ou écoutez l'audio en allemand.",
@@ -1133,9 +1048,9 @@ Object.assign(I18N, {
     "yt.btn": "Visitez notre chaîne YouTube",
     "yt.ctaNote": "Sous-titres en plusieurs langues · Entraînement indépendant",
     "yt.disclaimer": "* Entraînement indépendant au format d'examen ; ce n'est pas du matériel officiel et il n'est ni affilié ni approuvé par le Goethe-Institut, l'ÖSD ou telc gGmbH.",
-    "launch.eyebrow": "NOTIFICATION DE LANCEMENT",
-    "launch.title": "Soyez les premiers informés du lancement !",
-    "launch.desc": "Lernfino réunit des histoires audio par niveaux, des leçons vidéo interactives, un dictionnaire contextuel et un entraînement indépendant au format d'examen. L'offre gratuite a des limites d'utilisation quotidiennes, levées avec un abonnement.",
+    "launch.eyebrow": "Disponible dès maintenant",
+    "launch.title": "Lernfino est disponible",
+    "launch.desc": "Apprenez l’allemand gratuitement sur le web ou téléchargez Lernfino sur Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Histoires et lecture par niveaux",
     "launch.card1Desc": "Histoires de A1 à B2 avec une prononciation allemande claire.",
@@ -1148,26 +1063,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Dictionnaire audio · A1–C1",
     "launch.card4Title": "Dictionnaire contextuel et SRS",
     "launch.card4Desc": "Audio des mots, guide des articles et SRS.",
-    "launch.vipNotice": "<strong>Remise spéciale de lancement :</strong> les personnes inscrites sur la liste d'attente bénéficieront d'une remise spéciale de lancement sur leur premier abonnement. Le taux, la durée et les modalités d'utilisation seront annoncés sur cette page et par e-mail avant le lancement. L'offre gratuite a des limites d'utilisation quotidiennes, levées avec un abonnement.",
-    "launch.formTitle": "Notification de lancement",
-    "launch.formSub": "Les personnes inscrites sur la liste d'attente bénéficieront d'une remise spéciale de lancement sur leur premier abonnement. Le taux, la durée et les modalités d'utilisation seront annoncés sur cette page et par e-mail avant le lancement. Pas de spam ; désinscription à tout moment.",
-    "launch.emailLabel": "Votre adresse e-mail",
-    "launch.emailPlaceholder": "vous@exemple.com",
-    "launch.consentHtml": "J'accepte de recevoir de Lernfino des e-mails d'annonce du lancement, de nouveautés du produit et de la remise de lancement. Je peux me désinscrire à tout moment. Consultez notre <a href=\"{privacyUrl}\">Politique de confidentialité</a>.",
-    "launch.consentError": "Veuillez cocher la case de consentement pour recevoir les informations sur le lancement, le produit et la remise de lancement.",
-    "launch.levelLabel": "Votre niveau d'allemand visé",
-    "launch.optA1": "A1 — Débutant (Anfänger)",
-    "launch.optA2": "A2 — Élémentaire (Grundlagen)",
-    "launch.optB1": "B1 — Intermédiaire / Certificat (Mittelstufe)",
-    "launch.optB2": "B2 — Intermédiaire avancé (Gute Mittelstufe)",
-    "launch.submitBtn": "Me prévenir au lancement 🦊",
-    "launch.pendingMsg": "Confirmation de votre inscription auprès du serveur...",
-    "launch.successMsg": "Confirmé ! Fino a enregistré votre e-mail ({email}) sur la liste d'attente du lancement. Nous vous préviendrons à la sortie de l'app.",
-    "launch.duplicateMsg": "Votre demande pour cette adresse est déjà enregistrée. Aucune notification en double ne sera envoyée.",
-    "launch.errorMsg": "Impossible de confirmer l'inscription pour le moment ({reason}). Votre e-mail a été conservé ; veuillez réessayer.",
-    "launch.retryBtn": "Réessayer",
-    "launch.unsubscribeHtml": "Besoin de vous désinscrire ou de supprimer votre inscription à la liste d'attente ? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Se désinscrire / support@lernfino.com</a>",
-    "footer.tagline": "Une page chaleureuse qui s'ouvre sur l'allemand. Bientôt sur iOS et Android (web bientôt).",
+    "launch.vipNotice": "<strong>50 % de remise de lancement jusqu’au 15 janvier 2027</strong> Les abonnements Plus et Pro éligibles bénéficient de 50 % de remise sur la première période de facturation. Le tarif standard s’applique au renouvellement. Vérifiez les conditions et les prix au paiement.",
+
+    "footer.tagline": "Allemand A1–C1 et préparation aux examens. Sur le web et sur Google Play.",
     "footer.rights": "Tous droits réservés.",
     "footer.toolsLabel": "Outils d'étude :",
     "footer.toolCalc": "Calculateur de points Goethe/ÖSD",
@@ -1181,21 +1079,24 @@ Object.assign(I18N, {
     "footer.pricing": "Tarifs",
     "footer.refund": "Politique de remboursement",
     "footer.contact": "Contact : support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD et telc sont des marques de leurs détenteurs respectifs. Lernfino est une plateforme d'apprentissage indépendante et non un matériel officiel du Goethe-Institut, de l'ÖSD ou de telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD et telc sont des marques de leurs détenteurs respectifs. Lernfino est une plateforme d'apprentissage indépendante et non un matériel officiel du Goethe-Institut, de l'ÖSD ou de telc gGmbH.",
+    "store.play": "Télécharger sur Google Play",
+    "store.apple": "App Store (En cours de validation · Bientôt)",
+    "plans.cta": "Voir les tarifs"
   },
   it: {
-    "pageTitle": "Lernfino — Un po' di tedesco in ogni pagina con Fino | In arrivo",
+    "pageTitle": "Lernfino — Un po' di tedesco in ogni pagina con Fino · Ora disponibile",
     "nav.demo": "Demo dal vivo",
     "nav.features": "Cosa contiene",
     "nav.how": "Come funziona",
     "nav.channel": "YouTube",
-    "nav.launch": "Stato del lancio",
+    "nav.launch": "Lancio",
     "nav.tools": "Strumenti di studio",
-    "nav.cta": "Avvisami",
+
     "nav.compare": "Già nell'app",
     "compare.eyebrow": "GIÀ NELL'APP OGGI",
     "compare.title": "Cosa offre Lernfino oggi",
-    "compare.subtitle": "Tutto ciò che trovi qui fa già parte di Lernfino: unità del percorso di apprendimento A1–C1, storie audio per livelli, un dizionario contestuale e pratica indipendente nel formato Goethe/ÖSD.",
+    "compare.subtitle": "Scopri le funzioni di Lernfino.",
     "compare.c1Title": "Storie per livelli (A1–C1)",
     "compare.c1Desc": "Versioni delle storie da A1 a B2 con evidenziazione sincronizzata parola per parola, traduzioni delle frasi e quiz di comprensione.",
     "compare.c2Title": "Ogni frase e ogni parola con audio",
@@ -1208,10 +1109,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Esami di prova a tempo di Hören e Lesen, serie di esercizi, compiti di Schreiben e serie di Sprechen. Formato di pratica indipendente; non è materiale ufficiale del Goethe-Institut né dell'ÖSD.",
     "compare.c6Title": "Inizia gratis · Piani a pagamento tramite gli store",
     "compare.c6Desc": "Inizia gratis con le storie A1 e capitoli di prova A2–B2; il piano gratuito ha limiti di utilizzo giornalieri che vengono rimossi con un abbonamento.",
-    "hero.badge": "IN ARRIVO · iOS e Android (versione web in arrivo)",
+    "hero.badge": "Ora disponibile · Sconto di lancio del 50% fino al 15 gennaio 2027",
     "hero.title": "Un po' di <span class=\"highlight-gold\">tedesco</span> in ogni pagina con Fino. Piccoli passi, grandi storie.",
     "hero.subtitle": "Impara il tedesco con storie audio per livelli (A1–C1), un episodio video interattivo, un dizionario contestuale con un tocco ed esami di prova e serie di esercizi indipendenti nel formato Goethe/ÖSD. Inizia gratis; il piano gratuito ha limiti di utilizzo giornalieri che vengono rimossi con un abbonamento.",
-    "hero.ctaPrimary": "Avvisami al lancio",
+    "hero.ctaPrimary": "Inizia gratis sul web",
     "hero.ctaSecondary": "Prova la demo interattiva",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Dizionario audio",
@@ -1219,6 +1120,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Centinaia di moduli nei formati ufficiali degli esami",
     "hero.stat2Sub": "Preparazione indipendente per Goethe, telc, ÖSD, DTZ, telc C1 Hochschule e TestDaF",
+
     "hero.stat3Num": "Formato",
     "hero.stat3Label": "Formato Goethe e ÖSD",
     "hero.stat3Sub": "Esami di prova di Hören e Lesen (indipendenti)",
@@ -1229,8 +1131,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Dizionario con un tocco",
     "hero.floatExamTitle": "Formato Goethe e ÖSD",
     "hero.floatExam": "Hören · Lesen (indipendente)",
-    "store.soon": "In arrivo",
-    "store.web": "Versione web",
+
     "demo.eyebrow": "ANTEPRIMA INTERATTIVA DELL'APP",
     "demo.title": "Scopri subito come funziona Lernfino",
     "demo.subtitle": "Cambia il livello QCER (A1–B2) nella frase della storia, tocca una parola qualsiasi per vedere la sua scheda grammaticale contestuale oppure ascolta l'audio in tedesco.",
@@ -1303,9 +1204,9 @@ Object.assign(I18N, {
     "yt.btn": "Visita il nostro canale YouTube",
     "yt.ctaNote": "Sottotitoli in più lingue · Pratica indipendente",
     "yt.disclaimer": "* Pratica indipendente nel formato d'esame; non è materiale ufficiale e non è affiliata né approvata dal Goethe-Institut, dall'ÖSD o da telc gGmbH.",
-    "launch.eyebrow": "NOTIFICA DI LANCIO",
-    "launch.title": "Scopri per primo quando arriva il lancio!",
-    "launch.desc": "Lernfino riunisce storie audio per livelli, lezioni video interattive, un dizionario contestuale e pratica indipendente nel formato d'esame. Il piano gratuito ha limiti di utilizzo giornalieri che vengono rimossi con un abbonamento.",
+    "launch.eyebrow": "Ora disponibile",
+    "launch.title": "Lernfino è ora disponibile",
+    "launch.desc": "Inizia a imparare il tedesco gratis sul web o scarica Lernfino su Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Storie e lettura per livelli",
     "launch.card1Desc": "Storie da A1 a B2 con una pronuncia tedesca chiara.",
@@ -1318,26 +1219,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Dizionario audio · A1–C1",
     "launch.card4Title": "Dizionario contestuale e SRS",
     "launch.card4Desc": "Audio delle parole, guida agli articoli e SRS.",
-    "launch.vipNotice": "<strong>Sconto speciale di lancio:</strong> chi è in lista d'attesa riceverà uno sconto speciale di lancio sul primo abbonamento. La percentuale, la durata e le modalità di riscatto saranno annunciate su questa pagina e via e-mail prima del lancio. Il piano gratuito ha limiti di utilizzo giornalieri che vengono rimossi con un abbonamento.",
-    "launch.formTitle": "Notifica di lancio",
-    "launch.formSub": "Chi è in lista d'attesa riceverà uno sconto speciale di lancio sul primo abbonamento. La percentuale, la durata e le modalità di riscatto saranno annunciate su questa pagina e via e-mail prima del lancio. Niente spam; puoi annullare l'iscrizione in qualsiasi momento.",
-    "launch.emailLabel": "Il tuo indirizzo e-mail",
-    "launch.emailPlaceholder": "tu@esempio.com",
-    "launch.consentHtml": "Accetto di ricevere da Lernfino e-mail con annunci sul lancio, aggiornamenti sul prodotto e sullo sconto di lancio. Posso annullare l'iscrizione in qualsiasi momento. Consulta la nostra <a href=\"{privacyUrl}\">Informativa sulla privacy</a>.",
-    "launch.consentError": "Seleziona la casella del consenso per ricevere aggiornamenti sul lancio, sul prodotto e sullo sconto di lancio.",
-    "launch.levelLabel": "Il tuo livello di tedesco obiettivo",
-    "launch.optA1": "A1 — Principiante (Anfänger)",
-    "launch.optA2": "A2 — Elementare (Grundlagen)",
-    "launch.optB1": "B1 — Intermedio / Certificato (Mittelstufe)",
-    "launch.optB2": "B2 — Intermedio avanzato (Gute Mittelstufe)",
-    "launch.submitBtn": "Avvisami al lancio 🦊",
-    "launch.pendingMsg": "Conferma della tua registrazione con il server in corso...",
-    "launch.successMsg": "Confermato! Fino ha salvato il tuo indirizzo ({email}) nella lista d'attesa del lancio. Ti avviseremo quando l'app sarà disponibile.",
-    "launch.duplicateMsg": "La tua richiesta per questo indirizzo è già registrata. Non verrà inviata alcuna notifica duplicata.",
-    "launch.errorMsg": "Al momento non è stato possibile confermare la registrazione ({reason}). Il tuo indirizzo è stato conservato; riprova.",
-    "launch.retryBtn": "Riprova",
-    "launch.unsubscribeHtml": "Vuoi annullare l'iscrizione o eliminare la tua registrazione dalla lista d'attesa? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Annulla l'iscrizione / support@lernfino.com</a>",
-    "footer.tagline": "Una pagina accogliente che si apre al tedesco. In arrivo su iOS e Android (web in arrivo).",
+    "launch.vipNotice": "<strong>Sconto di lancio del 50% fino al 15 gennaio 2027</strong> Gli abbonamenti Plus e Pro idonei hanno uno sconto del 50% sul primo periodo di fatturazione. Al rinnovo si applica il prezzo standard. Verifica idoneità e prezzi al pagamento.",
+
+    "footer.tagline": "Tedesco A1–C1 e preparazione agli esami. Sul web e su Google Play.",
     "footer.rights": "Tutti i diritti riservati.",
     "footer.toolsLabel": "Strumenti di studio:",
     "footer.toolCalc": "Calcolatore di punteggio Goethe/ÖSD",
@@ -1351,21 +1235,24 @@ Object.assign(I18N, {
     "footer.pricing": "Prezzi",
     "footer.refund": "Politica sui rimborsi",
     "footer.contact": "Contatti: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD e telc sono marchi dei rispettivi titolari. Lernfino è una piattaforma di apprendimento indipendente e non è materiale ufficiale del Goethe-Institut, dell'ÖSD né di telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD e telc sono marchi dei rispettivi titolari. Lernfino è una piattaforma di apprendimento indipendente e non è materiale ufficiale del Goethe-Institut, dell'ÖSD né di telc gGmbH.",
+    "store.play": "Scarica su Google Play",
+    "store.apple": "App Store (In revisione · In arrivo)",
+    "plans.cta": "Vedi i prezzi"
   },
   pl: {
-    "pageTitle": "Lernfino — Trochę niemieckiego na każdej stronie z Fino | Wkrótce",
+    "pageTitle": "Lernfino — Trochę niemieckiego na każdej stronie z Fino · Już dostępne",
     "nav.demo": "Demo na żywo",
     "nav.features": "Co jest w środku?",
     "nav.how": "Jak to działa",
     "nav.channel": "YouTube",
-    "nav.launch": "Status premiery",
+    "nav.launch": "Premiera",
     "nav.tools": "Narzędzia do nauki",
-    "nav.cta": "Powiadom mnie",
+
     "nav.compare": "Już w aplikacji",
     "compare.eyebrow": "JUŻ DZIŚ W APLIKACJI",
     "compare.title": "Co Lernfino oferuje już dziś",
-    "compare.subtitle": "Wszystko, co tu widzisz, jest już częścią Lernfino: jednostki ścieżki nauki A1–C1, historie audio na poziomach, słownik kontekstowy i niezależne ćwiczenia w formacie Goethe/ÖSD.",
+    "compare.subtitle": "Poznaj funkcje Lernfino.",
     "compare.c1Title": "Historie na poziomach (A1–C1)",
     "compare.c1Desc": "Wersje historii od A1 do B2 z podświetlaniem zsynchronizowanym ze słowami, tłumaczeniami zdań i quizami na rozumienie.",
     "compare.c2Title": "Każde zdanie i słowo z dźwiękiem",
@@ -1378,10 +1265,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Egzaminy próbne z Hören i Lesen na czas, zestawy ćwiczeń, zadania Schreiben i zestawy Sprechen. Niezależny format ćwiczeń; to nie jest oficjalny materiał Goethe-Institut ani ÖSD.",
     "compare.c6Title": "Zacznij za darmo · Plany płatne przez sklepy",
     "compare.c6Desc": "Zacznij za darmo od historii A1 i przykładowych rozdziałów A2–B2; plan bezpłatny ma dzienne limity użycia, które znikają po wykupieniu subskrypcji.",
-    "hero.badge": "WKRÓTCE · iOS i Android (wersja webowa wkrótce)",
+    "hero.badge": "Już dostępne · 50% zniżki na start do 15 stycznia 2027 r.",
     "hero.title": "Trochę <span class=\"highlight-gold\">niemieckiego</span> na każdej stronie z Fino. Małe kroki, wielkie historie.",
     "hero.subtitle": "Ucz się niemieckiego dzięki historiom audio na poziomach (A1–C1), interaktywnemu odcinkowi wideo, słownikowi kontekstowemu jednym dotknięciem oraz niezależnym egzaminom próbnym i zestawom ćwiczeń w formacie Goethe/ÖSD. Zacznij za darmo; plan bezpłatny ma dzienne limity użycia, które znikają po wykupieniu subskrypcji.",
-    "hero.ctaPrimary": "Powiadom mnie o premierze",
+    "hero.ctaPrimary": "Zacznij za darmo w przeglądarce",
     "hero.ctaSecondary": "Wypróbuj demo interaktywne",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Słownik z dźwiękiem",
@@ -1389,6 +1276,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Setki modułów w oficjalnych formatach egzaminów",
     "hero.stat2Sub": "Niezależne przygotowanie do egzaminów Goethe, telc, ÖSD, DTZ, telc C1 Hochschule i TestDaF",
+
     "hero.stat3Num": "Format",
     "hero.stat3Label": "Format Goethe i ÖSD",
     "hero.stat3Sub": "Egzaminy próbne z Hören i Lesen (niezależne)",
@@ -1399,8 +1287,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Słownik jednym dotknięciem",
     "hero.floatExamTitle": "Format Goethe i ÖSD",
     "hero.floatExam": "Hören · Lesen (niezależne)",
-    "store.soon": "Wkrótce",
-    "store.web": "Wersja webowa",
+
     "demo.eyebrow": "INTERAKTYWNY PODGLĄD APLIKACJI",
     "demo.title": "Zobacz od razu, jak działa Lernfino",
     "demo.subtitle": "Zmień poziom CEFR (A1–B2) w zdaniu z historii, dotknij dowolnego słowa, aby zobaczyć jego kontekstową kartę gramatyczną, albo posłuchaj nagrania po niemiecku.",
@@ -1473,9 +1360,9 @@ Object.assign(I18N, {
     "yt.btn": "Odwiedź nasz kanał YouTube",
     "yt.ctaNote": "Napisy w wielu językach · Niezależne ćwiczenia",
     "yt.disclaimer": "* Niezależne ćwiczenia w formacie egzaminu; to nie jest oficjalny materiał i nie jest powiązane ani zatwierdzone przez Goethe-Institut, ÖSD ani telc gGmbH.",
-    "launch.eyebrow": "POWIADOMIENIE O PREMIERZE",
-    "launch.title": "Dowiedz się o premierze jako pierwszy!",
-    "launch.desc": "Lernfino łączy historie audio na poziomach, interaktywne lekcje wideo, słownik kontekstowy i niezależne ćwiczenia w formacie egzaminu. Plan bezpłatny ma dzienne limity użycia, które znikają po wykupieniu subskrypcji.",
+    "launch.eyebrow": "Już dostępne",
+    "launch.title": "Lernfino jest już dostępne",
+    "launch.desc": "Zacznij uczyć się niemieckiego za darmo w przeglądarce lub pobierz Lernfino z Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Historie i czytanie na poziomach",
     "launch.card1Desc": "Historie od A1 do B2 z wyraźną niemiecką wymową.",
@@ -1488,26 +1375,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Słownik z dźwiękiem · A1–C1",
     "launch.card4Title": "Słownik kontekstowy i SRS",
     "launch.card4Desc": "Nagrania słów, przewodnik po rodzajnikach i SRS.",
-    "launch.vipNotice": "<strong>Specjalny rabat premierowy:</strong> osoby z listy oczekujących otrzymają specjalny rabat premierowy na pierwszą subskrypcję. Wysokość rabatu, czas jego trwania i sposób skorzystania zostaną ogłoszone na tej stronie oraz e-mailem przed premierą. Plan bezpłatny ma dzienne limity użycia, które znikają po wykupieniu subskrypcji.",
-    "launch.formTitle": "Powiadomienie o premierze",
-    "launch.formSub": "Osoby z listy oczekujących otrzymają specjalny rabat premierowy na pierwszą subskrypcję. Wysokość rabatu, czas jego trwania i sposób skorzystania zostaną ogłoszone na tej stronie oraz e-mailem przed premierą. Bez spamu; wypisać się można w dowolnym momencie.",
-    "launch.emailLabel": "Twój adres e-mail",
-    "launch.emailPlaceholder": "ty@example.com",
-    "launch.consentHtml": "Wyrażam zgodę na otrzymywanie od Lernfino e-maili z informacjami o premierze, nowościach w produkcie i rabacie premierowym. Mogę się wypisać w dowolnym momencie. Zobacz naszą <a href=\"{privacyUrl}\">Politykę prywatności</a>.",
-    "launch.consentError": "Zaznacz pole zgody, aby otrzymywać informacje o premierze, produkcie i rabacie premierowym.",
-    "launch.levelLabel": "Twój docelowy poziom niemieckiego",
-    "launch.optA1": "A1 — Początkujący (Anfänger)",
-    "launch.optA2": "A2 — Podstawowy (Grundlagen)",
-    "launch.optB1": "B1 — Średniozaawansowany / Certyfikat (Mittelstufe)",
-    "launch.optB2": "B2 — Wyższy średnio zaawansowany (Gute Mittelstufe)",
-    "launch.submitBtn": "Powiadom mnie o premierze 🦊",
-    "launch.pendingMsg": "Potwierdzanie rejestracji na serwerze...",
-    "launch.successMsg": "Potwierdzone! Fino zapisał Twój adres e-mail ({email}) na liście oczekujących na premierę. Powiadomimy Cię, gdy aplikacja wystartuje.",
-    "launch.duplicateMsg": "Zgłoszenie dla tego adresu jest już zapisane. Nie zostanie wysłane duplikujące się powiadomienie.",
-    "launch.errorMsg": "Nie udało się teraz potwierdzić rejestracji ({reason}). Twój adres e-mail został zachowany — spróbuj ponownie.",
-    "launch.retryBtn": "Spróbuj ponownie",
-    "launch.unsubscribeHtml": "Chcesz się wypisać lub usunąć wpis z listy oczekujących? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Wypisz się / support@lernfino.com</a>",
-    "footer.tagline": "Ciepła strona otwierająca drzwi do niemieckiego. Wkrótce na iOS i Androidzie (wersja webowa wkrótce).",
+    "launch.vipNotice": "<strong>50% zniżki na start do 15 stycznia 2027 r.</strong> Kwalifikujące się subskrypcje Plus i Pro obejmują 50% zniżki w pierwszym okresie rozliczeniowym. Odnowienie odbywa się po cenie standardowej. Sprawdź warunki i ceny przy płatności.",
+
+    "footer.tagline": "Niemiecki A1–C1 i przygotowanie do egzaminów. W przeglądarce i w Google Play.",
     "footer.rights": "Wszelkie prawa zastrzeżone.",
     "footer.toolsLabel": "Narzędzia do nauki:",
     "footer.toolCalc": "Kalkulator punktów Goethe/ÖSD",
@@ -1521,21 +1391,24 @@ Object.assign(I18N, {
     "footer.pricing": "Cennik",
     "footer.refund": "Polityka zwrotów",
     "footer.contact": "Kontakt: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD i telc są znakami towarowymi ich właścicieli. Lernfino to niezależna platforma edukacyjna i nie jest oficjalnym materiałem Goethe-Institut, ÖSD ani telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD i telc są znakami towarowymi ich właścicieli. Lernfino to niezależna platforma edukacyjna i nie jest oficjalnym materiałem Goethe-Institut, ÖSD ani telc gGmbH.",
+    "store.play": "Pobierz z Google Play",
+    "store.apple": "App Store (W trakcie weryfikacji · Wkrótce)",
+    "plans.cta": "Zobacz ceny"
   },
   ar: {
-    "pageTitle": "Lernfino — قليل من الألمانية في كل صفحة مع فينو | قريبًا",
+    "pageTitle": "Lernfino — قليل من الألمانية في كل صفحة مع فينو · متاح الآن",
     "nav.demo": "عرض مباشر",
     "nav.features": "ما الذي في الداخل؟",
     "nav.how": "كيف يعمل",
     "nav.channel": "YouTube",
-    "nav.launch": "حالة الإطلاق",
+    "nav.launch": "الإطلاق",
     "nav.tools": "أدوات الدراسة",
-    "nav.cta": "أخبرونا بالإطلاق",
+
     "nav.compare": "متاح الآن في التطبيق",
     "compare.eyebrow": "متاح اليوم في التطبيق",
     "compare.title": "ما يقدّمه Lernfino اليوم",
-    "compare.subtitle": "كل ما يلي موجود فعلًا في Lernfino اليوم: وحدات مسار التعلّم من A1 إلى B2، وقصص صوتية حسب المستوى، وقاموس سياقي، وتدريب مستقل بصيغة Goethe/ÖSD.",
+    "compare.subtitle": "اكتشف الميزات المتاحة في Lernfino.",
     "compare.c1Title": "قصص حسب المستوى (A1–C1)",
     "compare.c1Desc": "نسخ من القصص من A1 إلى B2 مع تظليل متزامن كلمةً بكلمة، وترجمات للجمل، واختبارات قصيرة لفهم المقروء.",
     "compare.c2Title": "كل جملة وكل كلمة بالصوت",
@@ -1548,10 +1421,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "اختبارات تجريبية موقوتة في <bdi dir=\"ltr\">Hören</bdi> و<bdi dir=\"ltr\">Lesen</bdi>، ومجموعات تمارين، ومهام <bdi dir=\"ltr\">Schreiben</bdi>، ومجموعات <bdi dir=\"ltr\">Sprechen</bdi>. صيغة تدريب مستقلة؛ وليست مادة رسمية من Goethe-Institut أو ÖSD.",
     "compare.c6Title": "ابدأ مجانًا · خطط مدفوعة عبر المتاجر",
     "compare.c6Desc": "ابدأ مجانًا مع قصص A1 وفصول تجريبية من A2–B2؛ وللخطة المجانية حدود استخدام يومية تُرفع عند الاشتراك.",
-    "hero.badge": "قريبًا · iOS وAndroid (نسخة الويب قريبًا)",
+    "hero.badge": "متاح الآن · خصم إطلاق 50٪ حتى 15 يناير 2027",
     "hero.title": "قليل من <span class=\"highlight-gold\">الألمانية</span> في كل صفحة مع فينو. خطوات صغيرة، قصص كبيرة.",
     "hero.subtitle": "تعلّم الألمانية بقصص صوتية حسب المستوى (A1–C1)، وحلقة فيديو تفاعلية، وقاموس سياقي بلمسة واحدة، واختبارات تجريبية ومجموعات تمارين مستقلة بصيغة Goethe/ÖSD. ابدأ مجانًا؛ وللخطة المجانية حدود استخدام يومية تُرفع عند الاشتراك.",
-    "hero.ctaPrimary": "أخبرونا عند الإطلاق",
+    "hero.ctaPrimary": "ابدأ مجانًا على الويب",
     "hero.ctaSecondary": "جرّب العرض التفاعلي",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "قاموس صوتي",
@@ -1559,6 +1432,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "مئات الوحدات بصيغ الامتحانات الرسمية",
     "hero.stat2Sub": "تحضير مستقل لامتحانات <bdi dir=\"ltr\">Goethe</bdi> و<bdi dir=\"ltr\">telc</bdi> و<bdi dir=\"ltr\">ÖSD</bdi> و<bdi dir=\"ltr\">DTZ</bdi> و<bdi dir=\"ltr\">telc C1 Hochschule</bdi> و<bdi dir=\"ltr\">TestDaF</bdi>",
+
     "hero.stat3Num": "الصيغة",
     "hero.stat3Label": "صيغة Goethe وÖSD",
     "hero.stat3Sub": "اختبارات تجريبية في <bdi dir=\"ltr\">Hören</bdi> و<bdi dir=\"ltr\">Lesen</bdi> (مستقلة)",
@@ -1569,8 +1443,7 @@ Object.assign(I18N, {
     "hero.floatDict": "قاموس بلمسة واحدة",
     "hero.floatExamTitle": "صيغة Goethe وÖSD",
     "hero.floatExam": "<bdi dir=\"ltr\">Hören · Lesen</bdi> (مستقلة)",
-    "store.soon": "قريبًا",
-    "store.web": "نسخة الويب",
+
     "demo.eyebrow": "معاينة تفاعلية للتطبيق",
     "demo.title": "اطّلع الآن على طريقة عمل Lernfino",
     "demo.subtitle": "غيّر مستوى الإطار الأوروبي (A1–B2) في جملة القصة، والمس أي كلمة لعرض بطاقتها النحوية السياقية، أو استمع إلى التسجيل الصوتي بالألمانية.",
@@ -1643,9 +1516,9 @@ Object.assign(I18N, {
     "yt.btn": "زيارة قناتنا في YouTube",
     "yt.ctaNote": "ترجمات بعدة لغات · تدريب مستقل",
     "yt.disclaimer": "* تدريب مستقل بصيغة الامتحان؛ وليس مادة رسمية ولا ينتمي إلى Goethe-Institut أو ÖSD أو telc gGmbH ولا يحظى بتأييدها.",
-    "launch.eyebrow": "إشعار الإطلاق",
-    "launch.title": "لتكن أول من يعلم بالإطلاق!",
-    "launch.desc": "يجمع Lernfino قصصًا صوتية حسب المستوى، ودروس فيديو تفاعلية، وقاموسًا سياقيًا، وتدريبًا مستقلًا بصيغة الامتحان. وللخطة المجانية حدود استخدام يومية تُرفع عند الاشتراك.",
+    "launch.eyebrow": "متاح الآن",
+    "launch.title": "Lernfino متاح الآن",
+    "launch.desc": "ابدأ تعلّم الألمانية مجانًا على الويب أو نزّل Lernfino من Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "قصص وقراءة حسب المستوى",
     "launch.card1Desc": "قصص من A1 إلى B2 بنطق ألماني واضح.",
@@ -1658,26 +1531,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "قاموس صوتي · A1–C1",
     "launch.card4Title": "قاموس سياقي وSRS",
     "launch.card4Desc": "تسجيلات صوتية للكلمات ودليل أدوات التعريف وSRS.",
-    "launch.vipNotice": "<strong>خصم إطلاق خاص:</strong> يحصل المسجَّلون في قائمة الانتظار على خصم إطلاق خاص على اشتراكهم الأول. سيُعلن عن نسبة الخصم ومدته وطريقة الاستفادة منه في هذه الصفحة وبالبريد الإلكتروني قبل الإطلاق. وللخطة المجانية حدود استخدام يومية تُرفع عند الاشتراك.",
-    "launch.formTitle": "إشعار الإطلاق",
-    "launch.formSub": "يحصل المسجَّلون في قائمة الانتظار على خصم إطلاق خاص على اشتراكهم الأول. سيُعلن عن نسبة الخصم ومدته وطريقة الاستفادة منه في هذه الصفحة وبالبريد الإلكتروني قبل الإطلاق. بلا رسائل مزعجة؛ ويمكن إلغاء الاشتراك في أي وقت.",
-    "launch.emailLabel": "عنوان بريدك الإلكتروني",
-    "launch.emailPlaceholder": "you@example.com",
-    "launch.consentHtml": "أوافق على تلقّي رسائل من Lernfino بإعلانات الإطلاق وتحديثات المنتج وخصم الإطلاق. ويمكنني إلغاء الاشتراك في أي وقت. اطّلع على <a href=\"{privacyUrl}\">سياسة الخصوصية</a>.",
-    "launch.consentError": "يُرجى تحديد خانة الموافقة لتلقّي تحديثات الإطلاق والمنتج وخصم الإطلاق.",
-    "launch.levelLabel": "مستواك المستهدف في الألمانية",
-    "launch.optA1": "A1 — مبتدئ (Anfänger)",
-    "launch.optA2": "A2 — أساسي (Grundlagen)",
-    "launch.optB1": "B1 — متوسط / شهادة (Mittelstufe)",
-    "launch.optB2": "B2 — متوسط متقدم (Gute Mittelstufe)",
-    "launch.submitBtn": "أخبرونا عند الإطلاق 🦊",
-    "launch.pendingMsg": "جارٍ تأكيد تسجيلك مع الخادم...",
-    "launch.successMsg": "تم التأكيد! حفظ فينو بريدك الإلكتروني ({email}) في قائمة انتظار الإطلاق. سنُعلمك عند إطلاق التطبيق.",
-    "launch.duplicateMsg": "طلبك لهذا العنوان مسجَّل لدينا بالفعل. لن يُرسل إشعار مكرر.",
-    "launch.errorMsg": "تعذّر تأكيد التسجيل الآن ({reason}). تم الاحتفاظ ببريدك الإلكتروني؛ يُرجى المحاولة مرة أخرى.",
-    "launch.retryBtn": "إعادة المحاولة",
-    "launch.unsubscribeHtml": "هل تريد إلغاء الاشتراك أو حذف تسجيلك من قائمة الانتظار؟ <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">إلغاء الاشتراك / support@lernfino.com</a>",
-    "footer.tagline": "صفحة دافئة تُفتح على الألمانية. قريبًا على iOS وAndroid (الويب قريبًا).",
+    "launch.vipNotice": "<strong>خصم إطلاق 50٪ حتى 15 يناير 2027</strong> تحصل اشتراكات Plus وPro المؤهلة على خصم 50٪ في دورة الفوترة الأولى. يُطبّق السعر العادي عند التجديد. تحقّق من الأهلية والأسعار عند الدفع.",
+
+    "footer.tagline": "الألمانية من A1 إلى C1 والتحضير للامتحانات. متاح على الويب وGoogle Play.",
     "footer.rights": "جميع الحقوق محفوظة.",
     "footer.toolsLabel": "أدوات الدراسة:",
     "footer.toolCalc": "حاسبة درجات Goethe/ÖSD",
@@ -1691,21 +1547,24 @@ Object.assign(I18N, {
     "footer.pricing": "الأسعار",
     "footer.refund": "سياسة استرداد الأموال",
     "footer.contact": "التواصل: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat وÖSD وtelc علامات تجارية تعود إلى أصحابها. Lernfino منصة تعلّم مستقلة وليست مادة رسمية من Goethe-Institut أو ÖSD أو telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat وÖSD وtelc علامات تجارية تعود إلى أصحابها. Lernfino منصة تعلّم مستقلة وليست مادة رسمية من Goethe-Institut أو ÖSD أو telc gGmbH.",
+    "store.play": "نزّل من Google Play",
+    "store.apple": "<bdi>App Store</bdi> (قيد المراجعة · قريبًا)",
+    "plans.cta": "عرض الأسعار"
   },
   ru: {
-    "pageTitle": "Lernfino — Немного немецкого на каждой странице с Фино | Скоро",
+    "pageTitle": "Lernfino — Немного немецкого на каждой странице с Фино · Уже доступно",
     "nav.demo": "Демо",
     "nav.features": "Что внутри?",
     "nav.how": "Как это работает",
     "nav.channel": "YouTube",
-    "nav.launch": "Статус запуска",
+    "nav.launch": "Запуск",
     "nav.tools": "Инструменты для учёбы",
-    "nav.cta": "Сообщите мне",
+
     "nav.compare": "Уже в приложении",
     "compare.eyebrow": "УЖЕ СЕГОДНЯ В ПРИЛОЖЕНИИ",
     "compare.title": "Что Lernfino предлагает сегодня",
-    "compare.subtitle": "Всё перечисленное ниже уже есть в Lernfino: блоки учебного пути A1–C1, аудиоистории по уровням, контекстный словарь и независимая подготовка в формате Goethe/ÖSD.",
+    "compare.subtitle": "Откройте для себя возможности Lernfino.",
     "compare.c1Title": "Истории по уровням (A1–C1)",
     "compare.c1Desc": "Версии историй от A1 до B2 с пословной подсветкой, синхронной со звуком, переводами предложений и тестами на понимание.",
     "compare.c2Title": "Каждое предложение и слово со звуком",
@@ -1718,10 +1577,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Пробные экзамены Hören и Lesen на время, наборы упражнений, задания Schreiben и наборы Sprechen. Независимый формат тренировки; это не официальный материал Goethe-Institut или ÖSD.",
     "compare.c6Title": "Начните бесплатно · Платные планы через магазины",
     "compare.c6Desc": "Начните бесплатно с историй A1 и пробных глав A2–B2; в бесплатном плане действуют дневные лимиты, которые снимаются с подпиской.",
-    "hero.badge": "СКОРО · iOS и Android (веб-версия скоро)",
+    "hero.badge": "Уже доступно · Скидка 50% в честь запуска до 15 января 2027 г.",
     "hero.title": "Немного <span class=\"highlight-gold\">немецкого</span> на каждой странице с Фино. Маленькие шаги, большие истории.",
     "hero.subtitle": "Учите немецкий с аудиоисториями по уровням (A1–C1), интерактивным видеоэпизодом, контекстным словарём в одно касание, а также независимыми пробными экзаменами и наборами упражнений в формате Goethe/ÖSD. Начните бесплатно; в бесплатном плане действуют дневные лимиты, которые снимаются с подпиской.",
-    "hero.ctaPrimary": "Сообщите мне о запуске",
+    "hero.ctaPrimary": "Начать бесплатно в браузере",
     "hero.ctaSecondary": "Попробовать интерактивное демо",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Аудиословарь",
@@ -1729,6 +1588,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Сотни модулей в официальных форматах экзаменов",
     "hero.stat2Sub": "Независимая подготовка к экзаменам Goethe, telc, ÖSD, DTZ, telc C1 Hochschule и TestDaF",
+
     "hero.stat3Num": "Формат",
     "hero.stat3Label": "Формат Goethe и ÖSD",
     "hero.stat3Sub": "Пробные экзамены Hören и Lesen (независимые)",
@@ -1739,8 +1599,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Словарь в одно касание",
     "hero.floatExamTitle": "Формат Goethe и ÖSD",
     "hero.floatExam": "Hören · Lesen (независимо)",
-    "store.soon": "Скоро",
-    "store.web": "Веб-версия",
+
     "demo.eyebrow": "ИНТЕРАКТИВНЫЙ ПРЕДПРОСМОТР ПРИЛОЖЕНИЯ",
     "demo.title": "Узнайте прямо сейчас, как работает Lernfino",
     "demo.subtitle": "Переключайте уровень CEFR (A1–B2) в предложении из истории, коснитесь любого слова, чтобы увидеть его контекстную грамматическую карточку, или послушайте аудио на немецком.",
@@ -1813,9 +1672,9 @@ Object.assign(I18N, {
     "yt.btn": "Перейти на наш канал YouTube",
     "yt.ctaNote": "Субтитры на нескольких языках · Независимая подготовка",
     "yt.disclaimer": "* Независимая подготовка в формате экзамена; не является официальным материалом и не связана с Goethe-Institut, ÖSD или telc gGmbH и не одобрена ими.",
-    "launch.eyebrow": "УВЕДОМЛЕНИЕ О ЗАПУСКЕ",
-    "launch.title": "Узнайте о запуске первыми!",
-    "launch.desc": "Lernfino объединяет аудиоистории по уровням, интерактивные видеоуроки, контекстный словарь и независимую подготовку в формате экзамена. В бесплатном плане действуют дневные лимиты, которые снимаются с подпиской.",
+    "launch.eyebrow": "Уже доступно",
+    "launch.title": "Lernfino уже доступен",
+    "launch.desc": "Начните изучать немецкий бесплатно в браузере или скачайте Lernfino в Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Истории и чтение по уровням",
     "launch.card1Desc": "Истории от A1 до B2 с чётким немецким произношением.",
@@ -1828,26 +1687,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Аудиословарь · A1–C1",
     "launch.card4Title": "Контекстный словарь и SRS",
     "launch.card4Desc": "Озвучка слов, справочник по артиклям и SRS.",
-    "launch.vipNotice": "<strong>Специальная скидка к запуску:</strong> участники списка ожидания получат специальную скидку на первую подписку. Размер скидки, срок и порядок её использования будут объявлены на этой странице и по электронной почте до запуска. В бесплатном плане действуют дневные лимиты, которые снимаются с подпиской.",
-    "launch.formTitle": "Уведомление о запуске",
-    "launch.formSub": "Участники списка ожидания получат специальную скидку на первую подписку. Размер скидки, срок и порядок её использования будут объявлены на этой странице и по электронной почте до запуска. Без спама; отписаться можно в любой момент.",
-    "launch.emailLabel": "Ваш адрес электронной почты",
-    "launch.emailPlaceholder": "you@example.com",
-    "launch.consentHtml": "Даю согласие на получение от Lernfino писем с объявлениями о запуске, новостями продукта и скидкой к запуску. Отписаться можно в любой момент. См. нашу <a href=\"{privacyUrl}\">Политику конфиденциальности</a>.",
-    "launch.consentError": "Отметьте флажок согласия, чтобы получать новости о запуске, продукте и скидке к запуску.",
-    "launch.levelLabel": "Ваш целевой уровень немецкого",
-    "launch.optA1": "A1 — Начальный (Anfänger)",
-    "launch.optA2": "A2 — Элементарный (Grundlagen)",
-    "launch.optB1": "B1 — Средний / Сертификат (Mittelstufe)",
-    "launch.optB2": "B2 — Выше среднего (Gute Mittelstufe)",
-    "launch.submitBtn": "Сообщите мне о запуске 🦊",
-    "launch.pendingMsg": "Подтверждаем вашу регистрацию на сервере...",
-    "launch.successMsg": "Подтверждено! Фино сохранил ваш адрес ({email}) в списке ожидания запуска. Мы сообщим, когда приложение выйдет.",
-    "launch.duplicateMsg": "Ваша заявка для этого адреса уже есть. Повторное уведомление отправлено не будет.",
-    "launch.errorMsg": "Сейчас не удалось подтвердить регистрацию ({reason}). Ваш адрес сохранён — попробуйте ещё раз.",
-    "launch.retryBtn": "Повторить",
-    "launch.unsubscribeHtml": "Нужно отписаться или удалить запись из списка ожидания? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Отписаться / support@lernfino.com</a>",
-    "footer.tagline": "Тёплая страница, открывающая дверь в немецкий. Скоро на iOS и Android (веб скоро).",
+    "launch.vipNotice": "<strong>Скидка 50% в честь запуска до 15 января 2027 г.</strong> Подписки Plus и Pro, соответствующие условиям акции, получают скидку 50% на первый расчётный период. Продление — по стандартной цене. Условия и цены показаны при оплате.",
+
+    "footer.tagline": "Немецкий A1–C1 и подготовка к экзаменам. В браузере и в Google Play.",
     "footer.rights": "Все права защищены.",
     "footer.toolsLabel": "Инструменты для учёбы:",
     "footer.toolCalc": "Калькулятор баллов Goethe/ÖSD",
@@ -1861,21 +1703,24 @@ Object.assign(I18N, {
     "footer.pricing": "Цены",
     "footer.refund": "Политика возврата средств",
     "footer.contact": "Контакты: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD и telc — товарные знаки их владельцев. Lernfino — независимая образовательная платформа и не является официальным материалом Goethe-Institut, ÖSD или telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD и telc — товарные знаки их владельцев. Lernfino — независимая образовательная платформа и не является официальным материалом Goethe-Institut, ÖSD или telc gGmbH.",
+    "store.play": "Скачать в Google Play",
+    "store.apple": "App Store (На проверке · Скоро)",
+    "plans.cta": "Посмотреть цены"
   },
   uk: {
-    "pageTitle": "Lernfino — Трохи німецької на кожній сторінці з Фіно | Незабаром",
+    "pageTitle": "Lernfino — Трохи німецької на кожній сторінці з Фіно · Уже доступно",
     "nav.demo": "Демо",
     "nav.features": "Що всередині?",
     "nav.how": "Як це працює",
     "nav.channel": "YouTube",
-    "nav.launch": "Статус запуску",
+    "nav.launch": "Запуск",
     "nav.tools": "Інструменти для навчання",
-    "nav.cta": "Повідомте мене",
+
     "nav.compare": "Уже в застосунку",
     "compare.eyebrow": "УЖЕ СЬОГОДНІ В ЗАСТОСУНКУ",
     "compare.title": "Що Lernfino пропонує сьогодні",
-    "compare.subtitle": "Усе, що наведено нижче, уже є в Lernfino: блоки навчального шляху A1–C1, аудіоісторії за рівнями, контекстний словник і незалежна підготовка у форматі Goethe/ÖSD.",
+    "compare.subtitle": "Дізнайтеся про можливості Lernfino.",
     "compare.c1Title": "Історії за рівнями (A1–C1)",
     "compare.c1Desc": "Версії історій від A1 до B2 з пословним підсвічуванням, синхронним зі звуком, перекладами речень і тестами на розуміння.",
     "compare.c2Title": "Кожне речення і слово зі звуком",
@@ -1888,10 +1733,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Пробні іспити Hören і Lesen на час, набори вправ, завдання Schreiben і набори Sprechen. Незалежний формат тренування; це не офіційний матеріал Goethe-Institut чи ÖSD.",
     "compare.c6Title": "Почніть безкоштовно · Платні плани через крамниці застосунків",
     "compare.c6Desc": "Почніть безкоштовно з історій A1 і пробних розділів A2–B2; у безкоштовному плані діють денні ліміти, які знімаються з підпискою.",
-    "hero.badge": "НЕЗАБАРОМ · iOS та Android (веб-версія незабаром)",
+    "hero.badge": "Уже доступно · Знижка 50% з нагоди запуску до 15 січня 2027 р.",
     "hero.title": "Трохи <span class=\"highlight-gold\">німецької</span> на кожній сторінці з Фіно. Маленькі кроки, великі історії.",
     "hero.subtitle": "Вивчайте німецьку з аудіоісторіями за рівнями (A1–C1), інтерактивним відеоепізодом, контекстним словником в один дотик, а також незалежними пробними іспитами та наборами вправ у форматі Goethe/ÖSD. Почніть безкоштовно; у безкоштовному плані діють денні ліміти, які знімаються з підпискою.",
-    "hero.ctaPrimary": "Повідомте мене про запуск",
+    "hero.ctaPrimary": "Почати безкоштовно в браузері",
     "hero.ctaSecondary": "Спробувати інтерактивне демо",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Аудіословник",
@@ -1899,6 +1744,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Сотні модулів в офіційних форматах іспитів",
     "hero.stat2Sub": "Незалежна підготовка до іспитів Goethe, telc, ÖSD, DTZ, telc C1 Hochschule і TestDaF",
+
     "hero.stat3Num": "Формат",
     "hero.stat3Label": "Формат Goethe та ÖSD",
     "hero.stat3Sub": "Пробні іспити Hören і Lesen (незалежні)",
@@ -1909,8 +1755,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Словник в один дотик",
     "hero.floatExamTitle": "Формат Goethe та ÖSD",
     "hero.floatExam": "Hören · Lesen (незалежно)",
-    "store.soon": "Незабаром",
-    "store.web": "Веб-версія",
+
     "demo.eyebrow": "ІНТЕРАКТИВНИЙ ПОПЕРЕДНІЙ ПЕРЕГЛЯД ЗАСТОСУНКУ",
     "demo.title": "Дізнайтеся просто зараз, як працює Lernfino",
     "demo.subtitle": "Перемикайте рівень CEFR (A1–B2) у реченні з історії, торкніться будь-якого слова, щоб побачити його контекстну граматичну картку, або послухайте аудіо німецькою.",
@@ -1983,9 +1828,9 @@ Object.assign(I18N, {
     "yt.btn": "Перейти на наш канал YouTube",
     "yt.ctaNote": "Субтитри кількома мовами · Незалежна підготовка",
     "yt.disclaimer": "* Незалежна підготовка у форматі іспиту; не є офіційним матеріалом і не пов'язана з Goethe-Institut, ÖSD чи telc gGmbH та не схвалена ними.",
-    "launch.eyebrow": "СПОВІЩЕННЯ ПРО ЗАПУСК",
-    "launch.title": "Дізнайтеся про запуск першими!",
-    "launch.desc": "Lernfino поєднує аудіоісторії за рівнями, інтерактивні відеоуроки, контекстний словник і незалежну підготовку у форматі іспиту. У безкоштовному плані діють денні ліміти, які знімаються з підпискою.",
+    "launch.eyebrow": "Уже доступно",
+    "launch.title": "Lernfino вже доступний",
+    "launch.desc": "Почніть вивчати німецьку безкоштовно в браузері або завантажте Lernfino з Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Історії та читання за рівнями",
     "launch.card1Desc": "Історії від A1 до B2 з чіткою німецькою вимовою.",
@@ -1998,26 +1843,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Аудіословник · A1–C1",
     "launch.card4Title": "Контекстний словник і SRS",
     "launch.card4Desc": "Озвучення слів, довідник з артиклів і SRS.",
-    "launch.vipNotice": "<strong>Спеціальна знижка до запуску:</strong> учасники списку очікування отримають спеціальну знижку на першу підписку. Розмір знижки, строк і порядок її використання буде оголошено на цій сторінці та електронною поштою до запуску. У безкоштовному плані діють денні ліміти, які знімаються з підпискою.",
-    "launch.formTitle": "Сповіщення про запуск",
-    "launch.formSub": "Учасники списку очікування отримають спеціальну знижку на першу підписку. Розмір знижки, строк і порядок її використання буде оголошено на цій сторінці та електронною поштою до запуску. Без спаму; відписатися можна будь-коли.",
-    "launch.emailLabel": "Ваша адреса електронної пошти",
-    "launch.emailPlaceholder": "you@example.com",
-    "launch.consentHtml": "Я погоджуюся отримувати від Lernfino листи з оголошеннями про запуск, новинами продукту та знижкою до запуску. Я можу відписатися будь-коли. Див. нашу <a href=\"{privacyUrl}\">Політику конфіденційності</a>.",
-    "launch.consentError": "Позначте прапорець згоди, щоб отримувати новини про запуск, продукт і знижку до запуску.",
-    "launch.levelLabel": "Ваш цільовий рівень німецької",
-    "launch.optA1": "A1 — Початковий (Anfänger)",
-    "launch.optA2": "A2 — Елементарний (Grundlagen)",
-    "launch.optB1": "B1 — Середній / Сертифікат (Mittelstufe)",
-    "launch.optB2": "B2 — Вище середнього (Gute Mittelstufe)",
-    "launch.submitBtn": "Повідомте мене про запуск 🦊",
-    "launch.pendingMsg": "Підтверджуємо вашу реєстрацію на сервері...",
-    "launch.successMsg": "Підтверджено! Фіно зберіг вашу адресу ({email}) у списку очікування запуску. Ми повідомимо, коли застосунок вийде.",
-    "launch.duplicateMsg": "Ваш запит для цієї адреси вже є. Повторне сповіщення надсилатися не буде.",
-    "launch.errorMsg": "Зараз не вдалося підтвердити реєстрацію ({reason}). Вашу адресу збережено — спробуйте ще раз.",
-    "launch.retryBtn": "Спробувати ще раз",
-    "launch.unsubscribeHtml": "Потрібно відписатися або видалити запис зі списку очікування? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Відписатися / support@lernfino.com</a>",
-    "footer.tagline": "Тепла сторінка, що відкриває двері до німецької. Незабаром на iOS і Android (веб незабаром).",
+    "launch.vipNotice": "<strong>Знижка 50% з нагоди запуску до 15 січня 2027 р.</strong> Підписки Plus і Pro, які відповідають умовам акції, отримують знижку 50% на перший розрахунковий період. Поновлення відбувається за стандартною ціною. Умови й ціни відображаються під час оплати.",
+
+    "footer.tagline": "Німецька A1–C1 і підготовка до іспитів. У браузері та в Google Play.",
     "footer.rights": "Усі права захищено.",
     "footer.toolsLabel": "Інструменти для навчання:",
     "footer.toolCalc": "Калькулятор балів Goethe/ÖSD",
@@ -2031,21 +1859,24 @@ Object.assign(I18N, {
     "footer.pricing": "Ціни",
     "footer.refund": "Політика повернення коштів",
     "footer.contact": "Контакти: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD і telc — торговельні марки їхніх власників. Lernfino — незалежна освітня платформа і не є офіційним матеріалом Goethe-Institut, ÖSD чи telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD і telc — торговельні марки їхніх власників. Lernfino — незалежна освітня платформа і не є офіційним матеріалом Goethe-Institut, ÖSD чи telc gGmbH.",
+    "store.play": "Завантажити з Google Play",
+    "store.apple": "App Store (На перевірці · Незабаром)",
+    "plans.cta": "Переглянути ціни"
   },
   hi: {
-    "pageTitle": "Lernfino — फ़ीनो के साथ हर पन्ने पर थोड़ी जर्मन | जल्द आ रहा है",
+    "pageTitle": "Lernfino — फ़ीनो के साथ हर पन्ने पर थोड़ी जर्मन · अब उपलब्ध",
     "nav.demo": "लाइव डेमो",
     "nav.features": "अंदर क्या है?",
     "nav.how": "यह कैसे काम करता है",
     "nav.channel": "YouTube",
-    "nav.launch": "लॉन्च की स्थिति",
+    "nav.launch": "लॉन्च",
     "nav.tools": "अध्ययन टूल",
-    "nav.cta": "मुझे सूचित करें",
+
     "nav.compare": "ऐप में अभी उपलब्ध",
     "compare.eyebrow": "आज ऐप में उपलब्ध",
     "compare.title": "आज Lernfino क्या देता है",
-    "compare.subtitle": "नीचे दी गई हर सुविधा आज Lernfino में मौजूद है: A1–C1 लर्निंग पाथ की इकाइयाँ, स्तर के अनुसार ऑडियो कहानियाँ, संदर्भ-आधारित शब्दकोश और Goethe/ÖSD फ़ॉर्मेट में स्वतंत्र अभ्यास।",
+    "compare.subtitle": "Lernfino की सुविधाएँ देखें।",
     "compare.c1Title": "स्तर के अनुसार कहानियाँ (A1–C1)",
     "compare.c1Desc": "A1 से B2 तक कहानियों के संस्करण, जिनमें शब्द-दर-शब्द ऑडियो के साथ हाइलाइट, वाक्यों के अनुवाद और समझ के क्विज़ हैं।",
     "compare.c2Title": "हर वाक्य और हर शब्द ऑडियो के साथ",
@@ -2058,10 +1889,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "समयबद्ध Hören और Lesen अभ्यास परीक्षाएँ, अभ्यास सेट, Schreiben कार्य और Sprechen सेट। स्वतंत्र अभ्यास फ़ॉर्मेट; यह Goethe-Institut या ÖSD की आधिकारिक सामग्री नहीं है।",
     "compare.c6Title": "मुफ़्त में शुरू करें · स्टोर के ज़रिए सशुल्क प्लान",
     "compare.c6Desc": "A1 कहानियों और A2–B2 के नमूना अध्यायों के साथ मुफ़्त शुरू करें; मुफ़्त प्लान में दैनिक उपयोग सीमाएँ हैं, जो सदस्यता लेने पर हट जाती हैं।",
-    "hero.badge": "जल्द आ रहा है · iOS और Android (वेब संस्करण जल्द)",
+    "hero.badge": "अब उपलब्ध · 15 जनवरी 2027 तक लॉन्च पर 50% छूट",
     "hero.title": "फ़ीनो के साथ हर पन्ने पर थोड़ी <span class=\"highlight-gold\">जर्मन</span>। छोटे कदम, बड़ी कहानियाँ।",
     "hero.subtitle": "स्तर के अनुसार ऑडियो कहानियों (A1–C1), इंटरैक्टिव वीडियो एपिसोड, एक टैप में संदर्भ-आधारित शब्दकोश और Goethe/ÖSD फ़ॉर्मेट की स्वतंत्र अभ्यास परीक्षाओं व अभ्यास सेट के साथ जर्मन सीखें। मुफ़्त शुरू करें; मुफ़्त प्लान में दैनिक उपयोग सीमाएँ हैं, जो सदस्यता लेने पर हट जाती हैं।",
-    "hero.ctaPrimary": "लॉन्च पर मुझे सूचित करें",
+    "hero.ctaPrimary": "वेब पर मुफ़्त शुरू करें",
     "hero.ctaSecondary": "इंटरैक्टिव डेमो आज़माएँ",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "ऑडियो शब्दकोश",
@@ -2069,6 +1900,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "आधिकारिक परीक्षा प्रारूपों पर आधारित सैकड़ों मॉड्यूल",
     "hero.stat2Sub": "Goethe, telc, ÖSD, DTZ, telc C1 Hochschule और TestDaF के लिए स्वतंत्र तैयारी",
+
     "hero.stat3Num": "फ़ॉर्मेट",
     "hero.stat3Label": "Goethe और ÖSD फ़ॉर्मेट",
     "hero.stat3Sub": "Hören और Lesen अभ्यास परीक्षाएँ (स्वतंत्र)",
@@ -2079,8 +1911,7 @@ Object.assign(I18N, {
     "hero.floatDict": "एक टैप में शब्दकोश",
     "hero.floatExamTitle": "Goethe और ÖSD फ़ॉर्मेट",
     "hero.floatExam": "Hören · Lesen (स्वतंत्र)",
-    "store.soon": "जल्द आ रहा है",
-    "store.web": "वेब संस्करण",
+
     "demo.eyebrow": "ऐप का इंटरैक्टिव पूर्वावलोकन",
     "demo.title": "अभी देखें कि Lernfino कैसे काम करता है",
     "demo.subtitle": "नीचे कहानी के वाक्य में CEFR स्तर (A1–B2) बदलें, किसी भी शब्द पर टैप करके उसका संदर्भ-आधारित व्याकरण कार्ड देखें, या जर्मन ऑडियो सुनें।",
@@ -2153,9 +1984,9 @@ Object.assign(I18N, {
     "yt.btn": "हमारे YouTube चैनल पर जाएँ",
     "yt.ctaNote": "कई भाषाओं के उपशीर्षक · स्वतंत्र अभ्यास",
     "yt.disclaimer": "* स्वतंत्र परीक्षा-फ़ॉर्मेट अभ्यास; यह आधिकारिक सामग्री नहीं है और Goethe-Institut, ÖSD या telc gGmbH से संबद्ध या उनके द्वारा समर्थित नहीं है।",
-    "launch.eyebrow": "लॉन्च सूचना",
-    "launch.title": "लॉन्च की सबसे पहले जानकारी पाएँ!",
-    "launch.desc": "Lernfino स्तर के अनुसार ऑडियो कहानियाँ, इंटरैक्टिव वीडियो पाठ, संदर्भ-आधारित शब्दकोश और परीक्षा-फ़ॉर्मेट का स्वतंत्र अभ्यास एक साथ लाता है। मुफ़्त प्लान में दैनिक उपयोग सीमाएँ हैं, जो सदस्यता लेने पर हट जाती हैं।",
+    "launch.eyebrow": "अब उपलब्ध",
+    "launch.title": "Lernfino अब उपलब्ध है",
+    "launch.desc": "वेब पर मुफ़्त जर्मन सीखना शुरू करें या Google Play से Lernfino डाउनलोड करें।",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "स्तर के अनुसार कहानियाँ और पठन",
     "launch.card1Desc": "स्पष्ट जर्मन उच्चारण के साथ A1 से B2 तक की कहानियाँ।",
@@ -2168,26 +1999,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "ऑडियो शब्दकोश · A1–C1",
     "launch.card4Title": "संदर्भ-आधारित शब्दकोश और SRS",
     "launch.card4Desc": "शब्दों की ऑडियो, आर्टिकल गाइड और SRS।",
-    "launch.vipNotice": "<strong>विशेष लॉन्च छूट:</strong> प्रतीक्षा सूची के सदस्यों को पहली सदस्यता पर विशेष लॉन्च छूट मिलेगी। छूट की दर, अवधि और उसे भुनाने का तरीका लॉन्च से पहले इस पेज पर और ईमेल से बताया जाएगा। मुफ़्त प्लान में दैनिक उपयोग सीमाएँ हैं, जो सदस्यता लेने पर हट जाती हैं।",
-    "launch.formTitle": "लॉन्च सूचना",
-    "launch.formSub": "प्रतीक्षा सूची के सदस्यों को पहली सदस्यता पर विशेष लॉन्च छूट मिलेगी। छूट की दर, अवधि और उसे भुनाने का तरीका लॉन्च से पहले इस पेज पर और ईमेल से बताया जाएगा। कोई स्पैम नहीं; कभी भी सदस्यता समाप्त की जा सकती है।",
-    "launch.emailLabel": "आपका ईमेल पता",
-    "launch.emailPlaceholder": "you@example.com",
-    "launch.consentHtml": "मेरी सहमति है कि Lernfino मुझे लॉन्च, उत्पाद अपडेट और लॉन्च छूट की घोषणाओं वाले ईमेल भेजे। सदस्यता कभी भी समाप्त की जा सकती है। हमारी <a href=\"{privacyUrl}\">गोपनीयता नीति</a> देखें।",
-    "launch.consentError": "लॉन्च, उत्पाद और लॉन्च छूट की जानकारी पाने के लिए कृपया सहमति वाला बॉक्स चुनें।",
-    "launch.levelLabel": "जर्मन का आपका लक्षित स्तर",
-    "launch.optA1": "A1 — शुरुआती (Anfänger)",
-    "launch.optA2": "A2 — प्रारंभिक (Grundlagen)",
-    "launch.optB1": "B1 — मध्यम / प्रमाणपत्र (Mittelstufe)",
-    "launch.optB2": "B2 — उच्च मध्यम (Gute Mittelstufe)",
-    "launch.submitBtn": "लॉन्च पर मुझे सूचित करें 🦊",
-    "launch.pendingMsg": "सर्वर के साथ आपका पंजीकरण पुष्ट किया जा रहा है...",
-    "launch.successMsg": "पुष्टि हो गई! फ़ीनो ने आपका ईमेल ({email}) लॉन्च प्रतीक्षा सूची में सहेज लिया है। ऐप लॉन्च होने पर हम आपको सूचित करेंगे।",
-    "launch.duplicateMsg": "इस पते के लिए आपका अनुरोध पहले से दर्ज है। दोबारा सूचना नहीं भेजी जाएगी।",
-    "launch.errorMsg": "अभी पंजीकरण की पुष्टि नहीं हो सकी ({reason})। आपका ईमेल सुरक्षित रखा गया है — कृपया फिर कोशिश करें।",
-    "launch.retryBtn": "फिर कोशिश करें",
-    "launch.unsubscribeHtml": "सदस्यता समाप्त करनी है या प्रतीक्षा सूची से अपनी प्रविष्टि हटवानी है? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">सदस्यता समाप्त करें / support@lernfino.com</a>",
-    "footer.tagline": "जर्मन की ओर खुलता एक आत्मीय पन्ना। जल्द ही iOS और Android पर (वेब जल्द)।",
+    "launch.vipNotice": "<strong>15 जनवरी 2027 तक लॉन्च पर 50% छूट</strong> योग्य Plus और Pro सदस्यताओं के पहले बिलिंग चक्र पर 50% छूट मिलती है। नवीनीकरण पर सामान्य कीमत लागू होती है। पात्रता और कीमतें भुगतान के समय देखें।",
+
+    "footer.tagline": "A1–C1 जर्मन और परीक्षा की तैयारी। वेब और Google Play पर उपलब्ध।",
     "footer.rights": "सर्वाधिकार सुरक्षित।",
     "footer.toolsLabel": "अध्ययन टूल:",
     "footer.toolCalc": "Goethe/ÖSD अंक कैलकुलेटर",
@@ -2201,21 +2015,24 @@ Object.assign(I18N, {
     "footer.pricing": "कीमतें",
     "footer.refund": "रिफ़ंड नीति",
     "footer.contact": "संपर्क: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD और telc अपने-अपने स्वामियों के ट्रेडमार्क हैं। Lernfino एक स्वतंत्र शिक्षण मंच है और Goethe-Institut, ÖSD या telc gGmbH की आधिकारिक सामग्री नहीं है।"
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD और telc अपने-अपने स्वामियों के ट्रेडमार्क हैं। Lernfino एक स्वतंत्र शिक्षण मंच है और Goethe-Institut, ÖSD या telc gGmbH की आधिकारिक सामग्री नहीं है।",
+    "store.play": "Google Play से डाउनलोड करें",
+    "store.apple": "App Store (समीक्षा में · जल्द उपलब्ध)",
+    "plans.cta": "कीमतें देखें"
   },
   vi: {
-    "pageTitle": "Lernfino — Một chút tiếng Đức trên mỗi trang cùng Fino | Sắp ra mắt",
+    "pageTitle": "Lernfino — Một chút tiếng Đức trên mỗi trang cùng Fino · Đã ra mắt",
     "nav.demo": "Demo trực tiếp",
     "nav.features": "Có gì bên trong?",
     "nav.how": "Cách hoạt động",
     "nav.channel": "YouTube",
-    "nav.launch": "Tình trạng ra mắt",
+    "nav.launch": "Ra mắt",
     "nav.tools": "Công cụ học tập",
-    "nav.cta": "Báo cho tôi",
+
     "nav.compare": "Đã có trong ứng dụng",
     "compare.eyebrow": "ĐÃ CÓ TRONG ỨNG DỤNG HÔM NAY",
     "compare.title": "Lernfino mang đến gì hôm nay",
-    "compare.subtitle": "Mọi tính năng dưới đây đã có trong Lernfino: các bài học theo lộ trình A1–C1, truyện âm thanh theo cấp độ, từ điển ngữ cảnh và luyện tập độc lập theo định dạng Goethe/ÖSD.",
+    "compare.subtitle": "Khám phá các tính năng của Lernfino.",
     "compare.c1Title": "Truyện theo cấp độ (A1–C1)",
     "compare.c1Desc": "Các phiên bản truyện từ A1 đến B2 với phần tô sáng đồng bộ từng từ, bản dịch câu và câu đố kiểm tra hiểu bài.",
     "compare.c2Title": "Mỗi câu và mỗi từ đều có âm thanh",
@@ -2228,10 +2045,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Bài thi thử Hören và Lesen có tính giờ, bộ bài tập, bài Schreiben và bộ Sprechen. Định dạng luyện tập độc lập; không phải tài liệu chính thức của Goethe-Institut hay ÖSD.",
     "compare.c6Title": "Bắt đầu miễn phí · Gói trả phí qua cửa hàng ứng dụng",
     "compare.c6Desc": "Bắt đầu miễn phí với truyện A1 và các chương mẫu A2–B2; gói miễn phí có giới hạn sử dụng hằng ngày và sẽ được gỡ bỏ khi đăng ký gói trả phí.",
-    "hero.badge": "SẮP RA MẮT · iOS & Android (bản web sắp có)",
+    "hero.badge": "Đã ra mắt · Ưu đãi ra mắt giảm 50% đến ngày 15 tháng 1 năm 2027",
     "hero.title": "Một chút <span class=\"highlight-gold\">tiếng Đức</span> trên mỗi trang cùng Fino. Bước nhỏ, câu chuyện lớn.",
     "hero.subtitle": "Học tiếng Đức với truyện âm thanh theo cấp độ (A1–C1), một tập video tương tác, từ điển ngữ cảnh chạm là học và các bài thi thử, bộ bài tập độc lập theo định dạng Goethe/ÖSD. Bắt đầu miễn phí; gói miễn phí có giới hạn sử dụng hằng ngày và sẽ được gỡ bỏ khi đăng ký gói trả phí.",
-    "hero.ctaPrimary": "Báo cho tôi khi ra mắt",
+    "hero.ctaPrimary": "Bắt đầu miễn phí trên web",
     "hero.ctaSecondary": "Dùng thử bản demo tương tác",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Từ điển âm thanh",
@@ -2239,6 +2056,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Hàng trăm mô-đun theo định dạng thi chính thức",
     "hero.stat2Sub": "Luyện thi độc lập cho Goethe, telc, ÖSD, DTZ, telc C1 Hochschule và TestDaF",
+
     "hero.stat3Num": "Định dạng",
     "hero.stat3Label": "Định dạng Goethe & ÖSD",
     "hero.stat3Sub": "Bài thi thử Hören & Lesen (độc lập)",
@@ -2249,8 +2067,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Từ điển chạm là học",
     "hero.floatExamTitle": "Định dạng Goethe & ÖSD",
     "hero.floatExam": "Hören · Lesen (độc lập)",
-    "store.soon": "Sắp ra mắt",
-    "store.web": "Bản web",
+
     "demo.eyebrow": "XEM TRƯỚC ỨNG DỤNG TƯƠNG TÁC",
     "demo.title": "Trải nghiệm ngay cách Lernfino hoạt động",
     "demo.subtitle": "Đổi cấp độ CEFR (A1–B2) trong câu truyện bên dưới, chạm vào bất kỳ từ nào để xem thẻ ngữ pháp theo ngữ cảnh, hoặc nghe âm thanh tiếng Đức.",
@@ -2323,9 +2140,9 @@ Object.assign(I18N, {
     "yt.btn": "Ghé thăm kênh YouTube của chúng tôi",
     "yt.ctaNote": "Phụ đề nhiều ngôn ngữ · Luyện tập độc lập",
     "yt.disclaimer": "* Luyện tập độc lập theo định dạng thi; không phải tài liệu chính thức và không liên kết hay được bảo trợ bởi Goethe-Institut, ÖSD hoặc telc gGmbH.",
-    "launch.eyebrow": "THÔNG BÁO RA MẮT",
-    "launch.title": "Hãy là người đầu tiên biết khi ra mắt!",
-    "launch.desc": "Lernfino kết hợp truyện âm thanh theo cấp độ, bài học video tương tác, từ điển ngữ cảnh và luyện tập độc lập theo định dạng thi. Gói miễn phí có giới hạn sử dụng hằng ngày và sẽ được gỡ bỏ khi đăng ký gói trả phí.",
+    "launch.eyebrow": "Đã ra mắt",
+    "launch.title": "Lernfino đã ra mắt",
+    "launch.desc": "Bắt đầu học tiếng Đức miễn phí trên web hoặc tải Lernfino trên Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Truyện & bài đọc theo cấp độ",
     "launch.card1Desc": "Truyện từ A1 đến B2 với cách phát âm tiếng Đức rõ ràng.",
@@ -2338,26 +2155,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Từ điển âm thanh · A1–C1",
     "launch.card4Title": "Từ điển ngữ cảnh & SRS",
     "launch.card4Desc": "Âm thanh từng từ, hướng dẫn mạo từ và SRS.",
-    "launch.vipNotice": "<strong>Ưu đãi ra mắt đặc biệt:</strong> thành viên trong danh sách chờ sẽ nhận ưu đãi ra mắt đặc biệt cho lần đăng ký gói đầu tiên. Mức giảm, thời hạn và cách sử dụng sẽ được công bố trên trang này và qua email trước khi ra mắt. Gói miễn phí có giới hạn sử dụng hằng ngày và sẽ được gỡ bỏ khi đăng ký gói trả phí.",
-    "launch.formTitle": "Thông báo ra mắt",
-    "launch.formSub": "Thành viên trong danh sách chờ sẽ nhận ưu đãi ra mắt đặc biệt cho lần đăng ký gói đầu tiên. Mức giảm, thời hạn và cách sử dụng sẽ được công bố trên trang này và qua email trước khi ra mắt. Không spam; có thể hủy đăng ký bất cứ lúc nào.",
-    "launch.emailLabel": "Địa chỉ email của bạn",
-    "launch.emailPlaceholder": "ban@example.com",
-    "launch.consentHtml": "Tôi đồng ý nhận email từ Lernfino về thông báo ra mắt, cập nhật sản phẩm và ưu đãi ra mắt. Tôi có thể hủy đăng ký bất cứ lúc nào. Xem <a href=\"{privacyUrl}\">Chính sách quyền riêng tư</a> của chúng tôi.",
-    "launch.consentError": "Vui lòng đánh dấu ô đồng ý để nhận thông tin về ra mắt, sản phẩm và ưu đãi ra mắt.",
-    "launch.levelLabel": "Cấp độ tiếng Đức bạn hướng tới",
-    "launch.optA1": "A1 — Sơ cấp (Anfänger)",
-    "launch.optA2": "A2 — Cơ bản (Grundlagen)",
-    "launch.optB1": "B1 — Trung cấp / Chứng chỉ (Mittelstufe)",
-    "launch.optB2": "B2 — Trung cấp cao (Gute Mittelstufe)",
-    "launch.submitBtn": "Báo cho tôi khi ra mắt 🦊",
-    "launch.pendingMsg": "Đang xác nhận đăng ký của bạn với máy chủ...",
-    "launch.successMsg": "Đã xác nhận! Fino đã lưu email của bạn ({email}) vào danh sách chờ ra mắt. Chúng tôi sẽ báo cho bạn khi ứng dụng ra mắt.",
-    "launch.duplicateMsg": "Yêu cầu của bạn với địa chỉ này đã được ghi nhận. Sẽ không gửi thông báo trùng lặp.",
-    "launch.errorMsg": "Hiện chưa thể xác nhận đăng ký ({reason}). Email của bạn vẫn được giữ lại — vui lòng thử lại.",
-    "launch.retryBtn": "Thử lại",
-    "launch.unsubscribeHtml": "Cần hủy đăng ký hoặc xóa mục của bạn khỏi danh sách chờ? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Hủy đăng ký / support@lernfino.com</a>",
-    "footer.tagline": "Một trang ấm áp mở ra tiếng Đức. Sắp có trên iOS và Android (bản web sắp có).",
+    "launch.vipNotice": "<strong>Ưu đãi ra mắt giảm 50% đến ngày 15 tháng 1 năm 2027</strong> Gói Plus và Pro đủ điều kiện được giảm 50% trong kỳ thanh toán đầu tiên. Khi gia hạn, mức giá tiêu chuẩn sẽ được áp dụng. Xem điều kiện và giá khi thanh toán.",
+
+    "footer.tagline": "Tiếng Đức A1–C1 và luyện thi. Có trên web và Google Play.",
     "footer.rights": "Bảo lưu mọi quyền.",
     "footer.toolsLabel": "Công cụ học tập:",
     "footer.toolCalc": "Máy tính điểm Goethe/ÖSD",
@@ -2371,21 +2171,24 @@ Object.assign(I18N, {
     "footer.pricing": "Bảng giá",
     "footer.refund": "Chính sách hoàn tiền",
     "footer.contact": "Liên hệ: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD và telc là nhãn hiệu của các chủ sở hữu tương ứng. Lernfino là nền tảng học tập độc lập và không phải tài liệu chính thức của Goethe-Institut, ÖSD hay telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD và telc là nhãn hiệu của các chủ sở hữu tương ứng. Lernfino là nền tảng học tập độc lập và không phải tài liệu chính thức của Goethe-Institut, ÖSD hay telc gGmbH.",
+    "store.play": "Tải trên Google Play",
+    "store.apple": "App Store (Đang xét duyệt · Sắp ra mắt)",
+    "plans.cta": "Xem giá"
   },
   id: {
-    "pageTitle": "Lernfino — Sedikit bahasa Jerman di setiap halaman bersama Fino | Segera hadir",
+    "pageTitle": "Lernfino — Sedikit bahasa Jerman di setiap halaman bersama Fino · Kini tersedia",
     "nav.demo": "Demo langsung",
     "nav.features": "Apa isinya?",
     "nav.how": "Cara kerja",
     "nav.channel": "YouTube",
-    "nav.launch": "Status peluncuran",
+    "nav.launch": "Peluncuran",
     "nav.tools": "Alat belajar",
-    "nav.cta": "Beri tahu saya",
+
     "nav.compare": "Sudah ada di aplikasi",
     "compare.eyebrow": "SUDAH ADA DI APLIKASI HARI INI",
     "compare.title": "Yang ditawarkan Lernfino hari ini",
-    "compare.subtitle": "Semua fitur di bawah ini sudah ada di Lernfino: unit jalur belajar A1–C1, cerita audio per level, kamus kontekstual, dan latihan independen dalam format Goethe/ÖSD.",
+    "compare.subtitle": "Jelajahi fitur Lernfino.",
     "compare.c1Title": "Cerita per level (A1–C1)",
     "compare.c1Desc": "Versi cerita dari A1 sampai B2 dengan sorotan yang sinkron kata demi kata, terjemahan kalimat, dan kuis pemahaman.",
     "compare.c2Title": "Setiap kalimat dan kata ada audionya",
@@ -2398,10 +2201,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "Ujian latihan Hören dan Lesen berwaktu, set latihan, tugas Schreiben, dan set Sprechen. Format latihan independen; bukan materi resmi Goethe-Institut atau ÖSD.",
     "compare.c6Title": "Mulai gratis · Paket berbayar lewat toko aplikasi",
     "compare.c6Desc": "Mulai gratis dengan cerita A1 dan bab contoh A2–B2; paket gratis memiliki batas penggunaan harian yang dihapus dengan berlangganan.",
-    "hero.badge": "SEGERA HADIR · iOS & Android (versi web segera hadir)",
+    "hero.badge": "Kini tersedia · Diskon peluncuran 50% hingga 15 Januari 2027",
     "hero.title": "Sedikit <span class=\"highlight-gold\">bahasa Jerman</span> di setiap halaman bersama Fino. Langkah kecil, cerita besar.",
     "hero.subtitle": "Belajar bahasa Jerman dengan cerita audio per level (A1–C1), episode video interaktif, kamus kontekstual sekali ketuk, serta ujian latihan dan set latihan independen dalam format Goethe/ÖSD. Mulai gratis; paket gratis memiliki batas penggunaan harian yang dihapus dengan berlangganan.",
-    "hero.ctaPrimary": "Beri tahu saya saat peluncuran",
+    "hero.ctaPrimary": "Mulai gratis di web",
     "hero.ctaSecondary": "Coba demo interaktif",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "Kamus audio",
@@ -2409,6 +2212,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Ratusan modul sesuai format ujian resmi",
     "hero.stat2Sub": "Persiapan independen untuk Goethe, telc, ÖSD, DTZ, telc C1 Hochschule dan TestDaF",
+
     "hero.stat3Num": "Format",
     "hero.stat3Label": "Format Goethe & ÖSD",
     "hero.stat3Sub": "Ujian latihan Hören & Lesen (independen)",
@@ -2419,8 +2223,7 @@ Object.assign(I18N, {
     "hero.floatDict": "Kamus sekali ketuk",
     "hero.floatExamTitle": "Format Goethe & ÖSD",
     "hero.floatExam": "Hören · Lesen (independen)",
-    "store.soon": "Segera hadir",
-    "store.web": "Versi web",
+
     "demo.eyebrow": "PRATINJAU APLIKASI INTERAKTIF",
     "demo.title": "Rasakan sekarang cara kerja Lernfino",
     "demo.subtitle": "Ganti level CEFR (A1–B2) pada kalimat cerita di bawah, ketuk kata apa pun untuk melihat kartu tata bahasa kontekstualnya, atau dengarkan audio bahasa Jerman.",
@@ -2493,9 +2296,9 @@ Object.assign(I18N, {
     "yt.btn": "Kunjungi kanal YouTube kami",
     "yt.ctaNote": "Subtitle multibahasa · Latihan independen",
     "yt.disclaimer": "* Latihan independen dalam format ujian; bukan materi resmi dan tidak berafiliasi atau didukung oleh Goethe-Institut, ÖSD, maupun telc gGmbH.",
-    "launch.eyebrow": "PEMBERITAHUAN PELUNCURAN",
-    "launch.title": "Jadilah yang pertama tahu saat peluncuran!",
-    "launch.desc": "Lernfino menyatukan cerita audio per level, pelajaran video interaktif, kamus kontekstual, dan latihan independen dalam format ujian. Paket gratis memiliki batas penggunaan harian yang dihapus dengan berlangganan.",
+    "launch.eyebrow": "Kini tersedia",
+    "launch.title": "Lernfino kini tersedia",
+    "launch.desc": "Mulai belajar bahasa Jerman gratis di web atau unduh Lernfino di Google Play.",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "Cerita & bacaan per level",
     "launch.card1Desc": "Cerita A1 sampai B2 dengan pengucapan bahasa Jerman yang jelas.",
@@ -2508,26 +2311,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "Kamus audio · A1–C1",
     "launch.card4Title": "Kamus kontekstual & SRS",
     "launch.card4Desc": "Audio kata, panduan artikel, dan SRS.",
-    "launch.vipNotice": "<strong>Diskon peluncuran spesial:</strong> anggota daftar tunggu akan mendapat diskon peluncuran spesial untuk langganan pertama mereka. Besar diskon, durasi, dan cara menukarkannya akan diumumkan di halaman ini dan lewat email sebelum peluncuran. Paket gratis memiliki batas penggunaan harian yang dihapus dengan berlangganan.",
-    "launch.formTitle": "Pemberitahuan peluncuran",
-    "launch.formSub": "Anggota daftar tunggu akan mendapat diskon peluncuran spesial untuk langganan pertama mereka. Besar diskon, durasi, dan cara menukarkannya akan diumumkan di halaman ini dan lewat email sebelum peluncuran. Tanpa spam; berhenti berlangganan kapan saja.",
-    "launch.emailLabel": "Alamat email Anda",
-    "launch.emailPlaceholder": "anda@example.com",
-    "launch.consentHtml": "Saya setuju menerima email dari Lernfino berisi pengumuman peluncuran, pembaruan produk, dan diskon peluncuran. Saya dapat berhenti berlangganan kapan saja. Lihat <a href=\"{privacyUrl}\">Kebijakan Privasi</a> kami.",
-    "launch.consentError": "Centang kotak persetujuan untuk menerima kabar peluncuran, produk, dan diskon peluncuran.",
-    "launch.levelLabel": "Level bahasa Jerman yang Anda tuju",
-    "launch.optA1": "A1 — Pemula (Anfänger)",
-    "launch.optA2": "A2 — Dasar (Grundlagen)",
-    "launch.optB1": "B1 — Menengah / Sertifikat (Mittelstufe)",
-    "launch.optB2": "B2 — Menengah atas (Gute Mittelstufe)",
-    "launch.submitBtn": "Beri tahu saya saat peluncuran 🦊",
-    "launch.pendingMsg": "Mengonfirmasi pendaftaran Anda ke server...",
-    "launch.successMsg": "Terkonfirmasi! Fino telah menyimpan email Anda ({email}) di daftar tunggu peluncuran. Kami akan memberi tahu Anda saat aplikasi diluncurkan.",
-    "launch.duplicateMsg": "Permintaan Anda untuk alamat ini sudah tercatat. Tidak akan ada pemberitahuan ganda.",
-    "launch.errorMsg": "Pendaftaran belum dapat dikonfirmasi saat ini ({reason}). Email Anda tetap tersimpan — silakan coba lagi.",
-    "launch.retryBtn": "Coba lagi",
-    "launch.unsubscribeHtml": "Perlu berhenti berlangganan atau menghapus entri daftar tunggu Anda? <a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">Berhenti berlangganan / support@lernfino.com</a>",
-    "footer.tagline": "Halaman hangat yang membuka pintu ke bahasa Jerman. Segera hadir di iOS dan Android (web segera hadir).",
+    "launch.vipNotice": "<strong>Diskon peluncuran 50% hingga 15 Januari 2027</strong> Langganan Plus dan Pro yang memenuhi syarat mendapat diskon 50% untuk periode tagihan pertama. Perpanjangan mengikuti harga standar. Periksa kelayakan dan harga saat membayar.",
+
+    "footer.tagline": "Bahasa Jerman A1–C1 dan persiapan ujian. Tersedia di web dan Google Play.",
     "footer.rights": "Semua hak dilindungi.",
     "footer.toolsLabel": "Alat belajar:",
     "footer.toolCalc": "Kalkulator skor Goethe/ÖSD",
@@ -2541,21 +2327,24 @@ Object.assign(I18N, {
     "footer.pricing": "Harga",
     "footer.refund": "Kebijakan Pengembalian Dana",
     "footer.contact": "Kontak: support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat, ÖSD, dan telc adalah merek dagang dari pemiliknya masing-masing. Lernfino adalah platform belajar independen dan bukan materi resmi Goethe-Institut, ÖSD, atau telc gGmbH."
+    "footer.disclaimer": "Goethe-Zertifikat, ÖSD, dan telc adalah merek dagang dari pemiliknya masing-masing. Lernfino adalah platform belajar independen dan bukan materi resmi Goethe-Institut, ÖSD, atau telc gGmbH.",
+    "store.play": "Unduh di Google Play",
+    "store.apple": "App Store (Dalam peninjauan · Segera hadir)",
+    "plans.cta": "Lihat harga"
   },
   zh: {
-    "pageTitle": "Lernfino — 和 Fino 一起，每一页学一点德语 | 即将上线",
+    "pageTitle": "Lernfino — 和 Fino 一起，每一页学一点德语 · 现已上线",
     "nav.demo": "在线演示",
     "nav.features": "里面有什么？",
     "nav.how": "使用方式",
     "nav.channel": "YouTube",
-    "nav.launch": "上线进度",
+    "nav.launch": "上线优惠",
     "nav.tools": "学习工具",
-    "nav.cta": "上线时通知我",
+
     "nav.compare": "应用内已有功能",
     "compare.eyebrow": "今天已在应用中",
     "compare.title": "Lernfino 目前提供的内容",
-    "compare.subtitle": "以下功能今天都已内置于 Lernfino：A1–C1 学习路径单元、分级音频故事、语境词典，以及 Goethe/ÖSD 格式的独立练习。",
+    "compare.subtitle": "探索 Lernfino 的各项功能。",
     "compare.c1Title": "分级故事（A1–C1）",
     "compare.c1Desc": "A1 到 B2 的分级故事版本，配有逐词同步高亮、句子翻译和理解测验。",
     "compare.c2Title": "每个句子和单词都有音频",
@@ -2568,10 +2357,10 @@ Object.assign(I18N, {
     "compare.c5Desc": "限时的 Hören 与 Lesen 模拟考试、练习集、Schreiben 写作任务和 Sprechen 口语题组。独立的练习格式；并非 Goethe-Institut 或 ÖSD 的官方材料。",
     "compare.c6Title": "免费开始 · 通过应用商店订阅付费方案",
     "compare.c6Desc": "可免费学习 A1 故事和 A2–B2 的试读章节；免费方案有每日使用限额，订阅后即可解除。",
-    "hero.badge": "即将上线 · iOS 与 Android（网页版即将推出）",
+    "hero.badge": "现已上线 · 上线优惠 50% 折扣，截至 2027 年 1 月 15 日",
     "hero.title": "和 Fino 一起，每一页学一点<span class=\"highlight-gold\">德语</span>。小步前进，大故事相伴。",
     "hero.subtitle": "通过分级音频故事（A1–C1）、互动视频剧集、点一下即可查询的语境词典，以及 Goethe/ÖSD 格式的独立模拟考试和练习集学习德语。免费开始；免费方案有每日使用限额，订阅后即可解除。",
-    "hero.ctaPrimary": "上线时通知我",
+    "hero.ctaPrimary": "在网页端免费开始",
     "hero.ctaSecondary": "试用互动演示",
     "hero.stat1Num": "A1–C1",
     "hero.stat1Label": "音频词典",
@@ -2579,6 +2368,7 @@ Object.assign(I18N, {
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "数百个按官方考试题型编排的练习模块",
     "hero.stat2Sub": "独立备考，覆盖 Goethe、telc、ÖSD、DTZ、telc C1 Hochschule 和 TestDaF",
+
     "hero.stat3Num": "格式",
     "hero.stat3Label": "Goethe 与 ÖSD 格式",
     "hero.stat3Sub": "Hören 与 Lesen 模拟考试（独立）",
@@ -2589,8 +2379,7 @@ Object.assign(I18N, {
     "hero.floatDict": "点一下即可查词",
     "hero.floatExamTitle": "Goethe 与 ÖSD 格式",
     "hero.floatExam": "Hören · Lesen（独立）",
-    "store.soon": "即将上线",
-    "store.web": "网页版",
+
     "demo.eyebrow": "应用互动预览",
     "demo.title": "马上体验 Lernfino 如何运作",
     "demo.subtitle": "在下方的故事句子中切换 CEFR 等级（A1–B2），点按任意单词查看它的语境语法卡片，或收听德语音频。",
@@ -2663,9 +2452,9 @@ Object.assign(I18N, {
     "yt.btn": "访问我们的 YouTube 频道",
     "yt.ctaNote": "多语言字幕 · 独立练习",
     "yt.disclaimer": "* 独立的考试格式练习；并非官方材料，也与 Goethe-Institut、ÖSD 或 telc gGmbH 没有隶属关系，未获其认可。",
-    "launch.eyebrow": "上线通知",
-    "launch.title": "上线时第一个知道！",
-    "launch.desc": "Lernfino 汇集了分级音频故事、互动视频课、语境词典和独立的考试格式练习。免费方案有每日使用限额，订阅后即可解除。",
+    "launch.eyebrow": "现已上线",
+    "launch.title": "Lernfino 现已上线",
+    "launch.desc": "在网页端免费开始学习德语，或在 Google Play 下载 Lernfino。",
     "launch.card1Tag": "A1 · A2 · B1 · B2",
     "launch.card1Title": "分级故事与阅读",
     "launch.card1Desc": "A1 到 B2 的分级故事，德语发音清晰。",
@@ -2678,26 +2467,9 @@ Object.assign(I18N, {
     "launch.card4Tag": "音频词典 · A1–C1",
     "launch.card4Title": "语境词典与 SRS",
     "launch.card4Desc": "单词音频、冠词指南和 SRS。",
-    "launch.vipNotice": "<strong>上线专属优惠：</strong>候补名单成员将在首次订阅时获得上线专属优惠。优惠幅度、有效期和领取方式将在上线前于本页面及通过电子邮件公布。免费方案有每日使用限额，订阅后即可解除。",
-    "launch.formTitle": "上线通知",
-    "launch.formSub": "候补名单成员将在首次订阅时获得上线专属优惠。优惠幅度、有效期和领取方式将在上线前于本页面及通过电子邮件公布。不发垃圾邮件；可随时退订。",
-    "launch.emailLabel": "你的电子邮箱",
-    "launch.emailPlaceholder": "you@example.com",
-    "launch.consentHtml": "我同意接收 Lernfino 发送的上线、产品更新和上线优惠通知邮件。我可以随时退订。请查看我们的<a href=\"{privacyUrl}\">隐私政策</a>。",
-    "launch.consentError": "请勾选同意框，以接收上线、产品和上线优惠的相关通知。",
-    "launch.levelLabel": "你的德语目标等级",
-    "launch.optA1": "A1 — 入门（Anfänger）",
-    "launch.optA2": "A2 — 基础（Grundlagen）",
-    "launch.optB1": "B1 — 中级 / 证书（Mittelstufe）",
-    "launch.optB2": "B2 — 中高级（Gute Mittelstufe）",
-    "launch.submitBtn": "上线时通知我 🦊",
-    "launch.pendingMsg": "正在向服务器确认你的登记……",
-    "launch.successMsg": "已确认！Fino 已将你的邮箱（{email}）保存到上线候补名单。应用上线时我们会通知你。",
-    "launch.duplicateMsg": "该地址的申请已登记，不会重复发送通知。",
-    "launch.errorMsg": "目前无法确认登记（{reason}）。你的邮箱已保留，请再试一次。",
-    "launch.retryBtn": "重试",
-    "launch.unsubscribeHtml": "需要退订或删除你的候补名单登记吗？<a href=\"mailto:support@lernfino.com?subject=Lernfino%20Waitlist%20Unsubscribe\">退订 / support@lernfino.com</a>",
-    "footer.tagline": "一页温暖的入口，通向德语。即将登陆 iOS 和 Android（网页版即将推出）。",
+    "launch.vipNotice": "<strong>上线优惠 50% 折扣，截至 2027 年 1 月 15 日</strong> 符合条件的 Plus 和 Pro 订阅首个计费周期享五折优惠。续订按标准价格计费。资格和价格以结账页面为准。",
+
+    "footer.tagline": "A1–C1 德语学习与备考。网页端及 Google Play 均已上线。",
     "footer.rights": "保留所有权利。",
     "footer.toolsLabel": "学习工具：",
     "footer.toolCalc": "Goethe/ÖSD 成绩计算器",
@@ -2711,7 +2483,10 @@ Object.assign(I18N, {
     "footer.pricing": "价格",
     "footer.refund": "退款政策",
     "footer.contact": "联系方式：support@lernfino.com",
-    "footer.disclaimer": "Goethe-Zertifikat、ÖSD 和 telc 是其各自所有者的商标。Lernfino 是独立的学习平台，并非 Goethe-Institut、ÖSD 或 telc gGmbH 的官方材料。"
+    "footer.disclaimer": "Goethe-Zertifikat、ÖSD 和 telc 是其各自所有者的商标。Lernfino 是独立的学习平台，并非 Goethe-Institut、ÖSD 或 telc gGmbH 的官方材料。",
+    "store.play": "在 Google Play 下载",
+    "store.apple": "App Store（审核中 · 即将上线）",
+    "plans.cta": "查看价格"
   }
 });
 /* WEB2-LANGS-END */
@@ -3356,6 +3131,9 @@ const WORD_DICTIONARY = {
 const ASSET_BASE = (document.documentElement.getAttribute("data-base") || ".").replace(/\/+$/, "");
 const PAGE_LANG = (document.documentElement.getAttribute("data-page-lang") || "").toLowerCase();
 
+// Set the approved App Store listing URL to activate all three links.
+const APP_STORE_URL = "";
+
 const GALLERY_SCREENS = [
   "01-ogrenme-yolu",
   "02-sinavlar",
@@ -3371,7 +3149,6 @@ const GALLERY_SCREENS = [
 const GALLERY_COPY = {
   en: {
     title: "Inside the App",
-    cta: "Notify Me at Launch",
     enlarge: "Enlarge screenshot",
     close: "Close screenshot",
     cards: [
@@ -3388,7 +3165,6 @@ const GALLERY_COPY = {
   },
   tr: {
     title: "Uygulamadan Kareler",
-    cta: "Lansmandan Haberdar Ol",
     enlarge: "Ekran görüntüsünü büyüt",
     close: "Ekran görüntüsünü kapat",
     cards: [
@@ -3405,7 +3181,6 @@ const GALLERY_COPY = {
   },
   de: {
     title: "Einblick in die App",
-    cta: "Zum Start benachrichtigen",
     enlarge: "Screenshot vergrößern",
     close: "Screenshot schließen",
     cards: [
@@ -3470,7 +3245,7 @@ function setupAppGallery() {
         </article>`).join("")}
       </div>
       <div class="app-gallery-cta">
-        <a class="btn btn-primary" href="#launch"></a>
+        <a class="btn btn-primary" href="https://app.lernfino.com" dir="auto"></a>
       </div>
     </div>
     <dialog class="app-gallery-dialog" aria-labelledby="app-gallery-preview-title">
@@ -3521,14 +3296,15 @@ function setupAppGallery() {
     gallery.lang = galleryLang;
     gallery.dir = "ltr";
     heading.textContent = copy.title;
-    cta.textContent = copy.cta;
+    cta.lang = lang;
+    cta.textContent = I18N[lang]["hero.ctaPrimary"];
     closeButton.setAttribute("aria-label", copy.close);
     cards.forEach((card, index) => {
       const [title, description] = copy.cards[index];
       card.title.textContent = title;
       card.description.textContent = description;
       card.button.setAttribute("aria-label", `${copy.enlarge} · ${title}`);
-      card.image.src = resolveAssetPath(`./screens/${galleryLang}-${GALLERY_SCREENS[index]}.png`);
+      card.image.src = resolveAssetPath(`./screens/${galleryLang}-${GALLERY_SCREENS[index]}.png?v=20261218-v54`);
     });
     if (dialog.open) updatePreview();
     gallery.hidden = false;
@@ -3557,42 +3333,6 @@ function switchPageLanguage(lang) {
     return;
   }
   setLanguage(lang);
-}
-
-function interpretWaitlistResponse(ok, status, rawText) {
-  let data = null;
-  try {
-    data = rawText ? JSON.parse(rawText) : null;
-  } catch {
-    data = null;
-  }
-  const statusVal = String((data && (data.status || data.result || data.state)) || "").toLowerCase();
-  if (
-    data &&
-    (data.duplicate === true ||
-      statusVal === "duplicate" ||
-      statusVal === "already_registered" ||
-      statusVal === "exists")
-  ) {
-    return { kind: "duplicate" };
-  }
-  if (
-    ok &&
-    data &&
-    data.ok !== false &&
-    data.success !== false &&
-    (data.ok === true ||
-      data.success === true ||
-      statusVal === "ok" ||
-      statusVal === "success" ||
-      statusVal === "created" ||
-      statusVal === "subscribed" ||
-      statusVal === "added")
-  ) {
-    return { kind: "success" };
-  }
-  const reason = (data && (data.error || data.message)) || (status ? `HTTP ${status}` : "network");
-  return { kind: "error", reason: String(reason) };
 }
 
 function stopAudio() {
@@ -3638,35 +3378,20 @@ function setLanguage(lang) {
   document.documentElement.lang = lang;
   document.title = I18N[lang].pageTitle;
 
-  // Update all [data-i18n] text
-  const privacyUrl = resolveAssetPath("./privacy/#waitlist-privacy-" + (["tr", "de"].includes(lang) ? lang : "en"));
   document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.getAttribute("data-i18n");
-    const val = I18N[lang][key];
-    if (val !== undefined) {
-      el.innerHTML = val.replace("{privacyUrl}", privacyUrl);
-    }
+    const val = I18N[lang][el.getAttribute("data-i18n")];
+    if (val !== undefined) el.innerHTML = val;
   });
 
-  // Update input placeholder
-  const emailInput = document.getElementById("emailInput");
-  if (emailInput) {
-    emailInput.placeholder = I18N[lang]["launch.emailPlaceholder"];
-  }
-
-  // Update select options (Fix for dropdown options not translating)
-  const levelSelect = document.getElementById("levelSelect");
-  if (levelSelect) {
-    const optMap = {
-      A1: I18N[lang]["launch.optA1"],
-      A2: I18N[lang]["launch.optA2"],
-      B1: I18N[lang]["launch.optB1"],
-      B2: I18N[lang]["launch.optB2"]
-    };
-    Array.from(levelSelect.options).forEach((opt) => {
-      if (optMap[opt.value]) {
-        opt.textContent = optMap[opt.value];
-      }
+  if (APP_STORE_URL) {
+    document.querySelectorAll("[data-app-store]").forEach((status) => {
+      const link = document.createElement("a");
+      link.className = "btn btn-secondary";
+      link.href = APP_STORE_URL;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = "App Store";
+      status.replaceWith(link);
     });
   }
 
@@ -3762,15 +3487,6 @@ document.addEventListener("DOMContentLoaded", () => {
     localStorage.removeItem("lernfino_waitlist");
   } catch {}
 
-  // Preselect level from ?level= query parameter (e.g. from /level-test/)
-  try {
-    const qLevel = (new URLSearchParams(window.location.search).get("level") || "").toUpperCase();
-    const levelSelectEl = document.getElementById("levelSelect");
-    if (levelSelectEl && ["A1", "A2", "B1", "B2"].includes(qLevel)) {
-      levelSelectEl.value = qLevel;
-    }
-  } catch {}
-
   // Language select (all 15 languages)
   const langSelect = document.getElementById("langSelect");
   if (langSelect) {
@@ -3845,115 +3561,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       renderDictionaryCard();
     });
-  }
-
-  // Launch Notification Form (Required unchecked consent, verified CORS response, neutral duplicate handling, retry support)
-  const notifyForm = document.getElementById("notifyForm");
-  const emailInput = document.getElementById("emailInput");
-  const consentCheckbox = document.getElementById("consentCheckbox");
-  const levelSelect = document.getElementById("levelSelect");
-  const formFeedback = document.getElementById("formFeedback");
-  const feedbackMessage = document.getElementById("feedbackMessage");
-  const feedbackFinoImg = formFeedback ? formFeedback.querySelector(".feedback-fino-img") : null;
-  const formRetryBtn = document.getElementById("formRetryBtn");
-  const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbz0gSh1Sguut_86bbIYPC1Dtd4Y7MxpNpJceBm8p7lxmB6bhQwha20FN-L49fGmtGEk/exec";
-
-  function showFormFeedback(state, text, showRetry) {
-    if (!formFeedback) return;
-    formFeedback.classList.remove("is-pending", "is-duplicate", "is-error", "is-visible");
-    if (state) formFeedback.classList.add(state);
-    formFeedback.classList.add("is-visible");
-    formFeedback.style.display = "flex";
-    formFeedback.removeAttribute("hidden");
-    if (feedbackFinoImg) {
-      feedbackFinoImg.style.display = state === "is-error" ? "none" : "block";
-    }
-    if (feedbackMessage) {
-      feedbackMessage.textContent = text;
-    } else {
-      formFeedback.textContent = text;
-    }
-    if (formRetryBtn) {
-      formRetryBtn.hidden = !showRetry;
-      formRetryBtn.textContent = I18N[currentLang]["launch.retryBtn"] || "Try Again";
-    }
-  }
-
-  let isSubmittingWaitlist = false;
-
-  async function submitWaitlist() {
-    if (!notifyForm || !emailInput || !formFeedback || isSubmittingWaitlist) return;
-    const email = emailInput.value.trim();
-    const level = levelSelect ? levelSelect.value : "B1";
-    if (!email) return;
-    if (consentCheckbox && !consentCheckbox.checked) {
-      showFormFeedback("is-error", I18N[currentLang]["launch.consentError"], false);
-      consentCheckbox.focus();
-      return;
-    }
-
-    const submitBtn = notifyForm.querySelector("button[type='submit']");
-    isSubmittingWaitlist = true;
-    if (submitBtn) {
-      submitBtn.disabled = true;
-      submitBtn.style.opacity = "0.7";
-    }
-    showFormFeedback("is-pending", I18N[currentLang]["launch.pendingMsg"], false);
-
-    try {
-      const res = await fetch(GOOGLE_SHEET_URL, {
-        method: "POST",
-        mode: "cors",
-        credentials: "omit",
-        headers: {
-          "Content-Type": "text/plain;charset=utf-8"
-        },
-        body: JSON.stringify({
-          email: email,
-          level: level,
-          lang: currentLang,
-          consent: true,
-          source: "lernfino.com",
-          page: window.location.pathname
-        })
-      });
-      const rawText = await res.text();
-      const outcome = interpretWaitlistResponse(res.ok, res.status, rawText);
-
-      if (outcome.kind === "success") {
-        const msg = I18N[currentLang]["launch.successMsg"].replace("{email}", email);
-        showFormFeedback("", msg, false);
-        emailInput.value = "";
-        if (consentCheckbox) consentCheckbox.checked = false;
-      } else if (outcome.kind === "duplicate") {
-        showFormFeedback("is-duplicate", I18N[currentLang]["launch.duplicateMsg"], false);
-      } else {
-        const errMsg = I18N[currentLang]["launch.errorMsg"].replace("{reason}", outcome.reason);
-        showFormFeedback("is-error", errMsg, true);
-      }
-    } catch (err) {
-      const reason = err && err.message ? err.message : "network";
-      const errMsg = I18N[currentLang]["launch.errorMsg"].replace("{reason}", reason);
-      showFormFeedback("is-error", errMsg, true);
-    } finally {
-      isSubmittingWaitlist = false;
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.style.opacity = "";
-      }
-    }
-  }
-
-  if (notifyForm && emailInput && formFeedback) {
-    notifyForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      submitWaitlist();
-    });
-    if (formRetryBtn) {
-      formRetryBtn.addEventListener("click", () => {
-        submitWaitlist();
-      });
-    }
   }
 
   // Initial render

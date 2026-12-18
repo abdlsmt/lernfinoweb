@@ -360,9 +360,9 @@
       tabCalc: "Exam Score Calculator",
       tabCounter: "Schreiben Word Counter",
       tabLevel: "Placement Level Test",
-      ctaTitle: "Practice stories, interactive audio & timed mock exams in Lernfino",
-      ctaDesc: "Lernfino is available on Google Play. Start learning German for free.",
-      ctaBtn: "Get the App",
+      ctaBtn: "Start Free on Web",
+      resultWebCta: "Continue Free in Lernfino",
+      resultPlayCta: "Get it on Google Play",
       skillListen: "Hören (Listening)",
       skillRead: "Lesen (Reading)",
       skillWrite: "Schreiben (Writing)",
@@ -430,17 +430,16 @@
       levelDontKnow: "I don't know — stop here & evaluate",
       levelResultTitle: "Suggested starting level: {level}",
       levelResultNote: "Quick self-check only, not an official placement certificate. It stops at the first level below 2/3.",
-      levelRetake: "Retake Test",
-      levelUseCta: "Continue with {level} in the App"
+      levelRetake: "Retake Test"
     },
     tr: {
       backHome: "Lernfino Ana Sayfaya Dön",
       tabCalc: "Sınav Puan Hesaplayıcı",
       tabCounter: "Schreiben Kelime Sayacı",
       tabLevel: "Seviye Tespit (A1–B2)",
-      ctaTitle: "Hikâyeler, yapay zekâ sesleri ve süreli denemeler Lernfino'da",
-      ctaDesc: "Lernfino Google Play’de. Ücretsiz Almanca öğrenmeye başla.",
-      ctaBtn: "Uygulamayı İndir",
+      ctaBtn: "Web’de Ücretsiz Başla",
+      resultWebCta: "Lernfino’da Ücretsiz Devam Et",
+      resultPlayCta: "Google Play’den İndir",
       skillListen: "Hören (Dinleme)",
       skillRead: "Lesen (Okuma)",
       skillWrite: "Schreiben (Yazma)",
@@ -508,17 +507,16 @@
       levelDontKnow: "Bilmiyorum — burada bitir ve değerlendir",
       levelResultTitle: "Önerilen başlangıç seviyesi: {level}",
       levelResultNote: "Bu yalnızca hızlı bir ön değerlendirmedir, resmî seviye belgesi değildir. İlk 2/3 altı seviyede durur.",
-      levelRetake: "Testi Tekrarla",
-      levelUseCta: "{level} Seviyesiyle Uygulamada Devam Et"
+      levelRetake: "Testi Tekrarla"
     },
     de: {
       backHome: "Zurück zur Lernfino-Startseite",
       tabCalc: "Prüfungspunkterechner",
       tabCounter: "Schreiben-Wortzähler",
       tabLevel: "Einstufungstest (A1–B2)",
-      ctaTitle: "Geschichten, klares Audio & Prüfungsübungen in Lernfino",
-      ctaDesc: "Lernfino gibt es bei Google Play. Lernen Sie kostenlos Deutsch.",
-      ctaBtn: "App holen",
+      ctaBtn: "Kostenlos im Web starten",
+      resultWebCta: "Kostenlos in Lernfino weitermachen",
+      resultPlayCta: "Bei Google Play herunterladen",
       skillListen: "Hören",
       skillRead: "Lesen",
       skillWrite: "Schreiben",
@@ -586,8 +584,7 @@
       levelDontKnow: "Weiß nicht — hier beenden & auswerten",
       levelResultTitle: "Empfohlenes Startniveau: {level}",
       levelResultNote: "Nur ein kurzer Selbstcheck, kein offizielles Einstufungszertifikat. Stoppt bei der ersten Stufe unter 2/3.",
-      levelRetake: "Test wiederholen",
-      levelUseCta: "Mit {level} in der App weitermachen"
+      levelRetake: "Test wiederholen"
     }
   };
 
@@ -638,11 +635,8 @@
       });
     }
 
-    function homeRouteFor(lang, levelParam) {
-      var suffix = levelParam ? "?level=" + encodeURIComponent(levelParam) + "#download" : "";
-      if (lang === "tr") return "../tr/" + suffix;
-      if (lang === "de") return "../de/" + suffix;
-      return "../" + suffix;
+    function homeRouteFor(lang) {
+      return lang === "en" ? "../" : "../" + lang + "/";
     }
 
     var renderCurrentTool = function () {};
@@ -663,8 +657,7 @@
       });
 
       document.querySelectorAll("[data-home-link]").forEach(function (link) {
-        var useLaunch = link.getAttribute("data-home-link") === "launch";
-        link.setAttribute("href", homeRouteFor(currentLang, "") + (useLaunch ? "#download" : ""));
+        link.setAttribute("href", homeRouteFor(currentLang));
       });
 
       var toolType = document.body.getAttribute("data-tool");
@@ -1013,10 +1006,11 @@
 
       var quizArea = document.getElementById("placementQuizArea");
       var resultArea = document.getElementById("placementResultArea");
+      var resultDetails = document.getElementById("placementResultDetails");
 
       function renderPlacement() {
         var t = TOOL_I18N[currentLang];
-        if (!quizArea || !resultArea) return;
+        if (!quizArea || !resultArea || !resultDetails) return;
 
         if (!quizState.finished) {
           quizArea.hidden = false;
@@ -1102,14 +1096,13 @@
           var lvl = placementLevel(quizState.answers);
           var breakdown = placementBreakdown(quizState.answers);
 
-          resultArea.innerHTML =
+          resultDetails.innerHTML =
             '<div class="tool-verdict is-pass">' +
             '<div class="tool-verdict-title" id="resultTitle"></div>' +
             '<div class="tool-verdict-desc" id="resultNote"></div>' +
             '<div class="tool-breakdown-list" id="resultBreakdown"></div>' +
             "</div>" +
             '<div class="tool-quiz-actions" style="margin-top:20px;">' +
-            '<a class="btn btn-primary" id="resultUseBtn"></a>' +
             '<button type="button" class="btn btn-secondary" id="resultRetakeBtn"></button>' +
             "</div>";
 
@@ -1123,10 +1116,6 @@
             pill.textContent = b.level + ": " + b.correct + "/" + b.total;
             bdWrap.appendChild(pill);
           });
-
-          var useBtn = resultArea.querySelector("#resultUseBtn");
-          useBtn.textContent = fmt(t.levelUseCta, { level: lvl });
-          useBtn.setAttribute("href", homeRouteFor(currentLang, lvl));
 
           resultArea.querySelector("#resultRetakeBtn").textContent = t.levelRetake;
           resultArea.querySelector("#resultRetakeBtn").addEventListener("click", function () {
