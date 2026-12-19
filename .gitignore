@@ -1,1 +1,2 @@
-web2-build/
+web2-build/*
+!web2-build/launch.cjs

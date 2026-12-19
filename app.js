@@ -5,6 +5,27 @@
 
 const I18N = {
   tr: {
+    "conversion.offerTitle": "Lansmana özel %50 indirim",
+    "conversion.deadline": "15 Ocak 2027’ye kadar",
+    "conversion.offerLink": "Teklifi incele",
+    "conversion.kicker": "A1–C1 Almanca ve sınav hazırlığı",
+    "conversion.title": "Almanca öğren.<br><em>Sınava hazırlan.</em>",
+    "conversion.subtitle": "Rehberli derslerle öğren, süreli denemelerle sınava hazırlan. İlk dersini tarayıcında dene.",
+    "conversion.preview": "Tarayıcı ve telefon önizlemelerinde Lernfino öğrenme yolu ve sınav denemeleri",
+    "conversion.web": "Web’de hemen ücretsiz başla",
+    "conversion.webNote": "İlk ders · kurulum gerekmez",
+    "conversion.appleBadge": "İndirin",
+    "conversion.appleAction": "App Store’dan indir",
+    "conversion.playBadge": "İndirin",
+    "conversion.playAction": "Google Play’den indir",
+    "conversion.proofFree": "Ücretsiz başla",
+    "conversion.proofCard": "Kredi kartı gerekmez",
+    "conversion.proofLanguages": "15 dil",
+    "conversion.offerDetails": "Uygun Plus ve Pro web aboneliklerinde ilk ay veya ilk yıl %50 indirimli. Yenilemede standart fiyat geçerli. Uygunluğu ödeme ekranında kontrol et.",
+    "conversion.plans": "Tüm paketleri incele",
+    "conversion.firstMonth": "İlk ay",
+    "conversion.firstYear": "İlk yıl",
+    "conversion.metaDescription": "A1’den C1’e rehberli Almanca dersleri ve sınav denemeleri. Web’de ücretsiz başla veya App Store ve Google Play’den indir. 15 Ocak 2027’ye kadar %50 lansman indirimi.",
     pageTitle: "Lernfino · A1–C1 Almanca ve Sınav Hazırlığı · Yayında",
     "nav.demo": "Canlı Demo",
     "nav.features": "Özellikler",
@@ -164,7 +185,7 @@ const I18N = {
 
     "launch.eyebrow": "Yayında",
     "launch.title": "Lernfino yayında",
-    "launch.desc": "Web’de ücretsiz Almanca öğrenmeye başlayın veya Lernfino’yu Google Play’den indirin.",
+    "launch.desc": "Web’de ücretsiz Almanca öğrenmeye başlayın veya Lernfino’yu App Store ya da Google Play’den indirin.",
     "launch.card1Tag": "A1–C1",
     "launch.card1Title": "Öğrenme yolu",
     "launch.card1Desc": "Diyalog, hikâye, kelime ve gramer. Yazma, konuşma ve rol oyununda cihaz içi değerlendirme.",
@@ -179,7 +200,7 @@ const I18N = {
     "launch.card4Desc": "Fino yapay zekâ asistanından yardım alın, kitap okuyucuda tek dokunuşla sözlüğü açın veya podcast ve Kulaklık Modu ile yoldayken dinleyin.",
     "launch.vipNotice": "<strong>%50 Lansman Fırsatı 15 Ocak 2027’ye kadar</strong> Uygun Plus ve Pro aboneliklerinde ilk fatura dönemine %50 indirim uygulanır. Yenilemede standart fiyat geçerlidir. Uygunluğu ve fiyatları ödeme ekranında kontrol edin.",
 
-    "footer.tagline": "A1–C1 Almanca ve sınav hazırlığı. Web’de ve Google Play’de.",
+    "footer.tagline": "A1–C1 Almanca ve sınav hazırlığı. Web’de, App Store’da ve Google Play’de.",
     "footer.rights": "Tüm hakları saklıdır.",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD ve telc, ilgili sahiplerinin markalarıdır. Lernfino bağımsız bir eğitim platformudur; Goethe-Institut, ÖSD veya telc gGmbH'nin resmî bir materyali, ortağı veya ürünü değildir.",
     "footer.toolsLabel": "Çalışma Araçları:",
@@ -207,10 +228,31 @@ const I18N = {
     "plans.proPrice": "Aylık 19,99 € · yıllık 119,99 €",
     "plans.passPrice": "Tek seferlik 34,99 €",
     "store.play": "Google Play’den İndir",
-    "store.apple": "App Store (İncelemede · Çok Yakında)"
+    "store.apple": "App Store"
   },
 
   en: {
+    "conversion.offerTitle": "50% off for launch",
+    "conversion.deadline": "Through 15 January 2027",
+    "conversion.offerLink": "See the offer",
+    "conversion.kicker": "A1–C1 German & exam prep",
+    "conversion.title": "Learn German.<br><em>Get exam-ready.</em>",
+    "conversion.subtitle": "Learn with guided lessons and timed mock exams. Try your first lesson right in your browser.",
+    "conversion.preview": "Lernfino’s learning path and mock exams in browser and phone previews",
+    "conversion.web": "Start free on the web",
+    "conversion.webNote": "First lesson · no install",
+    "conversion.appleBadge": "Download on the",
+    "conversion.appleAction": "Download on the App Store",
+    "conversion.playBadge": "Get it on",
+    "conversion.playAction": "Get it on Google Play",
+    "conversion.proofFree": "Free to start",
+    "conversion.proofCard": "No credit card required",
+    "conversion.proofLanguages": "15 languages",
+    "conversion.offerDetails": "Eligible Plus and Pro web subscriptions get 50% off the first month or year. Standard prices apply at renewal. Confirm eligibility at checkout.",
+    "conversion.plans": "See all plans",
+    "conversion.firstMonth": "First month",
+    "conversion.firstYear": "First year",
+    "conversion.metaDescription": "Learn German from A1 to C1 with guided lessons and exam practice. Start free on the web or download on the App Store and Google Play. 50% launch offer through 15 January 2027.",
     pageTitle: "Lernfino · A1–C1 German and Exam Practice · Now Available",
     "nav.demo": "Live Demo",
     "nav.features": "Features",
@@ -370,7 +412,7 @@ const I18N = {
 
     "launch.eyebrow": "Now Available",
     "launch.title": "Lernfino is now available",
-    "launch.desc": "Start learning German for free on the web or get Lernfino on Google Play.",
+    "launch.desc": "Start learning German for free on the web or download Lernfino on the App Store and Google Play.",
     "launch.card1Tag": "A1–C1",
     "launch.card1Title": "Learning path",
     "launch.card1Desc": "Dialogues, stories, vocabulary and grammar, with on-device assessment for writing, speaking and role-play.",
@@ -385,7 +427,7 @@ const I18N = {
     "launch.card4Desc": "Ask the Fino AI assistant for help, look up words in the book reader with one tap or listen to podcasts and use Commute Mode on the go.",
     "launch.vipNotice": "<strong>50% Launch Offer through 15 January 2027</strong> Eligible Plus and Pro subscriptions get 50% off the first billing period. Standard pricing applies on renewal. Check eligibility and pricing at checkout.",
 
-    "footer.tagline": "A1–C1 German and exam practice. Available on the web and Google Play.",
+    "footer.tagline": "A1–C1 German and exam practice. Available on the web, App Store and Google Play.",
     "footer.rights": "All rights reserved.",
     "footer.toolsLabel": "Study Tools:",
     "footer.toolCalc": "Goethe/ÖSD Score Calculator",
@@ -413,10 +455,31 @@ const I18N = {
     "plans.proPrice": "€19.99 monthly · €119.99 annually",
     "plans.passPrice": "€34.99 one time",
     "store.play": "Get it on Google Play",
-    "store.apple": "App Store (In Review · Soon)"
+    "store.apple": "App Store"
   },
 
   de: {
+    "conversion.offerTitle": "50 % Startrabatt",
+    "conversion.deadline": "Bis zum 15. Januar 2027",
+    "conversion.offerLink": "Zum Angebot",
+    "conversion.kicker": "Deutsch A1–C1 und Prüfungstraining",
+    "conversion.title": "Deutsch lernen.<br><em>Fit für die Prüfung.</em>",
+    "conversion.subtitle": "Lerne mit geführten Lektionen und Probeprüfungen auf Zeit. Starte im Browser mit deiner ersten Lektion.",
+    "conversion.preview": "Browser- und Smartphone-Vorschau mit Lernpfad und Probeprüfungen von Lernfino",
+    "conversion.web": "Jetzt kostenlos im Browser starten",
+    "conversion.webNote": "Erste Lektion · ohne Installation",
+    "conversion.appleBadge": "Laden im",
+    "conversion.appleAction": "Im App Store laden",
+    "conversion.playBadge": "Jetzt bei",
+    "conversion.playAction": "Jetzt bei Google Play",
+    "conversion.proofFree": "Kostenlos starten",
+    "conversion.proofCard": "Keine Kreditkarte nötig",
+    "conversion.proofLanguages": "15 Sprachen",
+    "conversion.offerDetails": "Für berechtigte Plus- und Pro-Web-Abos sind der erste Monat oder das erste Jahr 50 % günstiger. Bei Verlängerung gilt der Standardpreis. Prüfe die Angebotsberechtigung beim Bezahlen.",
+    "conversion.plans": "Alle Tarife ansehen",
+    "conversion.firstMonth": "Erster Monat",
+    "conversion.firstYear": "Erstes Jahr",
+    "conversion.metaDescription": "Deutsch von A1 bis C1 mit geführten Lektionen und Prüfungstraining. Kostenlos im Browser starten oder im App Store und bei Google Play laden. 50 % Startrabatt bis zum 15. Januar 2027.",
     pageTitle: "Lernfino · Deutsch A1–C1 und Prüfungstraining · Jetzt verfügbar",
     "nav.demo": "Live-Demo",
     "nav.features": "Funktionen",
@@ -576,7 +639,7 @@ const I18N = {
 
     "launch.eyebrow": "Jetzt verfügbar",
     "launch.title": "Lernfino ist jetzt verfügbar",
-    "launch.desc": "Lernen Sie kostenlos Deutsch im Web oder laden Sie Lernfino bei Google Play herunter.",
+    "launch.desc": "Lernen Sie kostenlos Deutsch im Browser oder laden Sie Lernfino im App Store oder bei Google Play herunter.",
     "launch.card1Tag": "A1–C1",
     "launch.card1Title": "Lernpfad",
     "launch.card1Desc": "Dialoge, Geschichten, Wortschatz und Grammatik mit Auswertung auf dem Gerät für Schreiben, Sprechen und Rollenspiele.",
@@ -591,7 +654,7 @@ const I18N = {
     "launch.card4Desc": "Fragen Sie den KI-Assistenten Fino, öffnen Sie beim Lesen das Wörterbuch mit einem Tipp oder hören Sie Podcasts und nutzen Sie unterwegs den Kopfhörermodus.",
     "launch.vipNotice": "<strong>50 % Startangebot bis zum 15. Januar 2027</strong> Für berechtigte Plus- und Pro-Abos gibt es 50 % Rabatt auf den ersten Abrechnungszeitraum. Bei Verlängerung gilt der Standardpreis. Berechtigung und Preise sehen Sie beim Bezahlen.",
 
-    "footer.tagline": "Deutsch A1–C1 und Prüfungstraining. Im Web und bei Google Play.",
+    "footer.tagline": "Deutsch A1–C1 und Prüfungstraining. Im Web, im App Store und bei Google Play.",
     "footer.rights": "Alle Rechte vorbehalten.",
     "footer.toolsLabel": "Lern-Tools:",
     "footer.toolCalc": "Goethe/ÖSD-Punkterechner",
@@ -610,7 +673,7 @@ const I18N = {
     "plans.proPrice": "19,99 € monatlich · 119,99 € jährlich",
     "plans.passPrice": "Einmalig 34,99 €",
     "store.play": "Bei Google Play herunterladen",
-    "store.apple": "App Store (In Prüfung · Demnächst)"
+    "store.apple": "App Store"
   }
 };
 
@@ -769,7 +832,7 @@ Object.assign(I18N, {
     "footer.contact": "Contacto: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD y telc son marcas de sus respectivos titulares. Lernfino es una plataforma de aprendizaje independiente y no es material oficial del Goethe-Institut, del ÖSD ni de telc gGmbH.",
     "store.play": "Descargar en Google Play",
-    "store.apple": "App Store (En revisión · Próximamente)",
+    "store.apple": "App Store",
     "plans.cta": "Ver precios"
   },
   pt: {
@@ -925,7 +988,7 @@ Object.assign(I18N, {
     "footer.contact": "Contato: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD e telc são marcas de seus respectivos titulares. O Lernfino é uma plataforma de aprendizagem independente e não é material oficial do Goethe-Institut, do ÖSD nem da telc gGmbH.",
     "store.play": "Baixar no Google Play",
-    "store.apple": "App Store (Em análise · Em breve)",
+    "store.apple": "App Store",
     "plans.cta": "Ver preços"
   },
   fr: {
@@ -1081,7 +1144,7 @@ Object.assign(I18N, {
     "footer.contact": "Contact : support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD et telc sont des marques de leurs détenteurs respectifs. Lernfino est une plateforme d'apprentissage indépendante et non un matériel officiel du Goethe-Institut, de l'ÖSD ou de telc gGmbH.",
     "store.play": "Télécharger sur Google Play",
-    "store.apple": "App Store (En cours de validation · Bientôt)",
+    "store.apple": "App Store",
     "plans.cta": "Voir les tarifs"
   },
   it: {
@@ -1237,7 +1300,7 @@ Object.assign(I18N, {
     "footer.contact": "Contatti: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD e telc sono marchi dei rispettivi titolari. Lernfino è una piattaforma di apprendimento indipendente e non è materiale ufficiale del Goethe-Institut, dell'ÖSD né di telc gGmbH.",
     "store.play": "Scarica su Google Play",
-    "store.apple": "App Store (In revisione · In arrivo)",
+    "store.apple": "App Store",
     "plans.cta": "Vedi i prezzi"
   },
   pl: {
@@ -1393,7 +1456,7 @@ Object.assign(I18N, {
     "footer.contact": "Kontakt: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD i telc są znakami towarowymi ich właścicieli. Lernfino to niezależna platforma edukacyjna i nie jest oficjalnym materiałem Goethe-Institut, ÖSD ani telc gGmbH.",
     "store.play": "Pobierz z Google Play",
-    "store.apple": "App Store (W trakcie weryfikacji · Wkrótce)",
+    "store.apple": "App Store",
     "plans.cta": "Zobacz ceny"
   },
   ar: {
@@ -1549,7 +1612,7 @@ Object.assign(I18N, {
     "footer.contact": "التواصل: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat وÖSD وtelc علامات تجارية تعود إلى أصحابها. Lernfino منصة تعلّم مستقلة وليست مادة رسمية من Goethe-Institut أو ÖSD أو telc gGmbH.",
     "store.play": "نزّل من Google Play",
-    "store.apple": "<bdi>App Store</bdi> (قيد المراجعة · قريبًا)",
+    "store.apple": "App Store",
     "plans.cta": "عرض الأسعار"
   },
   ru: {
@@ -1705,7 +1768,7 @@ Object.assign(I18N, {
     "footer.contact": "Контакты: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD и telc — товарные знаки их владельцев. Lernfino — независимая образовательная платформа и не является официальным материалом Goethe-Institut, ÖSD или telc gGmbH.",
     "store.play": "Скачать в Google Play",
-    "store.apple": "App Store (На проверке · Скоро)",
+    "store.apple": "App Store",
     "plans.cta": "Посмотреть цены"
   },
   uk: {
@@ -1861,7 +1924,7 @@ Object.assign(I18N, {
     "footer.contact": "Контакти: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD і telc — торговельні марки їхніх власників. Lernfino — незалежна освітня платформа і не є офіційним матеріалом Goethe-Institut, ÖSD чи telc gGmbH.",
     "store.play": "Завантажити з Google Play",
-    "store.apple": "App Store (На перевірці · Незабаром)",
+    "store.apple": "App Store",
     "plans.cta": "Переглянути ціни"
   },
   hi: {
@@ -2017,7 +2080,7 @@ Object.assign(I18N, {
     "footer.contact": "संपर्क: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD और telc अपने-अपने स्वामियों के ट्रेडमार्क हैं। Lernfino एक स्वतंत्र शिक्षण मंच है और Goethe-Institut, ÖSD या telc gGmbH की आधिकारिक सामग्री नहीं है।",
     "store.play": "Google Play से डाउनलोड करें",
-    "store.apple": "App Store (समीक्षा में · जल्द उपलब्ध)",
+    "store.apple": "App Store",
     "plans.cta": "कीमतें देखें"
   },
   vi: {
@@ -2173,7 +2236,7 @@ Object.assign(I18N, {
     "footer.contact": "Liên hệ: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD và telc là nhãn hiệu của các chủ sở hữu tương ứng. Lernfino là nền tảng học tập độc lập và không phải tài liệu chính thức của Goethe-Institut, ÖSD hay telc gGmbH.",
     "store.play": "Tải trên Google Play",
-    "store.apple": "App Store (Đang xét duyệt · Sắp ra mắt)",
+    "store.apple": "App Store",
     "plans.cta": "Xem giá"
   },
   id: {
@@ -2329,7 +2392,7 @@ Object.assign(I18N, {
     "footer.contact": "Kontak: support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD, dan telc adalah merek dagang dari pemiliknya masing-masing. Lernfino adalah platform belajar independen dan bukan materi resmi Goethe-Institut, ÖSD, atau telc gGmbH.",
     "store.play": "Unduh di Google Play",
-    "store.apple": "App Store (Dalam peninjauan · Segera hadir)",
+    "store.apple": "App Store",
     "plans.cta": "Lihat harga"
   },
   zh: {
@@ -2485,7 +2548,7 @@ Object.assign(I18N, {
     "footer.contact": "联系方式：support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat、ÖSD 和 telc 是其各自所有者的商标。Lernfino 是独立的学习平台，并非 Goethe-Institut、ÖSD 或 telc gGmbH 的官方材料。",
     "store.play": "在 Google Play 下载",
-    "store.apple": "App Store（审核中 · 即将上线）",
+    "store.apple": "App Store",
     "plans.cta": "查看价格"
   }
 });
@@ -3132,7 +3195,6 @@ const ASSET_BASE = (document.documentElement.getAttribute("data-base") || ".").r
 const PAGE_LANG = (document.documentElement.getAttribute("data-page-lang") || "").toLowerCase();
 
 // Set the approved App Store listing URL to activate all three links.
-const APP_STORE_URL = "https://apps.apple.com/app/id6832246679";
 
 const GALLERY_SCREENS = [
   "01-ogrenme-yolu",
@@ -3379,21 +3441,15 @@ function setLanguage(lang) {
   document.title = I18N[lang].pageTitle;
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const val = I18N[lang][el.getAttribute("data-i18n")];
+    const key = el.getAttribute("data-i18n");
+    let val = I18N[lang][key];
+    if (key.startsWith("conversion.")) {
+      el.lang = val === undefined ? "en" : lang;
+      el.dir = "auto";
+      val ??= I18N.en[key];
+    }
     if (val !== undefined) el.innerHTML = val;
   });
-
-  if (APP_STORE_URL) {
-    document.querySelectorAll("[data-app-store]").forEach((status) => {
-      const link = document.createElement("a");
-      link.className = "btn btn-secondary";
-      link.href = APP_STORE_URL;
-      link.target = "_blank";
-      link.rel = "noopener";
-      link.textContent = "App Store";
-      status.replaceWith(link);
-    });
-  }
 
   // Update language button active states
   document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -3466,6 +3522,11 @@ function renderDictionaryCard() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  // The last offer day is inclusive in Europe/Istanbul.
+  if (Date.now() >= Date.parse("2027-01-16T00:00:00+03:00")) {
+    document.querySelectorAll("[data-launch-offer]").forEach((offer) => { offer.hidden = true; });
+  }
+
   // Initialize Theme
   const savedTheme = localStorage.getItem("lernfino_web_theme");
   if (savedTheme === "dark" || savedTheme === "light") {
@@ -3482,7 +3543,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Clear legacy localStorage waitlist email backup if present
+  // Clear the legacy launch notification email backup if present.
   try {
     localStorage.removeItem("lernfino_waitlist");
   } catch {}

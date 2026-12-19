@@ -9,7 +9,7 @@
 
   <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="apple-touch-icon" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
-  <link rel="stylesheet" href="../styles.css?v=20261218-v54" />
+  <link rel="stylesheet" href="../styles.css?v=20261219-v56" />
 </head>
 <body>
   <!-- Top German Flag Line -->
@@ -198,16 +198,16 @@
 
           <h2>2. Fiyatlar</h2>
           <div class="legal-table-wrap">
-            <table class="legal-table">
+            <table data-launch-prices="tr" class="legal-table">
               <thead>
                 <tr><th>Plan</th><th>Faturalama</th><th>Standart fiyat (EUR)</th><th>İlk dönem (%50 indirim)</th><th>Yenileme</th></tr>
               </thead>
               <tbody>
                 <tr><td><strong>Ücretsiz</strong></td><td>—</td><td>0 €</td><td>—</td><td>—</td></tr>
-                <tr><td><strong>Plus</strong> aylık</td><td>Her ay</td><td>9,99 €</td><td>5,00 €</td><td>İptal edilene kadar aylık yenilenir</td></tr>
-                <tr><td><strong>Plus</strong> yıllık</td><td>Her yıl</td><td>59,99 €</td><td>30,00 €</td><td>İptal edilene kadar yıllık yenilenir</td></tr>
-                <tr><td><strong>Pro</strong> aylık</td><td>Her ay</td><td>19,99 €</td><td>10,00 €</td><td>İptal edilene kadar aylık yenilenir</td></tr>
-                <tr><td><strong>Pro</strong> yıllık</td><td>Her yıl</td><td>119,99 €</td><td>60,00 €</td><td>İptal edilene kadar yıllık yenilenir</td></tr>
+                <tr data-launch-plan="plus-monthly"><td><strong>Plus</strong> aylık</td><td>Her ay</td><td>9,99 €</td><td>5,00 €</td><td>İptal edilene kadar aylık yenilenir</td></tr>
+                <tr data-launch-plan="plus-yearly"><td><strong>Plus</strong> yıllık</td><td>Her yıl</td><td>59,99 €</td><td>30,00 €</td><td>İptal edilene kadar yıllık yenilenir</td></tr>
+                <tr data-launch-plan="pro-monthly"><td><strong>Pro</strong> aylık</td><td>Her ay</td><td>19,99 €</td><td>10,00 €</td><td>İptal edilene kadar aylık yenilenir</td></tr>
+                <tr data-launch-plan="pro-yearly"><td><strong>Pro</strong> yıllık</td><td>Her yıl</td><td>119,99 €</td><td>60,00 €</td><td>İptal edilene kadar yıllık yenilenir</td></tr>
                 <tr><td><strong>Sınav Pass</strong></td><td>Tek seferlik, 12 hafta (84 gün)</td><td>34,99 €</td><td>—</td><td>Yenilenmez</td></tr>
               </tbody>
             </table>
@@ -314,16 +314,16 @@
         <article class="legal-prose" data-lang-content="en" lang="en" style="display: none;">
           <h2>2. Prices</h2>
           <div class="legal-table-wrap">
-            <table class="legal-table">
+            <table data-launch-prices="en" class="legal-table">
               <thead>
                 <tr><th>Plan</th><th>Billing</th><th>Standard price (EUR)</th><th>First period (50% off)</th><th>Renewal</th></tr>
               </thead>
               <tbody>
                 <tr><td><strong>Free</strong></td><td>—</td><td>€0</td><td>—</td><td>—</td></tr>
-                <tr><td><strong>Plus</strong> monthly</td><td>Every month</td><td>€9.99</td><td>€5.00</td><td>Renews monthly until canceled</td></tr>
-                <tr><td><strong>Plus</strong> annual</td><td>Every year</td><td>€59.99</td><td>€30.00</td><td>Renews yearly until canceled</td></tr>
-                <tr><td><strong>Pro</strong> monthly</td><td>Every month</td><td>€19.99</td><td>€10.00</td><td>Renews monthly until canceled</td></tr>
-                <tr><td><strong>Pro</strong> annual</td><td>Every year</td><td>€119.99</td><td>€60.00</td><td>Renews yearly until canceled</td></tr>
+                <tr data-launch-plan="plus-monthly"><td><strong>Plus</strong> monthly</td><td>Every month</td><td>€9.99</td><td>€5.00</td><td>Renews monthly until canceled</td></tr>
+                <tr data-launch-plan="plus-yearly"><td><strong>Plus</strong> annual</td><td>Every year</td><td>€59.99</td><td>€30.00</td><td>Renews yearly until canceled</td></tr>
+                <tr data-launch-plan="pro-monthly"><td><strong>Pro</strong> monthly</td><td>Every month</td><td>€19.99</td><td>€10.00</td><td>Renews monthly until canceled</td></tr>
+                <tr data-launch-plan="pro-yearly"><td><strong>Pro</strong> annual</td><td>Every year</td><td>€119.99</td><td>€60.00</td><td>Renews yearly until canceled</td></tr>
                 <tr><td><strong>Exam Pass</strong></td><td>One-time, 12 weeks (84 days)</td><td>€34.99</td><td>—</td><td>Does not renew</td></tr>
               </tbody>
             </table>
@@ -356,16 +356,16 @@
         <article class="legal-prose" data-lang-content="de" style="display: none;">
           <h2>2. Preise</h2>
           <div class="legal-table-wrap">
-            <table class="legal-table">
+            <table data-launch-prices="de" class="legal-table">
               <thead>
                 <tr><th>Plan</th><th>Abrechnung</th><th>Standardpreis (EUR)</th><th>Erster Zeitraum (50 % Rabatt)</th><th>Verlängerung</th></tr>
               </thead>
               <tbody>
                 <tr><td><strong>Kostenlos</strong></td><td>—</td><td>0 €</td><td>—</td><td>—</td></tr>
-                <tr><td><strong>Plus</strong> monatlich</td><td>Jeden Monat</td><td>9,99 €</td><td>5,00 €</td><td>Verlängert sich monatlich bis zur Kündigung</td></tr>
-                <tr><td><strong>Plus</strong> jährlich</td><td>Jedes Jahr</td><td>59,99 €</td><td>30,00 €</td><td>Verlängert sich jährlich bis zur Kündigung</td></tr>
-                <tr><td><strong>Pro</strong> monatlich</td><td>Jeden Monat</td><td>19,99 €</td><td>10,00 €</td><td>Verlängert sich monatlich bis zur Kündigung</td></tr>
-                <tr><td><strong>Pro</strong> jährlich</td><td>Jedes Jahr</td><td>119,99 €</td><td>60,00 €</td><td>Verlängert sich jährlich bis zur Kündigung</td></tr>
+                <tr data-launch-plan="plus-monthly"><td><strong>Plus</strong> monatlich</td><td>Jeden Monat</td><td>9,99 €</td><td>5,00 €</td><td>Verlängert sich monatlich bis zur Kündigung</td></tr>
+                <tr data-launch-plan="plus-yearly"><td><strong>Plus</strong> jährlich</td><td>Jedes Jahr</td><td>59,99 €</td><td>30,00 €</td><td>Verlängert sich jährlich bis zur Kündigung</td></tr>
+                <tr data-launch-plan="pro-monthly"><td><strong>Pro</strong> monatlich</td><td>Jeden Monat</td><td>19,99 €</td><td>10,00 €</td><td>Verlängert sich monatlich bis zur Kündigung</td></tr>
+                <tr data-launch-plan="pro-yearly"><td><strong>Pro</strong> jährlich</td><td>Jedes Jahr</td><td>119,99 €</td><td>60,00 €</td><td>Verlängert sich jährlich bis zur Kündigung</td></tr>
                 <tr><td><strong>Prüfungs-Pass</strong></td><td>Einmalig, 12 Wochen (84 Tage)</td><td>34,99 €</td><td>—</td><td>Verlängert sich nicht</td></tr>
               </tbody>
             </table>
@@ -440,6 +440,6 @@
     </div>
   </footer>
 
-  <script src="../legal.js?v=20261218-v54"></script>
+  <script src="../legal.js?v=20261219-v56"></script>
 </body>
 </html>

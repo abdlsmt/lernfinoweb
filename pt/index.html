@@ -35,18 +35,23 @@
   <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="apple-touch-icon" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="manifest" href="../site.webmanifest" />
-  <link rel="stylesheet" href="../styles.css?v=20261218-v54" />
+  <link rel="stylesheet" href="../styles.css?v=20261219-v56" />
 </head>
 <body>
-  <!-- Top German Flag Subtle Accent Bar -->
-  <div class="flag-topline" aria-hidden="true">
-    <span class="flag-black"></span>
-    <span class="flag-red"></span>
-    <span class="flag-gold"></span>
-  </div>
-
   <!-- Header -->
   <header class="site-header home-header">
+    <!-- launch-banner:start -->
+    <div class="launch-promo" data-launch-offer>
+      <a class="container launch-promo-inner" href="#launch-offer">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9L12 2zM19 14v6m-3-3h6"/>
+        </svg>
+        <strong data-i18n="conversion.offerTitle" lang="en" dir="auto">50% off for launch</strong>
+        <time datetime="2027-01-15" data-i18n="conversion.deadline" lang="en" dir="auto">Through 15 January 2027</time>
+        <span class="launch-promo-action"><span data-i18n="conversion.offerLink" lang="en" dir="auto">See the offer</span> <span class="conversion-arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <!-- launch-banner:end -->
     <div class="container header-inner">
       <a href="#" class="brand-logo" aria-label="Lernfino Home">
         <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino Fino mascot logo" class="brand-img" />
@@ -113,114 +118,108 @@
 
       </div>
     </div>
-    <div class="launch-actions container header-launch-actions">
-      <a href="https://app.lernfino.com" class="btn btn-primary btn-sm" data-i18n="hero.ctaPrimary">Comece grátis na web</a>
-      <a href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" data-i18n="store.play">Baixar no Google Play</a>
-      <span class="app-store-status" data-app-store data-i18n="store.apple">App Store (Em análise · Em breve)</span>
-    </div>
   </header>
 
   <main>
-    <!-- HERO SECTION -->
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="hero-badge-row">
-            <div class="status-pill">
-              <span class="status-dot"></span>
-              <span data-i18n="hero.badge">Já disponível · 50% de desconto de lançamento até 15 de janeiro de 2027</span>
-            </div>
-            <div class="hero-waving-fino" title="Hallo! Ich bin Fino!">
-              <img src="../02_Fino_Selam_Veriyor.png" alt="Fino waving" class="fino-avatar-wave" />
-              <span class="fino-bubble">Hallo! 👋</span>
-            </div>
-          </div>
-
-          <h1 class="hero-title" data-i18n="hero.title">Um pouco de <span class="highlight-gold">alemão</span> em cada página com o Fino. Passos pequenos, grandes histórias.</h1>
-
-          <p class="hero-subtitle" data-i18n="hero.subtitle">Aprenda alemão com histórias em áudio por níveis (A1–C1), um episódio de vídeo interativo, um dicionário contextual de um toque e simulados e séries de exercícios independentes no formato Goethe/ÖSD. Comece grátis; o plano gratuito tem limites diários de uso, que são removidos com uma assinatura.</p>
-
-          <div class="launch-actions">
-            <a href="https://app.lernfino.com" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Comece grátis na web</a>
-            <a href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener" class="btn btn-secondary btn-lg" data-i18n="store.play">Baixar no Google Play</a>
-            <span class="app-store-status" data-app-store data-i18n="store.apple">App Store (Em análise · Em breve)</span>
-          </div>
-          <a href="#demo" class="text-link hero-demo-link" data-i18n="hero.ctaSecondary">Experimentar a demo interativa</a>
-
-          <!-- Key Metrics / Verified Stat Row -->
-          <div class="hero-stats-row">
-            <div class="hero-stat-card">
-              <div class="hero-stat-header">
-                <span class="hero-stat-num" data-i18n="hero.stat1Num">A1–C1</span>
-                <span class="hero-stat-label" data-i18n="hero.stat1Label">Dicionário com áudio</span>
-              </div>
-              <span class="hero-stat-sub" data-i18n="hero.stat1Sub">Dicionário contextual com áudio das palavras</span>
-            </div>
-
-            <div class="hero-stat-card">
-              <div class="hero-stat-header">
-                <span class="hero-stat-num" data-i18n="hero.stat2Num">A1–C1</span>
-                <span class="hero-stat-label" data-i18n="hero.stat2Label">Centenas de módulos nos formatos oficiais dos exames</span>
-              </div>
-              <span class="hero-stat-sub" data-i18n="hero.stat2Sub">Preparação independente para Goethe, telc, ÖSD, DTZ, telc C1 Hochschule e TestDaF</span>
-            </div>
-
-            <div class="hero-stat-card">
-              <div class="hero-stat-header">
-                <span class="hero-stat-num" data-i18n="hero.stat3Num">Formato</span>
-                <span class="hero-stat-label" data-i18n="hero.stat3Label">Formato Goethe e ÖSD</span>
-              </div>
-              <span class="hero-stat-sub" data-i18n="hero.stat3Sub">Simulados de Hören e Lesen (independentes)</span>
-            </div>
-          </div>
-
+    <!-- launch-hero:start -->
+    <section class="conversion-hero" aria-labelledby="conversion-title">
+      <div class="container conversion-grid">
+        <div class="conversion-copy">
+          <p class="conversion-kicker"><span aria-hidden="true"></span><span data-i18n="conversion.kicker" lang="en" dir="auto">A1–C1 German &amp; exam prep</span></p>
+          <h1 id="conversion-title" data-i18n="conversion.title" lang="en" dir="auto">Learn German.<br><em>Get exam-ready.</em></h1>
+          <p class="conversion-subtitle" data-i18n="conversion.subtitle" lang="en" dir="auto">Learn with guided lessons and timed mock exams. Try your first lesson right in your browser.</p>
         </div>
 
-        <!-- Hero Right Visual: Official Fino Mascot + 4 Symmetric Floating UI Badges -->
-        <div class="hero-visual">
-          <div class="mascot-glow"></div>
-          <div class="mascot-card-frame">
-            <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino Mascot Fino" class="hero-mascot-img" />
-
-            <!-- Floating Card Top Left: CEFR Levels -->
-            <div class="float-badge float-top-left">
-              <span class="float-icon">📚</span>
-              <div>
-                <strong>A1 · A2 · B1 · B2</strong>
-                <small data-i18n="hero.floatLevels">Histórias por níveis</small>
-              </div>
+        <div class="conversion-preview" role="img" aria-labelledby="conversion-preview-label">
+          <span id="conversion-preview-label" class="conversion-sr-only" data-i18n="conversion.preview" lang="en" dir="auto">Lernfino’s learning path and mock exams in browser and phone previews</span>
+          <div class="preview-browser" aria-hidden="true">
+            <div class="preview-browser-bar">
+              <span class="preview-browser-dots"><i></i><i></i><i></i></span>
+              <bdi>app.lernfino.com</bdi>
             </div>
-
-            <!-- Floating Card Top Right: Interactive Videos -->
-            <div class="float-badge float-top-right">
-              <span class="float-icon">🎬</span>
-              <div>
-                <strong data-i18n="hero.floatVideoTitle">Vídeo interativo</strong>
-                <small data-i18n="hero.floatVideoSub">Episódio interativo · Shorts</small>
-              </div>
+            <div class="preview-browser-screen">
+              <img src="../screens/hero-en-exams.webp" width="800" height="970" alt="" fetchpriority="high">
             </div>
+          </div>
+          <div class="preview-phone" aria-hidden="true">
+            <img src="../screens/hero-en-path.webp" width="420" height="791" alt="">
+          </div>
+        </div>
 
-            <!-- Floating Card Bottom Left: Word Lookup -->
-            <div class="float-badge float-bottom-left">
-              <span class="float-icon">🔍</span>
-              <div>
-                <strong data-i18n="hero.floatDictTitle">der Brief · <span class="muted-inline">die Briefe</span></strong>
-                <small data-i18n="hero.floatDict">Dicionário de um toque</small>
-              </div>
-            </div>
+        <div class="conversion-actions" id="download">
+          <a class="conversion-web" href="https://app.lernfino.com">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4.5V21"/>
+            </svg>
+            <span><strong data-i18n="conversion.web" lang="en" dir="auto">Start free on the web</strong><small data-i18n="conversion.webNote" lang="en" dir="auto">First lesson · no install</small></span>
+            <span class="conversion-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="conversion-store" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="25" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
+            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.appleBadge" lang="en" dir="auto">Download on the</small><strong>App Store</strong></span>
+            <span class="conversion-sr-only" data-i18n="conversion.appleAction" lang="en" dir="auto">Download on the App Store</span>
+          </a>
+          <a class="conversion-store" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 512 512" width="24" height="26"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
+            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.playBadge" lang="en" dir="auto">Get it on</small><strong>Google Play</strong></span>
+            <span class="conversion-sr-only" data-i18n="conversion.playAction" lang="en" dir="auto">Get it on Google Play</span>
+          </a>
+        </div>
 
-            <!-- Floating Card Bottom Right: Goethe/ÖSD Format Practice -->
-            <div class="float-badge float-bottom-right">
-              <span class="float-icon">🎓</span>
-              <div>
-                <strong data-i18n="hero.floatExamTitle">Formato Goethe e ÖSD</strong>
-                <small data-i18n="hero.floatExam">Hören · Lesen (independente)</small>
+        <ul class="conversion-proof">
+          <li data-i18n="conversion.proofFree" lang="en" dir="auto">Free to start</li>
+          <li data-i18n="conversion.proofCard" lang="en" dir="auto">No credit card required</li>
+          <li><bdi>A1–C1</bdi></li>
+          <li><bdi>Goethe, telc, ÖSD, DTZ, TestDaF</bdi></li>
+          <li data-i18n="conversion.proofLanguages" lang="en" dir="auto">15 languages</li>
+        </ul>
+      </div>
+    </section>
+    <!-- launch-hero:end -->
+
+    <!-- launch-pricing:start -->
+    <section class="container conversion-offer" id="launch-offer" aria-labelledby="launch-offer-title" data-launch-offer>
+      <div class="conversion-offer-card">
+        <div class="conversion-offer-content">
+          <h2 id="launch-offer-title" data-i18n="conversion.offerTitle" lang="en" dir="auto">50% off for launch</h2>
+          <time datetime="2027-01-15" data-i18n="conversion.deadline" lang="en" dir="auto">Through 15 January 2027</time>
+          <p data-i18n="conversion.offerDetails" lang="en" dir="auto">Eligible Plus and Pro web subscriptions get 50% off the first month or year. Standard prices apply at renewal. Confirm eligibility at checkout.</p>
+          <div class="conversion-offer-actions">
+            <a href="https://app.lernfino.com" class="btn btn-primary" data-i18n="conversion.web" lang="en" dir="auto">Start free on the web</a>
+            <a href="../pricing/" class="btn conversion-all-plans" data-i18n="conversion.plans" lang="en" dir="auto">See all plans</a>
+          </div>
+        </div>
+        <div class="conversion-offer-prices">
+          <div class="conversion-price-plan">
+            <h3>Plus</h3>
+            <dl>
+              <div class="conversion-price-row">
+                <dt data-i18n="conversion.firstMonth" lang="en" dir="auto">First month</dt>
+                <dd data-offer-price="plus-monthly" dir="ltr"><s>€9.99</s><strong>€5.00</strong></dd>
               </div>
-            </div>
+              <div class="conversion-price-row">
+                <dt data-i18n="conversion.firstYear" lang="en" dir="auto">First year</dt>
+                <dd data-offer-price="plus-yearly" dir="ltr"><s>€59.99</s><strong>€30.00</strong></dd>
+              </div>
+            </dl>
+          </div>
+          <div class="conversion-price-plan">
+            <h3>Pro</h3>
+            <dl>
+              <div class="conversion-price-row">
+                <dt data-i18n="conversion.firstMonth" lang="en" dir="auto">First month</dt>
+                <dd data-offer-price="pro-monthly" dir="ltr"><s>€19.99</s><strong>€10.00</strong></dd>
+              </div>
+              <div class="conversion-price-row">
+                <dt data-i18n="conversion.firstYear" lang="en" dir="auto">First year</dt>
+                <dd data-offer-price="pro-yearly" dir="ltr"><s>€119.99</s><strong>€60.00</strong></dd>
+              </div>
+            </dl>
           </div>
         </div>
       </div>
     </section>
+    <!-- launch-pricing:end -->
 
     <!-- INTERACTIVE DEMO SECTION -->
     <section class="demo-section" id="demo">
@@ -739,17 +738,13 @@
               </div>
             </div>
 
-            <div class="launch-vip-banner">
-              <span class="vip-icon">📬</span>
-              <div class="vip-text" data-i18n="launch.vipNotice"><strong>50% de desconto de lançamento até 15 de janeiro de 2027</strong> Assinaturas Plus e Pro elegíveis têm 50% de desconto no primeiro período de cobrança. A renovação segue o preço padrão. Consulte a elegibilidade e os preços no pagamento.</div>
-            </div>
           </div>
 
-          <div class="launch-download" id="download">
+          <div class="launch-download">
             <div class="launch-actions">
               <a href="https://app.lernfino.com" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Comece grátis na web</a>
               <a href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener" class="btn btn-secondary btn-lg" data-i18n="store.play">Baixar no Google Play</a>
-              <span class="app-store-status" data-app-store data-i18n="store.apple">App Store (Em análise · Em breve)</span>
+              <a href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">App Store</a>
             </div>
             <a href="../pricing/" class="launch-pricing-link" data-i18n="plans.cta">Ver preços</a>
           </div>
@@ -826,6 +821,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=20261218-v54"></script>
+  <script src="../app.js?v=20261219-v56"></script>
 </body>
 </html>

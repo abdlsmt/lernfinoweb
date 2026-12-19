@@ -30,7 +30,7 @@ const LEGAL_I18N = {
     "meta.seller": "Web satıcısı: Paddle (Merchant of Record)",
 
     // Footer
-    "footer.tagline": "Almancaya açılan sıcak bir sayfa. Google Play’de. Web sürümü çok yakında.",
+    "footer.tagline": "A1–C1 Almanca ve sınav hazırlığı. Web’de, App Store’da ve Google Play’de.",
     "footer.rights": "Tüm hakları saklıdır.",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD ve telc, ilgili sahiplerinin markalarıdır. Lernfino bağımsız bir eğitim platformudur; Goethe-Institut, ÖSD veya telc gGmbH'nin resmî bir materyali, ortağı veya ürünü değildir.",
     "footer.privacy": "Gizlilik Politikası",
@@ -117,7 +117,7 @@ const LEGAL_I18N = {
     "meta.seller": "Web seller: Paddle (Merchant of Record)",
 
     // Footer
-    "footer.tagline": "A warm page opening to German. On Google Play. Web version coming soon.",
+    "footer.tagline": "A1–C1 German and exam practice. Available on the web, App Store and Google Play.",
     "footer.rights": "All rights reserved.",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD and telc are trademarks of their respective owners. Lernfino is an independent learning platform and not official material of the Goethe-Institut, ÖSD or telc gGmbH.",
     "footer.privacy": "Privacy Policy",
@@ -203,7 +203,7 @@ const LEGAL_I18N = {
     "meta.seller": "Verkäufer im Web: Paddle (Merchant of Record)",
 
     // Footer
-    "footer.tagline": "Eine herzliche Seite zur deutschen Sprache. Bei Google Play. Web-Version demnächst.",
+    "footer.tagline": "Deutsch A1–C1 und Prüfungstraining. Im Web, im App Store und bei Google Play.",
     "footer.rights": "Alle Rechte vorbehalten.",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD und telc sind Marken der jeweiligen Inhaber. Lernfino ist ein unabhängiges Bildungsangebot und kein offizielles Prüfungsmaterial des Goethe-Instituts, des ÖSD oder der telc gGmbH.",
     "footer.privacy": "Datenschutz",
@@ -590,10 +590,10 @@ const IMPRINT_ADDRESS_LABELS = {
 let legalCurrentLang = "tr";
 const legalPolicyOriginals = new WeakMap();
 
-function scrollToWaitlistPrivacy() {
-  if (!/^#waitlist-privacy(?:-(?:tr|en|de))?$/.test(window.location.hash)) return;
+function scrollToLaunchNotificationPrivacy() {
+  if (!/^#(?:launch-notification|waitlist)-privacy(?:-(?:tr|en|de))?$/.test(window.location.hash)) return;
   requestAnimationFrame(() => {
-    document.getElementById("waitlist-privacy-" + legalCurrentLang)?.scrollIntoView({ block: "start", behavior: "instant" });
+    document.getElementById("launch-notification-privacy-" + legalCurrentLang)?.scrollIntoView({ block: "start", behavior: "instant" });
   });
 }
 
@@ -725,7 +725,7 @@ function setLegalLanguage(chosen) {
     }
   });
 
-  scrollToWaitlistPrivacy();
+  scrollToLaunchNotificationPrivacy();
 
   // 4. Update dynamic email builder if present on /delete-account
   updateDeleteMailto();
@@ -832,7 +832,7 @@ document.addEventListener("DOMContentLoaded", () => {
     legacyDeleteInput.addEventListener("input", updateDeleteMailto);
   }
 
-  window.addEventListener("hashchange", scrollToWaitlistPrivacy);
+  window.addEventListener("hashchange", scrollToLaunchNotificationPrivacy);
 
   const imprintControl = document.getElementById("imprint-address-control");
   if (imprintControl) {
