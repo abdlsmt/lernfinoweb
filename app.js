@@ -224,8 +224,8 @@ const I18N = {
     "product.ai.label": "Yapay zekâ · AB AI Act md. 50/1",
     "product.health.title": "Sağlık Çalışanlarına Özel Parkur (Beta)",
     "product.health.desc": "Pflege, Altenpflege, Medizin, Ergotherapie ve Physiotherapie için mesleki Almanca çalışın. Doktorlar Pro ve Sınav Pass ile FSP Hasta Simülasyonu’nda hasta görüşmelerini prova edebilir.",
-    "plans.plusPrice": "Aylık 9,99 € · yıllık 59,99 €",
-    "plans.proPrice": "Aylık 19,99 € · yıllık 119,99 €",
+    "plans.plusPrice": "Aylık 9,98 € · yıllık 59,98 €",
+    "plans.proPrice": "Aylık 19,98 € · yıllık 119,98 €",
     "plans.passPrice": "Tek seferlik 34,99 €",
     "store.play": "Google Play’den İndir",
     "store.apple": "App Store"
@@ -451,8 +451,8 @@ const I18N = {
     "product.health.title": "German for Healthcare Professionals (Beta)",
     "product.health.desc": "Practise professional German for Pflege, Altenpflege, Medizin, Ergotherapie and Physiotherapie. Doctors can rehearse FSP patient interviews with Pro or Exam Pass.",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD and telc are trademarks of their respective owners. Lernfino is an independent learning platform and not official material of the Goethe-Institut, ÖSD or telc gGmbH.",
-    "plans.plusPrice": "€9.99 monthly · €59.99 annually",
-    "plans.proPrice": "€19.99 monthly · €119.99 annually",
+    "plans.plusPrice": "€9.98 monthly · €59.98 annually",
+    "plans.proPrice": "€19.98 monthly · €119.98 annually",
     "plans.passPrice": "€34.99 one time",
     "store.play": "Get it on Google Play",
     "store.apple": "App Store"
@@ -669,8 +669,8 @@ const I18N = {
     "footer.refund": "Erstattungsrichtlinie",
     "footer.contact": "support@lernfino.com",
     "footer.disclaimer": "Goethe-Zertifikat, ÖSD und telc sind Marken der jeweiligen Inhaber. Lernfino ist ein unabhängiges Bildungsangebot und kein offizielles Prüfungsmaterial des Goethe-Instituts, des ÖSD oder der telc gGmbH.",
-    "plans.plusPrice": "9,99 € monatlich · 59,99 € jährlich",
-    "plans.proPrice": "19,99 € monatlich · 119,99 € jährlich",
+    "plans.plusPrice": "9,98 € monatlich · 59,98 € jährlich",
+    "plans.proPrice": "19,98 € monatlich · 119,98 € jährlich",
     "plans.passPrice": "Einmalig 34,99 €",
     "store.play": "Bei Google Play herunterladen",
     "store.apple": "App Store"
@@ -2555,11 +2555,12 @@ Object.assign(I18N, {
 /* WEB2-LANGS-END */
 
 /* STOREFRONT-START */
+const WEB_LAUNCH_UNTIL = Date.parse("2027-01-15T23:59:59Z");
 const LAUNCH_PRICES = {
-  "plus-monthly": [999, 499],
-  "plus-yearly": [5999, 2999],
-  "pro-monthly": [1999, 999],
-  "pro-yearly": [11999, 5999]
+  "plus-monthly": [998, 499],
+  "plus-yearly": [5998, 2999],
+  "pro-monthly": [1998, 999],
+  "pro-yearly": [11998, 5999]
 };
 
 function formatLaunchPrices(plan, lang) {
@@ -3286,6 +3287,7 @@ let currentLang = PAGE_LANG && I18N[PAGE_LANG] ? PAGE_LANG : "en";
 let currentLevel = "A1";
 let currentWordKey = "hinter";
 let savedWords = new Set();
+const demoAudioPlayers = new Map();
 let currentAudioPlayer = null;
 let updateAppGallery;
 
@@ -3389,7 +3391,7 @@ function setupAppGallery() {
       card.title.textContent = title;
       card.description.textContent = description;
       card.button.setAttribute("aria-label", `${copy.enlarge} · ${title}`);
-      card.image.src = resolveAssetPath(`./screens/${galleryLang}-${GALLERY_SCREENS[index]}.png?v=20261218-v54`);
+      card.image.src = resolveAssetPath(`./screens/${galleryLang}-${GALLERY_SCREENS[index]}.png?v=20261220-v57`);
     });
     if (dialog.open) updatePreview();
     gallery.hidden = false;
@@ -3399,18 +3401,15 @@ function setupAppGallery() {
 function detectInitialLang() {
   try {
     const params = new URLSearchParams(window.location.search);
-    const qLang = params.get("lang");
-    if (qLang && I18N[qLang.toLowerCase()]) return qLang.toLowerCase();
+    const qLang = params.get("lang")?.toLowerCase();
+    if (Object.hasOwn(I18N, qLang)) return qLang;
   } catch {}
-  if (PAGE_LANG && I18N[PAGE_LANG]) return PAGE_LANG;
+  if (Object.hasOwn(I18N, PAGE_LANG)) return PAGE_LANG;
   return "en";
 }
 
 function switchPageLanguage(lang) {
-  if (!I18N[lang]) return;
-  try {
-    localStorage.setItem("lernfino_web_lang", lang);
-  } catch {}
+  if (!Object.hasOwn(I18N, lang)) return;
   if (PAGE_LANG && lang !== PAGE_LANG && window.location.protocol !== "file:") {
     const hash = window.location.hash || "";
     const target = lang === "en" ? `${ASSET_BASE}/${hash}` : `${ASSET_BASE}/${lang}/${hash}`;
@@ -3420,26 +3419,34 @@ function switchPageLanguage(lang) {
   setLanguage(lang);
 }
 
-function stopAudio() {
-  if (currentAudioPlayer) {
-    currentAudioPlayer.pause();
-    currentAudioPlayer.currentTime = 0;
-    currentAudioPlayer = null;
-  }
-}
-
-function playAudioFile(srcPath, fallbackWord) {
-  stopAudio();
+async function playAudioFile(srcPath, fallbackWord) {
+  let audio = null;
+  let url;
   if (srcPath) {
-    const resolved = resolveAssetPath(srcPath.split("?")[0]);
-    const cleanPath = resolved + "?v=20261209";
-    const audio = new Audio(cleanPath);
-    currentAudioPlayer = audio;
-    audio.play().catch(() => {
-      if (fallbackWord) speakGermanSynthesis(fallbackWord);
-    });
-  } else if (fallbackWord) {
-    speakGermanSynthesis(fallbackWord);
+    url = resolveAssetPath(srcPath.split("?")[0]) + "?v=20261220-v57";
+    audio = demoAudioPlayers.get(url);
+    if (!audio) {
+      audio = new Audio();
+      audio.preload = "none";
+      audio.src = url;
+      demoAudioPlayers.set(url, audio);
+    }
+  }
+
+  if (currentAudioPlayer !== audio) currentAudioPlayer?.pause();
+  currentAudioPlayer = audio;
+  if (!audio) {
+    if (fallbackWord) speakGermanSynthesis(fallbackWord);
+    return;
+  }
+
+  try {
+    if (audio.currentTime > 0) audio.currentTime = 0;
+    await audio.play();
+  } catch (error) {
+    if (error.name === "AbortError" || currentAudioPlayer !== audio) return;
+    if (audio.error && demoAudioPlayers.get(url) === audio) demoAudioPlayers.delete(url);
+    if (fallbackWord) speakGermanSynthesis(fallbackWord);
   }
 }
 
@@ -3457,10 +3464,13 @@ function speakGermanSynthesis(text) {
 }
 
 function setLanguage(lang) {
-  if (!I18N[lang]) return;
+  if (!Object.hasOwn(I18N, lang)) return;
   currentLang = lang;
-  localStorage.setItem("lernfino_web_lang", lang);
+  try {
+    localStorage.setItem("lernfino_web_lang", lang);
+  } catch {}
   document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.title = I18N[lang].pageTitle;
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -3470,6 +3480,11 @@ function setLanguage(lang) {
       el.lang = val === undefined ? "en" : lang;
       el.dir = "auto";
       val ??= I18N.en[key];
+    }
+    if (key.startsWith("plans.") && key.endsWith("Price")) {
+      el.lang = val === undefined ? "en" : lang;
+      el.dir = "ltr";
+      val ??= I18N.en[key].replace(/€(\d+)\.(\d+)/g, "$1,$2 €");
     }
     if (val !== undefined) el.innerHTML = val;
   });
@@ -3551,13 +3566,16 @@ function renderDictionaryCard() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  // The last offer day is inclusive in Europe/Istanbul.
-  if (Date.now() >= Date.parse("2027-01-16T00:00:00+03:00")) {
+  // Use the inclusive UTC deadline from web-billing/contract.ts.
+  if (Date.now() > WEB_LAUNCH_UNTIL) {
     document.querySelectorAll("[data-launch-offer]").forEach((offer) => { offer.hidden = true; });
   }
 
   // Initialize Theme
-  const savedTheme = localStorage.getItem("lernfino_web_theme");
+  let savedTheme;
+  try {
+    savedTheme = localStorage.getItem("lernfino_web_theme");
+  } catch {}
   if (savedTheme === "dark" || savedTheme === "light") {
     document.documentElement.setAttribute("data-theme", savedTheme);
   }
@@ -3568,7 +3586,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const current = document.documentElement.getAttribute("data-theme") || "light";
       const next = current === "light" ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", next);
-      localStorage.setItem("lernfino_web_theme", next);
+      try {
+        localStorage.setItem("lernfino_web_theme", next);
+      } catch {}
     });
   }
 

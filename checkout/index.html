@@ -1,21 +1,23 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <title>Lernfino · Ödeme</title>
-  <link rel="stylesheet" href="../styles.css">
+  <meta name="theme-color" content="#181E29">
+  <title>Lernfino · Checkout</title>
+  <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png">
+  <link rel="stylesheet" href="../styles.css?v=20261220-v57">
 </head>
 <body>
-  <main class="section section-pad" style="min-height:100vh;display:grid;place-items:center;padding:1.5rem">
-    <div class="live-feature-card" style="width:min(100%,32rem);padding:2rem">
-      <a href="../" class="brand-name">Lernfino</a>
-      <h1 id="checkout-title">Lernfino Ödeme</h1>
-      <p id="checkout-status" role="status" aria-atomic="true">Ödeme işlemini Lernfino uygulamasından başlatabilirsiniz.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem">
-        <a id="checkout-pricing" class="btn btn-secondary" href="../pricing/">Fiyatlandırma</a>
-        <a id="checkout-back" class="btn btn-primary" href="https://app.lernfino.com/">Uygulamaya Dön</a>
+  <main class="checkout-page">
+    <div class="live-feature-card checkout-card">
+      <a id="checkout-home" href="../" class="brand-name">Lernfino</a>
+      <h1 id="checkout-title">Checkout</h1>
+      <p id="checkout-status" role="status" aria-atomic="true">Web plans are available to purchase at app.lernfino.com.</p>
+      <div class="checkout-actions">
+        <a id="checkout-pricing" class="btn btn-secondary" href="../pricing/">Pricing</a>
+        <a id="checkout-back" class="btn btn-primary" href="https://app.lernfino.com/">Open in the app</a>
       </div>
     </div>
   </main>
@@ -23,18 +25,76 @@
     (() => {
       const PADDLE_CLIENT_TOKEN = 'live_5603b40fcfec047daa98c4c97da';
       const MEMBERSHIP_URL = 'https://app.lernfino.com/profile#membership';
-      const transactions = new URLSearchParams(window.location.search).getAll('_ptxn');
+      const messages = {
+        en: {
+          title: 'Checkout',
+          pricing: 'Pricing',
+          back: 'Open in the app',
+          direct: 'Web plans are available to purchase at app.lernfino.com.',
+          invalid: "This code didn't work.",
+          unavailable: 'Something went wrong. Try again.',
+          opening: 'Loading…',
+          thanks: 'Thank you!',
+          complete: 'We received your payment. Your plan should unlock in a few minutes.',
+        },
+        tr: {
+          title: 'Ödeme',
+          pricing: 'Fiyatlandırma',
+          back: 'Uygulamaya Dön',
+          direct: 'Ödeme işlemini Lernfino uygulamasından başlatabilirsiniz.',
+          invalid: 'Ödeme bağlantısı geçersiz. Lernfino uygulamasından yeni bir işlem başlatabilirsiniz.',
+          unavailable: 'Ödeme ekranı şu anda açılamıyor. Lernfino uygulamasından tekrar deneyebilirsiniz.',
+          opening: 'Ödeme ekranı açılıyor…',
+          thanks: 'Teşekkürler!',
+          complete: 'Ödemeniz tamamlandı. Üyeliğinize yönlendiriliyorsunuz.',
+          closed: 'Ödeme ekranı kapatıldı. Devam etmek için bu bağlantıyı yeniden açabilirsiniz.',
+        },
+        de: {
+          title: 'Zahlungen',
+          pricing: 'Preise',
+          back: 'In der App öffnen',
+          direct: 'Web-Tarife sind auf app.lernfino.com erhältlich.',
+          invalid: 'Dieser Code hat nicht funktioniert.',
+          unavailable: 'Etwas ist schiefgelaufen. Versuch es erneut.',
+          opening: 'Wird geladen…',
+          thanks: 'Danke!',
+          complete: 'Deine Zahlung ist eingegangen. Dein Tarif sollte in wenigen Minuten freigeschaltet sein.',
+        },
+      };
+      const params = new URLSearchParams(window.location.search);
+      const languageCode = (value) => value?.trim().toLowerCase().split('-')[0];
+      let savedLanguage;
+      try {
+        savedLanguage = localStorage.getItem('lernfino_web_lang');
+      } catch {}
+      const language = [params.get('lang'), savedLanguage, navigator.language]
+        .map(languageCode)
+        .find((code) => Object.hasOwn(messages, code)) ?? 'en';
+      const copy = messages[language];
+      const title = document.getElementById('checkout-title');
       const status = document.getElementById('checkout-status');
+      const pricing = document.getElementById('checkout-pricing');
+      const back = document.getElementById('checkout-back');
 
+      document.documentElement.lang = language;
+      document.title = `Lernfino · ${copy.title}`;
+      title.textContent = copy.title;
+      status.textContent = copy.direct;
+      pricing.textContent = copy.pricing;
+      pricing.href = `../pricing/?lang=${language}`;
+      back.textContent = copy.back;
+      document.getElementById('checkout-home').href = language === 'en' ? '../' : `../${language}/`;
+
+      const transactions = params.getAll('_ptxn');
       if (transactions.length === 0) return;
 
       if (transactions.length !== 1 || !/^txn_[a-z0-9]{26}$/.test(transactions[0])) {
-        status.textContent = 'Ödeme bağlantısı geçersiz. Lernfino uygulamasından yeni bir işlem başlatabilirsiniz.';
+        status.textContent = copy.invalid;
         return;
       }
 
       const showUnavailable = () => {
-        status.textContent = 'Ödeme ekranı şu anda açılamıyor. Lernfino uygulamasından tekrar deneyebilirsiniz.';
+        status.textContent = copy.unavailable;
       };
 
       if (!PADDLE_CLIENT_TOKEN) {
@@ -42,12 +102,9 @@
         return;
       }
 
-      const title = document.getElementById('checkout-title');
-      const pricing = document.getElementById('checkout-pricing');
-      const back = document.getElementById('checkout-back');
       let completed = false;
 
-      status.textContent = 'Ödeme ekranı açılıyor…';
+      status.textContent = copy.opening;
       const script = document.createElement('script');
       script.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
       script.addEventListener('error', showUnavailable);
@@ -61,13 +118,14 @@
           // Paddle.js opens the validated _ptxn payment link during initialization.
           window.Paddle.Initialize({
             token: PADDLE_CLIENT_TOKEN,
+            checkout: { settings: { locale: language } },
             eventCallback(event) {
               if (completed) return;
 
               if (event.name === 'checkout.completed') {
                 completed = true;
-                title.textContent = 'Teşekkürler!';
-                status.textContent = 'Ödemeniz tamamlandı. Üyeliğinize yönlendiriliyorsunuz.';
+                title.textContent = copy.thanks;
+                status.textContent = copy.complete;
                 back.href = MEMBERSHIP_URL;
                 pricing.style.display = 'none';
                 window.setTimeout(() => window.location.replace(MEMBERSHIP_URL), 2500);
@@ -75,7 +133,7 @@
               } else if (event.name === 'checkout.error') {
                 showUnavailable();
               } else if (event.name === 'checkout.closed') {
-                status.textContent = 'Ödeme ekranı kapatıldı. Devam etmek için bu bağlantıyı yeniden açabilirsiniz.';
+                status.textContent = copy.closed ?? copy.direct;
               }
             },
           });

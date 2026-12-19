@@ -1,7 +1,7 @@
 {
   "name": "Lernfino Deutsch",
   "short_name": "Lernfino",
-  "description": "Fino ile her sayfada biraz Almanca — Seviyelendirilmiş sesli hikâyeler, etkileşimli videolar, bağlamsal sözlük ve Goethe/ÖSD sınav hazırlığı.",
+  "description": "Learn German from A1 to C1 with guided lessons, audio stories, a contextual dictionary and exam practice.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FAF7F2",

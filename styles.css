@@ -3692,9 +3692,32 @@ html:has(.app-gallery-dialog[open]) {
   justify-content: center;
   flex-wrap: wrap;
   gap: 10px 18px;
-  margin-top: 18px;
+  margin-block: 18px;
 }
 
 .pricing-launch-offer strong {
   color: var(--gold-ink);
+}
+
+.checkout-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.checkout-card {
+  width: min(100%, 32rem);
+  padding: clamp(1.25rem, 5vw, 2rem);
+}
+
+.checkout-card h1 {
+  margin-block: 0.75rem 0.5rem;
+}
+
+.checkout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-top: 1.25rem;
 }

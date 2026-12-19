@@ -84,7 +84,12 @@ const LEGAL_I18N = {
     "pricing.title": "Fiyatlandırma",
     "pricing.offer": "%50 Lansman Fırsatı · 15 Ocak 2027’ye kadar",
     "pricing.paywall": "Web Planlarını Gör",
-    "pricing.footerTagline": "A1–C1 Almanca ve sınav hazırlığı. Web’de ve Google Play’de.",
+    "pricing.footerTagline": "A1–C1 Almanca ve sınav hazırlığı. Web’de, App Store’da ve Google Play’de.",
+    "pricing.homeLabel": "Lernfino Ana Sayfa",
+    "pricing.menuLabel": "Sayfa Menüsü",
+    "pricing.langLabel": "Dil Seçimi",
+    "pricing.themeLabel": "Temayı Değiştir",
+    "pricing.legalLabel": "Yasal Belgeler",
     "pricing.subtitle": "Lernfino Ücretsiz, Plus, Pro ve 12 haftalık Sınav Pass: kapsamlar, fiyatlar, lansman teklifi, yenileme ve iptal koşulları.",
     "pricing.cardBadge": "LERNFINO PLANLARI VE FİYATLAR",
     "refund.title": "İade Politikası",
@@ -171,7 +176,12 @@ const LEGAL_I18N = {
     "pricing.title": "Pricing",
     "pricing.offer": "50% Launch Offer · Through 15 January 2027",
     "pricing.paywall": "View Web Plans",
-    "pricing.footerTagline": "A1–C1 German and exam practice. Available on the web and Google Play.",
+    "pricing.footerTagline": "A1–C1 German and exam practice. Available on the web, App Store and Google Play.",
+    "pricing.homeLabel": "Lernfino Home",
+    "pricing.menuLabel": "Main Navigation",
+    "pricing.langLabel": "Language Selection",
+    "pricing.themeLabel": "Toggle Theme",
+    "pricing.legalLabel": "Legal Documents",
     "pricing.subtitle": "Lernfino Free, Plus, Pro and the 12-week Exam Pass: what is included, prices, the launch offer, renewal and cancellation terms.",
     "pricing.cardBadge": "LERNFINO PLANS & PRICING",
     "refund.title": "Refund Policy",
@@ -257,7 +267,12 @@ const LEGAL_I18N = {
     "pricing.title": "Preise",
     "pricing.offer": "50 % Startangebot · Bis zum 15. Januar 2027",
     "pricing.paywall": "Web-Tarife ansehen",
-    "pricing.footerTagline": "Deutsch A1–C1 und Prüfungstraining. Im Web und bei Google Play.",
+    "pricing.footerTagline": "Deutsch A1–C1 und Prüfungstraining. Im Web, im App Store und bei Google Play.",
+    "pricing.homeLabel": "Lernfino Startseite",
+    "pricing.menuLabel": "Hauptmenü",
+    "pricing.langLabel": "Sprachauswahl",
+    "pricing.themeLabel": "Theme wechseln",
+    "pricing.legalLabel": "Rechtliche Dokumente",
     "pricing.subtitle": "Lernfino Kostenlos, Plus, Pro und der 12-Wochen-Prüfungs-Pass: Leistungsumfang, Preise, Startangebot, Verlängerung und Kündigung.",
     "pricing.cardBadge": "LERNFINO PLÄNE & PREISE",
     "refund.title": "Erstattungsrichtlinie",
@@ -598,33 +613,30 @@ function scrollToLaunchNotificationPrivacy() {
 }
 
 function detectLegalLang() {
+  const params = new URLSearchParams(window.location.search);
+  const qLang = params.get("lang")?.toLowerCase();
+  if (Object.hasOwn(LEGAL_I18N, qLang) || Object.hasOwn(LEGAL_NOTE_LANGS, qLang)) return qLang;
+
   try {
-    const params = new URLSearchParams(window.location.search);
-    const qLang = params.get("lang");
-    if (qLang && (LEGAL_I18N[qLang.toLowerCase()] || LEGAL_NOTE_LANGS[qLang.toLowerCase()])) {
-      return qLang.toLowerCase();
-    }
+    const saved = localStorage.getItem("lernfino_web_lang");
+    if (Object.hasOwn(LEGAL_I18N, saved) || Object.hasOwn(LEGAL_NOTE_LANGS, saved)) return saved;
   } catch {}
 
-  const saved = localStorage.getItem("lernfino_web_lang");
-  if (saved && (LEGAL_I18N[saved] || LEGAL_NOTE_LANGS[saved])) return saved;
-
-  const nav = (navigator.language || "en").toLowerCase();
-  if (nav.startsWith("tr")) return "tr";
-  if (nav.startsWith("de")) return "de";
-  if (nav.startsWith("en")) return "en";
-  return "en";
+  const nav = navigator.language?.toLowerCase().split("-")[0];
+  return Object.hasOwn(LEGAL_I18N, nav) ? nav : "en";
 }
 
 function setLegalLanguage(chosen) {
-  const isNote = !LEGAL_I18N[chosen] && !!LEGAL_NOTE_LANGS[chosen];
-  if (!LEGAL_I18N[chosen] && !isNote) return;
+  const isNote = Object.hasOwn(LEGAL_NOTE_LANGS, chosen);
+  if (!Object.hasOwn(LEGAL_I18N, chosen) && !isNote) return;
   const lang = isNote ? "en" : chosen;
   const policyBlocks = document.querySelectorAll("[data-legal-translation]");
   const policyTranslations = policyBlocks.length ? LEGAL_POLICY_TRANSLATIONS[chosen] : undefined;
   const direction = chosen === "ar" ? "rtl" : "ltr";
   legalCurrentLang = lang;
-  localStorage.setItem("lernfino_web_lang", chosen);
+  try {
+    localStorage.setItem("lernfino_web_lang", chosen);
+  } catch {}
   document.documentElement.lang = chosen;
   // Keep the English layout and apply text direction to each translated block.
   document.documentElement.dir = "ltr";
@@ -702,6 +714,13 @@ function setLegalLanguage(chosen) {
     }
   });
 
+  const title = document.querySelector(".legal-page-header h1[data-i18n]");
+  if (title) document.title = `${title.textContent.trim()} — Lernfino`;
+
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+    el.setAttribute("aria-label", LEGAL_I18N[lang][el.dataset.i18nAriaLabel]);
+  });
+
   // 2. Toggle active language buttons
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     const active = btn.getAttribute("data-lang") === chosen;
@@ -765,8 +784,18 @@ function updateDeleteMailto() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  const launchUntil = document.documentElement.dataset.launchUntil;
+  if (launchUntil && Date.now() > Date.parse(launchUntil)) {
+    document.querySelectorAll("[data-launch-offer]").forEach((offer) => { offer.hidden = true; });
+    document.querySelectorAll("[data-launch-prices] tr").forEach((row) => { row.cells[3].hidden = true; });
+    document.querySelectorAll("[data-launch-plan] s").forEach((price) => { price.replaceWith(price.textContent); });
+  }
+
   // 1. Theme Initialization
-  const savedTheme = localStorage.getItem("lernfino_web_theme");
+  let savedTheme;
+  try {
+    savedTheme = localStorage.getItem("lernfino_web_theme");
+  } catch {}
   if (savedTheme === "dark" || savedTheme === "light") {
     document.documentElement.setAttribute("data-theme", savedTheme);
   }
@@ -777,7 +806,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const current = document.documentElement.getAttribute("data-theme") || "light";
       const next = current === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
-      localStorage.setItem("lernfino_web_theme", next);
+      try {
+        localStorage.setItem("lernfino_web_theme", next);
+      } catch {}
     });
   }
 
