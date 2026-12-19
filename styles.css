@@ -490,9 +490,11 @@ h2[id^="launch-notification-privacy-"] {
 .conversion-preview {
   position: relative;
   isolation: isolate;
+  display: grid;
   grid-area: preview;
   align-self: center;
   min-width: 0;
+  min-height: 306px;
   width: 100%;
   aspect-ratio: 1.41;
   overflow: hidden;
@@ -516,59 +518,97 @@ h2[id^="launch-notification-privacy-"] {
   content: "";
 }
 
-.preview-browser {
-  position: absolute;
-  inset: 11% 21% 9% 6%;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  border: 1px solid #fff9e6;
-  border-radius: clamp(10px, 1.8vw, 16px);
-  background: #f8f3ec;
-  box-shadow: 0 16px 36px #61281566;
+.preview-showcase {
+  display: grid;
+  grid-template-rows: auto minmax(132px, 1fr) auto;
+  width: 59%;
+  margin-left: 3%;
+  padding-block: 15px;
+  gap: 8px;
 }
 
-.preview-browser-bar {
+.preview-mascot {
   position: relative;
   display: grid;
-  flex: none;
   place-items: center;
-  min-height: clamp(22px, 3vw, 32px);
-  border-bottom: 1px solid #e9dfd0;
-  background: #fffaf2;
-  color: #494150;
-  font-size: clamp(8px, 1.1vw, 11px);
-  font-weight: 700;
-}
-
-.preview-browser-dots {
-  position: absolute;
-  left: 9px;
-  display: flex;
-  gap: 3px;
-}
-
-.preview-browser-dots i {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #d5c6ba;
-}
-
-.preview-browser-dots i:first-child {
-  background: #e89369;
-}
-
-.preview-browser-screen {
   min-height: 0;
-  flex: 1;
-  overflow: hidden;
 }
 
-.preview-browser-screen img {
+.preview-mascot::before {
+  position: absolute;
+  inset: 4% 12%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #fff4cc 10%, #ffdf95aa 48%, #ffdf9500 72%);
+  content: "";
+}
+
+.preview-mascot img {
+  position: absolute;
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 9px 7px #7f3d2460);
+}
+
+.preview-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 7px;
+}
+
+.preview-badges-top {
+  justify-content: space-around;
+}
+
+.preview-badge {
+  max-width: 100%;
+  padding: 5px 9px;
+  border: 1px solid #fff9e9;
+  border-radius: 999px;
+  background: #fff9eb;
+  color: #532b28;
+  box-shadow: 0 4px 10px #75391725;
+  font-size: clamp(11px, 1.1vw, 13px);
+  font-weight: 750;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: anywhere;
+  animation: float 4.8s ease-in-out infinite;
+}
+
+.preview-badge-level {
+  padding-inline: 12px;
+  border-color: #473247;
+  background: #392739;
+  color: #fff2d7;
+}
+
+.preview-badge-languages {
+  background: #fff0ba;
+  animation-delay: -1.2s;
+}
+
+.preview-badge-exams {
+  background: #ffebd8;
+  animation-delay: -2s;
+}
+
+.preview-badge-roleplay {
+  background: #fce7ec;
+  animation-delay: -3.4s;
+}
+
+.preview-badge-practice {
+  background: #edf0ff;
+  animation-delay: -0.6s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
 }
 
 .preview-phone {
@@ -888,10 +928,6 @@ h2[id^="launch-notification-privacy-"] {
     max-width: 51ch;
   }
 
-  .preview-browser {
-    inset: 9% 23% 8% 7%;
-  }
-
   .preview-phone {
     top: 11%;
     right: 9%;
@@ -938,7 +974,24 @@ h2[id^="launch-notification-privacy-"] {
   }
 
   .conversion-preview {
-    aspect-ratio: 1.86;
+    min-height: max(306px, 70vw);
+    aspect-ratio: auto;
+  }
+
+  .preview-showcase {
+    width: auto;
+    margin-left: 0;
+    grid-template-columns: minmax(0, 61fr) minmax(0, 39fr);
+  }
+
+  .preview-badges-top,
+  .preview-mascot {
+    grid-column: 1;
+  }
+
+  .preview-badges-bottom {
+    grid-column: 1 / -1;
+    padding-inline: 12px;
   }
 
   .conversion-actions {
@@ -964,6 +1017,10 @@ h2[id^="launch-notification-privacy-"] {
   .conversion-store {
     transition: none;
   }
+
+  .preview-badge {
+    animation: none;
+  }
 }
 
 @media (max-width: 360px) {
@@ -984,8 +1041,8 @@ h2[id^="launch-notification-privacy-"] {
     line-height: 1.43;
   }
 
-  .conversion-preview {
-    aspect-ratio: 2.18;
+  .preview-showcase {
+    grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
   }
 
   .preview-phone {

@@ -11,7 +11,7 @@ const I18N = {
     "conversion.kicker": "A1–C1 Almanca ve sınav hazırlığı",
     "conversion.title": "Almanca öğren.<br><em>Sınava hazırlan.</em>",
     "conversion.subtitle": "Rehberli derslerle öğren, süreli denemelerle sınava hazırlan. İlk dersini tarayıcında dene.",
-    "conversion.preview": "Tarayıcı ve telefon önizlemelerinde Lernfino öğrenme yolu ve sınav denemeleri",
+    "conversion.preview": "Öğrenme yolu",
     "conversion.web": "Web’de hemen ücretsiz başla",
     "conversion.webNote": "İlk ders · kurulum gerekmez",
     "conversion.appleBadge": "İndirin",
@@ -238,7 +238,7 @@ const I18N = {
     "conversion.kicker": "A1–C1 German & exam prep",
     "conversion.title": "Learn German.<br><em>Get exam-ready.</em>",
     "conversion.subtitle": "Learn with guided lessons and timed mock exams. Try your first lesson right in your browser.",
-    "conversion.preview": "Lernfino’s learning path and mock exams in browser and phone previews",
+    "conversion.preview": "Learning path",
     "conversion.web": "Start free on the web",
     "conversion.webNote": "First lesson · no install",
     "conversion.appleBadge": "Download on the",
@@ -465,7 +465,7 @@ const I18N = {
     "conversion.kicker": "Deutsch A1–C1 und Prüfungstraining",
     "conversion.title": "Deutsch lernen.<br><em>Fit für die Prüfung.</em>",
     "conversion.subtitle": "Lerne mit geführten Lektionen und Probeprüfungen auf Zeit. Starte im Browser mit deiner ersten Lektion.",
-    "conversion.preview": "Browser- und Smartphone-Vorschau mit Lernpfad und Probeprüfungen von Lernfino",
+    "conversion.preview": "Lernpfad",
     "conversion.web": "Jetzt kostenlos im Browser starten",
     "conversion.webNote": "Erste Lektion · ohne Installation",
     "conversion.appleBadge": "Laden im",
@@ -2554,6 +2554,29 @@ Object.assign(I18N, {
 });
 /* WEB2-LANGS-END */
 
+/* STOREFRONT-START */
+const LAUNCH_PRICES = {
+  "plus-monthly": [999, 499],
+  "plus-yearly": [5999, 2999],
+  "pro-monthly": [1999, 999],
+  "pro-yearly": [11999, 5999]
+};
+
+function formatLaunchPrices(plan, lang) {
+  return LAUNCH_PRICES[plan].map((cents) => {
+    const amount = (cents / 100).toFixed(2);
+    return lang === "en" ? `€${amount}` : `${amount.replace(".", ",")} €`;
+  });
+}
+
+for (const dictionary of Object.values(I18N)) {
+  const languageCopy = dictionary["f3.b5"];
+  dictionary["conversion.previewLanguages"] =
+    dictionary["conversion.proofLanguages"] ?? languageCopy.match(/<strong>(.*?)\s*[:：]<\/strong>/)?.[1] ?? languageCopy;
+  dictionary["conversion.previewPractice"] = dictionary["more.m4Title"] ?? dictionary["demo.modeRead"];
+}
+/* STOREFRONT-END */
+
 /* Real Book Sentences and Audio across A1 - B2 from our project */
 const DEMO_LEVELS = {
   A1: {
@@ -3449,6 +3472,12 @@ function setLanguage(lang) {
       val ??= I18N.en[key];
     }
     if (val !== undefined) el.innerHTML = val;
+  });
+
+  document.querySelectorAll("[data-offer-price]").forEach((price) => {
+    const [regular, offer] = formatLaunchPrices(price.dataset.offerPrice, lang);
+    price.querySelector("s").textContent = regular;
+    price.querySelector("strong").textContent = offer;
   });
 
   // Update language button active states
