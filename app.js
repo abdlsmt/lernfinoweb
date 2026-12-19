@@ -3132,7 +3132,7 @@ const ASSET_BASE = (document.documentElement.getAttribute("data-base") || ".").r
 const PAGE_LANG = (document.documentElement.getAttribute("data-page-lang") || "").toLowerCase();
 
 // Set the approved App Store listing URL to activate all three links.
-const APP_STORE_URL = "";
+const APP_STORE_URL = "https://apps.apple.com/app/id6832246679";
 
 const GALLERY_SCREENS = [
   "01-ogrenme-yolu",
