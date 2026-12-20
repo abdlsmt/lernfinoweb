@@ -47,7 +47,7 @@ const I18N = {
     "compare.c4Title": "Canlı Düello",
     "compare.c4Desc": "Karma Arena’da oynayın, arkadaşınızı davet edin ve rövanş yapın.",
     "compare.c5Title": "Bağımsız sınav denemeleri",
-    "compare.c5Desc": "Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule ve TestDaF’a hazırlanın. İsteğe bağlı yapay zekâ yazma ve konuşma değerlendirmesi alın, sonuç ekranından kelime kaydedin.",
+    "compare.c5Desc": "Goethe, telc, ÖSD, DTZ, Goethe C1 ve telc C1 Hochschule’ye hazırlanın. İsteğe bağlı yapay zekâ yazma ve konuşma değerlendirmesi alın, sonuç ekranından kelime kaydedin.",
     "compare.c6Title": "Fino yapay zekâ asistanı",
     "compare.c6Desc": "Fino’ya sırada ne çalışacağınızı veya uygulamada bir özelliği nerede bulacağınızı sorun.",
     "more.eyebrow": "EK ÇALIŞMA ARAÇLARI",
@@ -69,11 +69,11 @@ const I18N = {
     "plans.title": "Ücretsiz Başlayın, Daha Fazlasını İstediğinizde Yükseltin",
     "plans.subtitle": "Uygun Plus ve Pro aboneliklerinde ilk fatura dönemine %50 lansman indirimi uygulanır. İlk ödeme, yenileme ve iptal koşullarını Fiyatlandırma sayfasında inceleyin.",
     "plans.freeTitle": "Ücretsiz",
-    "plans.freeDesc": "A1 ile başlayın, üst seviyelerden seçili üniteleri ve kitap bölümlerini deneyin. Günlük pratik sınırları geçerlidir. Hesap başına 2 yapay zekâ yazma ve 2 konuşma değerlendirmesi dâhil. Reklam gösterilebilir.",
+    "plans.freeDesc": "A1 ile başlayın ve üst seviyelerden seçili üniteleri deneyin. Mobil uygulamada A2, B1 ve B2 seviyelerinin her birinde günde 1 tam kitap, webde ise seçili kitap önizlemeleri sunulur. Günlük pratik sınırları geçerlidir. Hesap başına 2 yapay zekâ yazma ve 2 konuşma değerlendirmesi dâhil. Reklam gösterilebilir.",
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "A1–C1 öğrenme yolunun tamamına, kitaplara, Almanya’da Hayat senaryolarına ve temel sınav denemelerine reklamsız erişin. Ayda 5 yapay zekâ yazma ve 2 konuşma değerlendirmesi dâhil.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Goethe C1 ve telc C1 Hochschule sınavlarının tamamına, TestDaF’a, FSP Hasta Simülasyonu’na ve Canlı Yapay Zekâ Konuşma Partneri’ne erişin. Ayda 45 yapay zekâ yazma ve 15 konuşma değerlendirmesi.",
+    "plans.proDesc": "Goethe C1 ve telc C1 Hochschule sınavlarının tamamına, FSP Hasta Simülasyonu’na ve Canlı Yapay Zekâ Konuşma Partneri’ne erişin. Ayda 45 yapay zekâ yazma ve 15 konuşma değerlendirmesi.",
     "plans.passTitle": "Sınav Pass",
     "plans.passDesc": "12 hafta boyunca reklamsız Pro erişimi ve toplam 120 yapay zekâ yazma ile 40 konuşma değerlendirmesi içerir. Sınav Pass otomatik yenilenmez.",
     "plans.cta": "Fiyatlandırmayı Gör",
@@ -88,7 +88,7 @@ const I18N = {
     "hero.stat1Sub": "Diyalog, hikâye, kelime ve gramer",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Bağımsız sınav hazırlığı",
-    "hero.stat2Sub": "Goethe, telc, ÖSD, DTZ, telc C1 Hochschule ve TestDaF için bağımsız hazırlık",
+    "hero.stat2Sub": "Goethe, telc, ÖSD, DTZ, Goethe C1 ve telc C1 Hochschule için bağımsız hazırlık",
     "hero.stat3Label": "Çok dilli uygulama",
     "hero.stat3Sub": "Türkçe, İngilizce ve Almanca arayüz seçenekleri de sunulur.",
     "hero.floatLevels": "Seviyeli hikâyeler",
@@ -149,7 +149,7 @@ const I18N = {
 
     "f4.badge": "BAĞIMSIZ SINAV HAZIRLIĞI",
     "f4.title": "Denemeler ve sınav alıştırmaları",
-    "f4.desc": "Goethe, telc, ÖSD, DTZ, C1 ve TestDaF için bağımsız sınav formatında çalışma.",
+    "f4.desc": "Goethe, telc, ÖSD, DTZ, Goethe C1 ve telc C1 Hochschule için bağımsız sınav formatında çalışma.",
     "f4.b1": "Okuma ve dinleme denemeleri",
     "f4.b2": "Yazma ve konuşma görevleri",
     "f4.b3": "Kelime ve gramer için hedefli alıştırma setleri",
@@ -194,7 +194,7 @@ const I18N = {
     "launch.card2Desc": "Pflege, Altenpflege, Medizin, Ergotherapie ve Physiotherapie alanlarını keşfedin. FSP Hasta Simülasyonu Pro ve Sınav Pass’e dâhil.",
     "launch.card3Tag": "Bağımsız çalışma",
     "launch.card3Title": "Sınav denemeleri",
-    "launch.card3Desc": "Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule ve TestDaF’a bağımsız denemeler ve isteğe bağlı yapay zekâ yazma ve konuşma değerlendirmesiyle hazırlanın.",
+    "launch.card3Desc": "Goethe, telc, ÖSD, DTZ, Goethe C1 ve telc C1 Hochschule’ye bağımsız denemeler ve isteğe bağlı yapay zekâ yazma ve konuşma değerlendirmesiyle hazırlanın.",
     "launch.card4Tag": "Öğrenme araçları",
     "launch.card4Title": "Fino ile pratik",
     "launch.card4Desc": "Fino yapay zekâ asistanından yardım alın, kitap okuyucuda tek dokunuşla sözlüğü açın veya podcast ve Kulaklık Modu ile yoldayken dinleyin.",
@@ -216,7 +216,7 @@ const I18N = {
     "footer.refund": "İade Politikası",
     "footer.contact": "Destek ekibine yazın",
     "product.exams.title": "Bağımsız Sınav Hazırlığı",
-    "product.exams.desc": "Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule ve TestDaF’a hazırlanın. Sınav süreleri, Wortkasten kelime kutuları ve dinleme tekrar kurallarıyla çalışın. Deneme arşivi yeni setlerle düzenli olarak büyür.",
+    "product.exams.desc": "Goethe, telc, ÖSD, DTZ, Goethe C1 ve telc C1 Hochschule’ye hazırlanın. Sınav süreleri, Wortkasten kelime kutuları ve dinleme tekrar kurallarıyla çalışın. Deneme arşivi yeni setlerle düzenli olarak büyür.",
     "product.learning.title": "A1–C1 Tam Öğrenme Yolu",
     "product.learning.desc": "A1’den C1’e diyalog, hikâye, kelime ve dilbilgisi çalışın. Bağlamsal sözlükteki kelimeleri kaydedip aralıklı tekrarla pekiştirin. Oyunlarda, Almanya’da Hayat senaryolarında ve Canlı Düello’da öğrendiklerinizi kullanın.",
     "product.ai.title": "Yapay Zekâ Yazma, Konuşma ve Fino",
@@ -274,7 +274,7 @@ const I18N = {
     "compare.c4Title": "Live Duel",
     "compare.c4Desc": "Play in Mixed Arena, invite a friend and play a rematch.",
     "compare.c5Title": "Independent mock exams",
-    "compare.c5Desc": "Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule and TestDaF. Get optional AI writing and speaking feedback and save vocabulary from the results.",
+    "compare.c5Desc": "Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule. Get optional AI writing and speaking feedback and save vocabulary from the results.",
     "compare.c6Title": "Fino AI assistant",
     "compare.c6Desc": "Ask Fino what to study next or where to find a feature in the app.",
     "more.eyebrow": "MORE STUDY TOOLS",
@@ -296,11 +296,11 @@ const I18N = {
     "plans.title": "Start Free, Upgrade When You Want More",
     "plans.subtitle": "Eligible Plus and Pro subscriptions get 50% off the first billing period. See Pricing for the first payment, renewal and cancellation terms.",
     "plans.freeTitle": "Free",
-    "plans.freeDesc": "Start with A1 and try selected higher-level units and book chapters. Daily practice limits apply. Includes 2 AI writing and 2 AI speaking evaluations per account. May show ads.",
+    "plans.freeDesc": "Start with A1 and try selected higher-level units. Get 1 full book per day at each of A2, B1 and B2 on mobile and selected book previews on web. Daily practice limits apply. Includes 2 AI writing and 2 AI speaking evaluations per account. May show ads.",
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Study ad-free with the full A1–C1 learning path, books, Life in Germany scenarios and core mock exams. Includes 5 AI writing and 2 AI speaking evaluations per month.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Take on the full Goethe C1 and telc C1 Hochschule exams, TestDaF, FSP Patient Simulation and the Live AI Speaking Partner. Includes 45 AI writing and 15 AI speaking evaluations per month.",
+    "plans.proDesc": "Take on the full Goethe C1 and telc C1 Hochschule exams, FSP Patient Simulation and the Live AI Speaking Partner. Includes 45 AI writing and 15 AI speaking evaluations per month.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Get 12 weeks of ad-free Pro access with 120 AI writing and 40 AI speaking evaluations in total. The pass does not renew.",
     "plans.cta": "See Pricing",
@@ -315,7 +315,7 @@ const I18N = {
     "hero.stat1Sub": "Dialogues, stories, vocabulary and grammar",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Independent exam practice",
-    "hero.stat2Sub": "Independent prep for Goethe, telc, ÖSD, DTZ, telc C1 Hochschule and TestDaF",
+    "hero.stat2Sub": "Independent prep for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule",
     "hero.stat3Label": "Multilingual app",
     "hero.stat3Sub": "Interface options include English, Turkish and German.",
     "hero.floatLevels": "Graded stories",
@@ -376,7 +376,7 @@ const I18N = {
 
     "f4.badge": "INDEPENDENT EXAM PRACTICE",
     "f4.title": "Mock exams and practice sets",
-    "f4.desc": "Independent exam-format practice for Goethe, telc, ÖSD, DTZ, C1 and TestDaF.",
+    "f4.desc": "Independent exam-format practice for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule.",
     "f4.b1": "Reading and listening mock exams",
     "f4.b2": "Writing and speaking tasks",
     "f4.b3": "Targeted vocabulary and grammar exercises",
@@ -421,7 +421,7 @@ const I18N = {
     "launch.card2Desc": "Explore Pflege, Altenpflege, Medizin, Ergotherapie and Physiotherapie. FSP Patient Simulation is included in Pro and Exam Pass.",
     "launch.card3Tag": "Independent practice",
     "launch.card3Title": "Mock exams",
-    "launch.card3Desc": "Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule and TestDaF with independent practice and optional AI writing and speaking feedback.",
+    "launch.card3Desc": "Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule with independent practice and optional AI writing and speaking feedback.",
     "launch.card4Tag": "Study tools",
     "launch.card4Title": "Practise with Fino",
     "launch.card4Desc": "Ask the Fino AI assistant for help, look up words in the book reader with one tap or listen to podcasts and use Commute Mode on the go.",
@@ -442,7 +442,7 @@ const I18N = {
     "footer.refund": "Refund Policy",
     "footer.contact": "Contact support",
     "product.exams.title": "Independent Exam Practice",
-    "product.exams.desc": "Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule and TestDaF. Practise with exam time limits, word banks and listening replay rules. The archive grows regularly with new sets.",
+    "product.exams.desc": "Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule. Practise with exam time limits, word banks and listening replay rules. The archive grows regularly with new sets.",
     "product.learning.title": "Complete A1–C1 Learning Path",
     "product.learning.desc": "Learn from A1 through C1 with dialogues, stories, vocabulary and grammar. Save words from the contextual dictionary, review them with spaced repetition and put them into practice in games, Life in Germany scenarios and Live Duel.",
     "product.ai.title": "AI Writing, Speaking and Fino",
@@ -501,7 +501,7 @@ const I18N = {
     "compare.c4Title": "Live-Duell",
     "compare.c4Desc": "Spielen Sie in der gemischten Arena, laden Sie Freunde ein und treten Sie zur Revanche an.",
     "compare.c5Title": "Unabhängige Probeprüfungen",
-    "compare.c5Desc": "Üben Sie für Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule und TestDaF. Nutzen Sie optionales KI-Feedback zu Schreiben und Sprechen und speichern Sie Wörter aus der Ergebnisauswertung.",
+    "compare.c5Desc": "Üben Sie für Goethe, telc, ÖSD, DTZ, Goethe C1 und telc C1 Hochschule. Nutzen Sie optionales KI-Feedback zu Schreiben und Sprechen und speichern Sie Wörter aus der Ergebnisauswertung.",
     "compare.c6Title": "KI-Assistent Fino",
     "compare.c6Desc": "Fragen Sie Fino, was Sie als Nächstes lernen können oder wo Sie eine Funktion in der App finden.",
     "more.eyebrow": "WEITERE LERNWERKZEUGE",
@@ -523,11 +523,11 @@ const I18N = {
     "plans.title": "Kostenlos starten, upgraden, wenn du mehr willst",
     "plans.subtitle": "Für berechtigte Plus- und Pro-Abos gibt es zum Start 50 % Rabatt auf den ersten Abrechnungszeitraum. Auf der Preisseite finden Sie die erste Zahlung sowie die Bedingungen für Verlängerung und Kündigung.",
     "plans.freeTitle": "Kostenlos",
-    "plans.freeDesc": "Beginnen Sie mit A1 und probieren Sie ausgewählte Einheiten und Buchkapitel auf höheren Niveaus aus. Es gelten tägliche Übungslimits. Je Konto sind 2 KI-Auswertungen für Schreiben und 2 für Sprechen enthalten. Werbung kann angezeigt werden.",
+    "plans.freeDesc": "Beginnen Sie mit A1 und probieren Sie ausgewählte Einheiten auf höheren Niveaus aus. Lesen Sie in der App auf den Niveaus A2, B1 und B2 jeweils 1 komplettes Buch pro Tag und sehen Sie sich ausgewählte Buchvorschauen im Web an. Es gelten tägliche Übungslimits. Je Konto sind 2 KI-Auswertungen für Schreiben und 2 für Sprechen enthalten. Werbung kann angezeigt werden.",
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Werbefreies Lernen mit dem vollständigen Lernpfad A1–C1, Büchern, Szenarien zu „Leben in Deutschland“ und grundlegenden Probeprüfungen. Pro Monat sind 5 KI-Auswertungen für Schreiben und 2 für Sprechen enthalten.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Enthält vollständige Prüfungen für Goethe C1 und telc C1 Hochschule, TestDaF, die FSP-Patientensimulation und den Live-KI-Sprechpartner. Pro Monat sind 45 KI-Auswertungen für Schreiben und 15 für Sprechen enthalten.",
+    "plans.proDesc": "Enthält vollständige Prüfungen für Goethe C1 und telc C1 Hochschule, die FSP-Patientensimulation und den Live-KI-Sprechpartner. Pro Monat sind 45 KI-Auswertungen für Schreiben und 15 für Sprechen enthalten.",
     "plans.passTitle": "Prüfungspass",
     "plans.passDesc": "Einmalzahlung für 12 Wochen werbefreien Pro-Zugang mit insgesamt 120 Schreiben- und 40 Sprechen-KI-Auswertungen. Verlängert sich nicht automatisch.",
     "plans.cta": "Preise ansehen",
@@ -542,7 +542,7 @@ const I18N = {
     "hero.stat1Sub": "Dialoge, Geschichten, Wortschatz und Grammatik",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Unabhängiges Prüfungstraining",
-    "hero.stat2Sub": "Unabhängige Vorbereitung auf Goethe, telc, ÖSD, DTZ, telc C1 Hochschule und TestDaF",
+    "hero.stat2Sub": "Unabhängige Vorbereitung auf Goethe, telc, ÖSD, DTZ, Goethe C1 und telc C1 Hochschule",
     "hero.stat3Label": "Mehrsprachige App",
     "hero.stat3Sub": "Unter anderem auf Deutsch, Englisch und Türkisch verfügbar.",
     "hero.floatLevels": "Geschichten nach Niveau",
@@ -603,7 +603,7 @@ const I18N = {
 
     "f4.badge": "UNABHÄNGIGE PRÜFUNGSVORBEREITUNG",
     "f4.title": "Probeprüfungen und Übungssätze",
-    "f4.desc": "Unabhängiges Training im Prüfungsformat für Goethe, telc, ÖSD, DTZ, C1 und TestDaF.",
+    "f4.desc": "Unabhängiges Training im Prüfungsformat für Goethe, telc, ÖSD, DTZ, Goethe C1 und telc C1 Hochschule.",
     "f4.b1": "Probeprüfungen zum Lesen und Hören",
     "f4.b2": "Aufgaben zum Schreiben und Sprechen",
     "f4.b3": "Gezielte Übungen zu Wortschatz und Grammatik",
@@ -648,7 +648,7 @@ const I18N = {
     "launch.card2Desc": "Pflege, Altenpflege, Medizin, Ergotherapie, Physiotherapie und FSP.",
     "launch.card3Tag": "Unabhängiges Training",
     "launch.card3Title": "Probeprüfungen",
-    "launch.card3Desc": "Üben Sie für Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule und TestDaF mit unabhängigen Probeprüfungen und optionalem KI-Feedback zu Schreiben und Sprechen.",
+    "launch.card3Desc": "Üben Sie für Goethe, telc, ÖSD, DTZ, Goethe C1 und telc C1 Hochschule mit unabhängigen Probeprüfungen und optionalem KI-Feedback zu Schreiben und Sprechen.",
     "launch.card4Tag": "Lernwerkzeuge",
     "launch.card4Title": "Mit Fino üben",
     "launch.card4Desc": "Fragen Sie den KI-Assistenten Fino, öffnen Sie beim Lesen das Wörterbuch mit einem Tipp oder hören Sie Podcasts und nutzen Sie unterwegs den Kopfhörermodus.",
@@ -675,7 +675,7 @@ const I18N = {
     "store.play": "Bei Google Play herunterladen",
     "store.apple": "App Store",
     "product.exams.title": "Unabhängiges Prüfungstraining",
-    "product.exams.desc": "Bereiten Sie sich auf Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule und TestDaF vor. Üben Sie mit Prüfungszeitlimits, Wortkästen und Regeln zur Hörwiederholung. Das Archiv wächst regelmäßig um neue Sets.",
+    "product.exams.desc": "Bereiten Sie sich auf Goethe, telc, ÖSD, DTZ, Goethe C1 und telc C1 Hochschule vor. Üben Sie mit Prüfungszeitlimits, Wortkästen und Regeln zur Hörwiederholung. Das Archiv wächst regelmäßig um neue Sets.",
     "product.learning.title": "Vollständiger Lernpfad A1–C1",
     "product.learning.desc": "Lernen Sie von A1 bis C1 mit Dialogen, Geschichten, Wortschatz und Grammatik. Speichern Sie Wörter aus dem Kontextwörterbuch, wiederholen Sie sie per Spaced Repetition und wenden Sie sie in Spielen, Szenarien zu „Leben in Deutschland“ und im Live-Duell an.",
     "product.ai.title": "KI-Schreiben, KI-Sprechen und Fino",
@@ -723,7 +723,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Diccionario contextual con audio de palabras",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Cientos de módulos en formatos oficiales de examen",
-    "hero.stat2Sub": "Preparación independiente para Goethe, telc, ÖSD, DTZ, telc C1 Hochschule y TestDaF",
+    "hero.stat2Sub": "Preparación independiente para Goethe, telc, ÖSD, DTZ, Goethe C1 y telc C1 Hochschule",
 
     "hero.stat3Num": "Formato",
     "hero.stat3Label": "Formato Goethe y ÖSD",
@@ -887,7 +887,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Estudia sin anuncios con toda la ruta de aprendizaje A1–C1, libros, escenarios de Vida en Alemania y simulacros de examen principales. Incluye 5 evaluaciones de escritura con IA y 2 de expresión oral con IA al mes.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Accede a los exámenes completos Goethe C1 y telc C1 Hochschule, TestDaF, la Simulación de Pacientes FSP y el Compañero de Conversación IA en vivo. Incluye 45 evaluaciones de escritura con IA y 15 de expresión oral con IA al mes.",
+    "plans.proDesc": "Accede a los exámenes completos Goethe C1 y telc C1 Hochschule, la Simulación de Pacientes FSP y el Compañero de Conversación IA en vivo. Incluye 45 evaluaciones de escritura con IA y 15 de expresión oral con IA al mes.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Obtén 12 semanas de acceso Pro sin anuncios con un total de 120 evaluaciones de escritura con IA y 40 de expresión oral con IA. El pase no se renueva.",
     "f5.title": "Alemán para el sector sanitario (Beta)",
@@ -895,7 +895,7 @@ Object.assign(I18N, {
     "f6.title": "Duelo en vivo y juegos",
     "f6.desc": "Compite en la Arena Mixta, invita a un amigo o juega la revancha. Practica por tu cuenta con juegos de palabras o usa Fino para encontrar tu próxima lección.",
     "product.exams.title": "Práctica de exámenes independiente",
-    "product.exams.desc": "Prepárate para Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule y TestDaF. Practica con límites de tiempo de examen, bancos de palabras y reglas de repetición de audio. El archivo crece regularmente con nuevos sets.",
+    "product.exams.desc": "Prepárate para Goethe, telc, ÖSD, DTZ, Goethe C1 y telc C1 Hochschule. Practica con límites de tiempo de examen, bancos de palabras y reglas de repetición de audio. El archivo crece regularmente con nuevos sets.",
     "product.learning.title": "Ruta de aprendizaje completa A1–C1",
     "product.learning.desc": "Aprende de A1 a C1 con diálogos, historias, vocabulario y gramática. Guarda palabras del diccionario contextual, repásalas con repetición espaciada y ponlas en práctica en juegos, escenarios de Vida en Alemania y Duelo en vivo.",
     "product.ai.title": "Escritura, expresión oral con IA y Fino",
@@ -942,7 +942,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Dicionário contextual com áudio das palavras",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Centenas de módulos nos formatos oficiais dos exames",
-    "hero.stat2Sub": "Preparação independente para Goethe, telc, ÖSD, DTZ, telc C1 Hochschule e TestDaF",
+    "hero.stat2Sub": "Preparação independente para Goethe, telc, ÖSD, DTZ, Goethe C1 e telc C1 Hochschule",
 
     "hero.stat3Num": "Formato",
     "hero.stat3Label": "Formato Goethe e ÖSD",
@@ -1106,7 +1106,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Estude sem anúncios com a trilha completa A1–C1, livros, cenários de Vida na Alemanha e simulados principais. Inclui 5 avaliações de escrita e 2 de fala com IA por mês.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Encare os exames completos Goethe C1 e telc C1 Hochschule, TestDaF, Simulação de Pacientes FSP e o Parceiro de Conversação IA ao vivo. Inclui 45 avaliações de escrita e 15 de fala com IA por mês.",
+    "plans.proDesc": "Encare os exames completos Goethe C1 e telc C1 Hochschule, Simulação de Pacientes FSP e o Parceiro de Conversação IA ao vivo. Inclui 45 avaliações de escrita e 15 de fala com IA por mês.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Tenha 12 semanas de acesso Pro sem anúncios com 120 avaliações de escrita e 40 de fala com IA no total. O passe não é renovado automaticamente.",
     "f5.title": "Alemão para Saúde (Beta)",
@@ -1114,7 +1114,7 @@ Object.assign(I18N, {
     "f6.title": "Duelo ao vivo e jogos",
     "f6.desc": "Dispute na Arena Mista, convide um amigo ou jogue uma revanche. Pratique sozinho com jogos de palavras ou use o Fino para encontrar sua próxima lição.",
     "product.exams.title": "Prática independente para exames",
-    "product.exams.desc": "Prepare-se para Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule e TestDaF. Pratique com limites de tempo, bancos de palavras e regras de repetição de áudio. O acervo cresce regularmente com novos simulados.",
+    "product.exams.desc": "Prepare-se para Goethe, telc, ÖSD, DTZ, Goethe C1 e telc C1 Hochschule. Pratique com limites de tempo, bancos de palavras e regras de repetição de áudio. O acervo cresce regularmente com novos simulados.",
     "product.learning.title": "Trilha completa de aprendizado A1–C1",
     "product.learning.desc": "Aprenda do A1 ao C1 com diálogos, histórias, vocabulário e gramática. Salve palavras do dicionário contextual, revise com repetição espaçada e pratique em jogos, cenários de Vida na Alemanha e Duelo ao vivo.",
     "product.ai.title": "Escrita, fala com IA e Fino",
@@ -1161,7 +1161,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Dictionnaire contextuel avec audio des mots",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Des centaines de modules aux formats officiels des examens",
-    "hero.stat2Sub": "Préparation indépendante aux examens Goethe, telc, ÖSD, DTZ, telc C1 Hochschule et TestDaF",
+    "hero.stat2Sub": "Préparation indépendante aux examens Goethe, telc, ÖSD, DTZ, Goethe C1 et telc C1 Hochschule",
 
     "hero.stat3Num": "Format",
     "hero.stat3Label": "Format Goethe et ÖSD",
@@ -1325,7 +1325,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Étudiez sans publicité avec l’intégralité du parcours A1–C1, les livres, les scénarios de La vie en Allemagne et les examens blancs essentiels. Inclut 5 évaluations écrites IA et 2 évaluations orales IA par mois.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Préparez les examens complets Goethe C1 et telc C1 Hochschule, TestDaF, la simulation de patient FSP et le partenaire de conversation IA en direct. Inclut 45 évaluations écrites IA et 15 évaluations orales IA par mois.",
+    "plans.proDesc": "Préparez les examens complets Goethe C1 et telc C1 Hochschule, la simulation de patient FSP et le partenaire de conversation IA en direct. Inclut 45 évaluations écrites IA et 15 évaluations orales IA par mois.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Profitez de 12 semaines d’accès Pro sans publicité avec un total de 120 évaluations écrites IA et 40 évaluations orales IA. Ce pass ne se renouvelle pas.",
     "f5.title": "Allemand médical et paramédical (Bêta)",
@@ -1333,7 +1333,7 @@ Object.assign(I18N, {
     "f6.title": "Duel en direct et jeux",
     "f6.desc": "Affrontez d’autres joueurs dans l’Arène mixte, invitez un ami ou jouez une revanche. Entraînez-vous seul avec des jeux de mots ou demandez à Fino votre prochaine leçon.",
     "product.exams.title": "Entraînement indépendant aux examens",
-    "product.exams.desc": "Préparez Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule et TestDaF. Entraînez-vous avec les durées d’examen, les banques de mots et les règles de réécoute. Les archives s’enrichissent régulièrement de nouveaux sujets.",
+    "product.exams.desc": "Préparez Goethe, telc, ÖSD, DTZ, Goethe C1 et telc C1 Hochschule. Entraînez-vous avec les durées d’examen, les banques de mots et les règles de réécoute. Les archives s’enrichissent régulièrement de nouveaux sujets.",
     "product.learning.title": "Parcours d’apprentissage complet A1–C1",
     "product.learning.desc": "Apprenez de A1 à C1 avec des dialogues, des histoires, du vocabulaire et de la grammaire. Enregistrez des mots depuis le dictionnaire contextuel, révisez-les par répétition espacée et mettez-les en pratique dans les jeux, La vie en Allemagne et le Duel en direct.",
     "product.ai.title": "Écrit, oral avec IA et Fino",
@@ -1380,7 +1380,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Dizionario contestuale con audio delle parole",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Centinaia di moduli nei formati ufficiali degli esami",
-    "hero.stat2Sub": "Preparazione indipendente per Goethe, telc, ÖSD, DTZ, telc C1 Hochschule e TestDaF",
+    "hero.stat2Sub": "Preparazione indipendente per Goethe, telc, ÖSD, DTZ, Goethe C1 e telc C1 Hochschule",
 
     "hero.stat3Num": "Formato",
     "hero.stat3Label": "Formato Goethe e ÖSD",
@@ -1544,7 +1544,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Studia senza pubblicità con l’intero percorso A1–C1, i libri, gli scenari di Vita in Germania e le simulazioni d’esame principali. Include 5 valutazioni IA di scrittura e 2 di conversazione al mese.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Affronta gli esami completi Goethe C1 e telc C1 Hochschule, TestDaF, la Simulazione Paziente FSP e il Partner di Conversazione IA dal vivo. Include 45 valutazioni IA di scrittura e 15 di conversazione al mese.",
+    "plans.proDesc": "Affronta gli esami completi Goethe C1 e telc C1 Hochschule, la Simulazione Paziente FSP e il Partner di Conversazione IA dal vivo. Include 45 valutazioni IA di scrittura e 15 di conversazione al mese.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Ottieni 12 settimane di accesso Pro senza pubblicità con un totale di 120 valutazioni IA di scrittura e 40 di conversazione. Il pass non si rinnova.",
     "f5.title": "Tedesco per la sanità (Beta)",
@@ -1552,7 +1552,7 @@ Object.assign(I18N, {
     "f6.title": "Duello dal vivo e giochi",
     "f6.desc": "Sfida gli altri nell’Arena Mista, invita un amico o gioca una rivincita. Allenati da solo con i giochi di parole o usa Fino per trovare la tua prossima lezione.",
     "product.exams.title": "Preparazione indipendente agli esami",
-    "product.exams.desc": "Preparati per Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule e TestDaF. Allenati con i tempi d’esame, i banchi di parole e le regole di riascolto. L’archivio si arricchisce regolarmente di nuovi set.",
+    "product.exams.desc": "Preparati per Goethe, telc, ÖSD, DTZ, Goethe C1 e telc C1 Hochschule. Allenati con i tempi d’esame, i banchi di parole e le regole di riascolto. L’archivio si arricchisce regolarmente di nuovi set.",
     "product.learning.title": "Percorso di apprendimento completo A1–C1",
     "product.learning.desc": "Impara da A1 a C1 con dialoghi, storie, vocabolario e grammatica. Salva le parole dal dizionario contestuale, ripassale con la ripetizione dilazionata e mettile in pratica nei giochi, in Vita in Germania e nel Duello dal vivo.",
     "product.ai.title": "Scrittura, conversazione IA e Fino",
@@ -1599,7 +1599,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Słownik kontekstowy z nagraniami słów",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Setki modułów w oficjalnych formatach egzaminów",
-    "hero.stat2Sub": "Niezależne przygotowanie do egzaminów Goethe, telc, ÖSD, DTZ, telc C1 Hochschule i TestDaF",
+    "hero.stat2Sub": "Niezależne przygotowanie do egzaminów Goethe, telc, ÖSD, DTZ, Goethe C1 i telc C1 Hochschule",
 
     "hero.stat3Num": "Format",
     "hero.stat3Label": "Format Goethe i ÖSD",
@@ -1763,7 +1763,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Ucz się bez reklam z pełną ścieżką A1–C1, książkami, scenariuszami Życia w Niemczech i podstawowymi próbnymi egzaminami. Zawiera 5 ocen pisania AI i 2 oceny mówienia AI miesięcznie.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Zmierz się z pełnymi egzaminami Goethe C1 i telc C1 Hochschule, TestDaF, Symulacją Pacjenta FSP oraz Partnerem Konwersacji AI na żywo. Zawiera 45 ocen pisania AI i 15 ocen mówienia AI miesięcznie.",
+    "plans.proDesc": "Zmierz się z pełnymi egzaminami Goethe C1 i telc C1 Hochschule, Symulacją Pacjenta FSP oraz Partnerem Konwersacji AI na żywo. Zawiera 45 ocen pisania AI i 15 ocen mówienia AI miesięcznie.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Zyskaj 12 tygodni dostępu Pro bez reklam z łącznym limitem 120 ocen pisania AI i 40 ocen mówienia AI. Karnet nie odnawia się automatycznie.",
     "f5.title": "Niemiecki dla branży medycznej (Beta)",
@@ -1771,7 +1771,7 @@ Object.assign(I18N, {
     "f6.title": "Pojedynek na żywo i gry",
     "f6.desc": "Rywalizuj na Arenie Mieszanej, zaproś znajomego lub zagraj rewanż. Ćwicz samodzielnie w grach słownych lub skorzystaj z Fino, aby znaleźć kolejną lekcję.",
     "product.exams.title": "Niezależne przygotowanie do egzaminów",
-    "product.exams.desc": "Przygotuj się do egzaminów Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule i TestDaF. Ćwicz z limitami czasu, bankami słów i zasadami powtarzania nagrań. Archiwum regularnie powiększa się o nowe zestawy.",
+    "product.exams.desc": "Przygotuj się do egzaminów Goethe, telc, ÖSD, DTZ, Goethe C1 i telc C1 Hochschule. Ćwicz z limitami czasu, bankami słów i zasadami powtarzania nagrań. Archiwum regularnie powiększa się o nowe zestawy.",
     "product.learning.title": "Pełna ścieżka nauki A1–C1",
     "product.learning.desc": "Ucz się od A1 do C1 dzięki dialogom, opowiadaniom, słownictwu i gramatyce. Zapisuj słowa ze słownika kontekstowego, utrwalaj je metodą powtórek w odstępach i wykorzystuj w grach, scenariuszach Życia w Niemczech oraz w Pojedynku na żywo.",
     "product.ai.title": "Pisanie, mówienie z AI i Fino",
@@ -1818,7 +1818,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "قاموس سياقي مع تسجيل صوتي للكلمات",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "مئات الوحدات بصيغ الامتحانات الرسمية",
-    "hero.stat2Sub": "تحضير مستقل لامتحانات <bdi dir=\"ltr\">Goethe</bdi> و<bdi dir=\"ltr\">telc</bdi> و<bdi dir=\"ltr\">ÖSD</bdi> و<bdi dir=\"ltr\">DTZ</bdi> و<bdi dir=\"ltr\">telc C1 Hochschule</bdi> و<bdi dir=\"ltr\">TestDaF</bdi>",
+    "hero.stat2Sub": "تحضير مستقل لامتحانات <bdi dir=\"ltr\">Goethe</bdi> و<bdi dir=\"ltr\">telc</bdi> و<bdi dir=\"ltr\">ÖSD</bdi> و<bdi dir=\"ltr\">DTZ</bdi> و<bdi dir=\"ltr\">Goethe C1</bdi> و<bdi dir=\"ltr\">telc C1 Hochschule</bdi>",
 
     "hero.stat3Num": "الصيغة",
     "hero.stat3Label": "صيغة Goethe وÖSD",
@@ -1982,7 +1982,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "ادرس دون إعلانات مع مسار A1–C1 الكامل، والكتب، وسيناريوهات الحياة في ألمانيا، والامتحانات التجريبية الأساسية. يشمل 5 تقييمات كتابة وتقييمَي تحدث بالذكاء الاصطناعي شهريًا.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "تدرّب على الامتحانات الكاملة Goethe C1 وtelc C1 Hochschule وTestDaF ومحاكاة المريض لامتحان FSP وشريك التحدث المباشر بالذكاء الاصطناعي. يشمل 45 تقييم كتابة و15 تقييم تحدث بالذكاء الاصطناعي شهريًا.",
+    "plans.proDesc": "تدرّب على الامتحانات الكاملة Goethe C1 وtelc C1 Hochschule ومحاكاة المريض لامتحان FSP وشريك التحدث المباشر بالذكاء الاصطناعي. يشمل 45 تقييم كتابة و15 تقييم تحدث بالذكاء الاصطناعي شهريًا.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "احصل على 12 أسبوعًا من وصول Pro دون إعلانات مع إجمالي 120 تقييم كتابة و40 تقييم تحدث بالذكاء الاصطناعي. لا يتجدد هذا الاشتراك تلقائيًا.",
     "f5.title": "الألمانية للقطاع الصحي (تجريبي)",
@@ -1990,7 +1990,7 @@ Object.assign(I18N, {
     "f6.title": "المبارزة المباشرة والألعاب",
     "f6.desc": "تنافس في الساحة المختلطة، أو ادعُ صديقًا، أو العب جولة إعادة. تدرّب بمفردك عبر ألعاب الكلمات أو استعن بـ Fino لاختيار درسك التالي.",
     "product.exams.title": "تدريب مستقل على الامتحانات",
-    "product.exams.desc": "استعد لامتحانات Goethe وtelc وÖSD وDTZ وGoethe C1 وtelc C1 Hochschule وTestDaF. تدرّب وفق أوقات الامتحان وبنوك الكلمات وقواعد إعادة الاستماع، مع أرشيف يتوسّع بانتظام بمجموعات جديدة.",
+    "product.exams.desc": "استعد لامتحانات Goethe وtelc وÖSD وDTZ وGoethe C1 وtelc C1 Hochschule. تدرّب وفق أوقات الامتحان وبنوك الكلمات وقواعد إعادة الاستماع، مع أرشيف يتوسّع بانتظام بمجموعات جديدة.",
     "product.learning.title": "مسار التعلّم الكامل A1–C1",
     "product.learning.desc": "تعلّم من A1 حتى C1 عبر الحوارات والقصص والمفردات والقواعد. احفظ الكلمات من القاموس السياقي وراجعها بالتكرار المتباعد، وطبّقها في الألعاب وسيناريوهات الحياة في ألمانيا والمبارزة المباشرة.",
     "product.ai.title": "الكتابة والتحدث بالذكاء الاصطناعي وFino",
@@ -2037,7 +2037,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Контекстный словарь с озвучкой слов",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Сотни модулей в официальных форматах экзаменов",
-    "hero.stat2Sub": "Независимая подготовка к экзаменам Goethe, telc, ÖSD, DTZ, telc C1 Hochschule и TestDaF",
+    "hero.stat2Sub": "Независимая подготовка к экзаменам Goethe, telc, ÖSD, DTZ, Goethe C1 и telc C1 Hochschule",
 
     "hero.stat3Num": "Формат",
     "hero.stat3Label": "Формат Goethe и ÖSD",
@@ -2201,7 +2201,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Занимайтесь без рекламы по полному курсу A1–C1 с книгами, сценариями «Жизнь в Германии» и основными пробными экзаменами. Включает 5 ИИ-проверок письма и 2 ИИ-проверки говорения в месяц.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Проходите полные экзамены Goethe C1 и telc C1 Hochschule, TestDaF, симуляцию приёма пациента FSP и практикуйтесь с живым ИИ-собеседником. Включает 45 ИИ-проверок письма и 15 ИИ-проверок говорения в месяц.",
+    "plans.proDesc": "Проходите полные экзамены Goethe C1 и telc C1 Hochschule, тренируйтесь в симуляции приёма пациента FSP и практикуйтесь с живым ИИ-собеседником. Включает 45 ИИ-проверок письма и 15 ИИ-проверок говорения в месяц.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Получите 12 недель доступа Pro без рекламы и в сумме 120 ИИ-проверок письма и 40 ИИ-проверок говорения. Exam Pass не продлевается автоматически.",
     "f5.title": "Немецкий для медицины (Бета)",
@@ -2209,7 +2209,7 @@ Object.assign(I18N, {
     "f6.title": "Живая дуэль и игры",
     "f6.desc": "Соревнуйтесь на Смешанной арене, приглашайте друзей или играйте реванш. Тренируйтесь самостоятельно в словесных играх или попросите Fino подобрать следующий урок.",
     "product.exams.title": "Независимая подготовка к экзаменам",
-    "product.exams.desc": "Готовьтесь к Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule и TestDaF. Занимайтесь с экзаменационным таймером, банками слов и правилами повторного прослушивания. Архив регулярно пополняется новыми наборами.",
+    "product.exams.desc": "Готовьтесь к Goethe, telc, ÖSD, DTZ, Goethe C1 и telc C1 Hochschule. Занимайтесь с экзаменационным таймером, банками слов и правилами повторного прослушивания. Архив регулярно пополняется новыми наборами.",
     "product.learning.title": "Полный курс обучения A1–C1",
     "product.learning.desc": "Учитесь с A1 до C1 с помощью диалогов, историй, лексики и грамматики. Сохраняйте слова из контекстного словаря, повторяйте их по методу интервальных повторений и закрепляйте в играх, сценариях «Жизнь в Германии» и Живой дуэли.",
     "product.ai.title": "Письмо, говорение с ИИ и Fino",
@@ -2256,7 +2256,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Контекстний словник з озвученням слів",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Сотні модулів в офіційних форматах іспитів",
-    "hero.stat2Sub": "Незалежна підготовка до іспитів Goethe, telc, ÖSD, DTZ, telc C1 Hochschule і TestDaF",
+    "hero.stat2Sub": "Незалежна підготовка до іспитів Goethe, telc, ÖSD, DTZ, Goethe C1 і telc C1 Hochschule",
 
     "hero.stat3Num": "Формат",
     "hero.stat3Label": "Формат Goethe та ÖSD",
@@ -2420,7 +2420,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Навчайтеся без реклами за повним курсом A1–C1 із книгами, сценаріями «Життя в Німеччині» та основними пробними іспитами. Містить 5 ШІ-оцінювань письма та 2 ШІ-оцінювання говоріння на місяць.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Складайте повні іспити Goethe C1 та telc C1 Hochschule, TestDaF, симуляцію прийому пацієнта FSP і практикуйтеся з живим ШІ-співрозмовником. Містить 45 ШІ-оцінювань письма та 15 ШІ-оцінювань говоріння на місяць.",
+    "plans.proDesc": "Складайте повні іспити Goethe C1 та telc C1 Hochschule, тренуйтеся в симуляції прийому пацієнта FSP і практикуйтеся з живим ШІ-співрозмовником. Містить 45 ШІ-оцінювань письма та 15 ШІ-оцінювань говоріння на місяць.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Отримайте 12 тижнів доступу Pro без реклами та загалом 120 ШІ-оцінювань письма й 40 ШІ-оцінювань говоріння. Exam Pass не продовжується автоматично.",
     "f5.title": "Німецька для медицини (Бета)",
@@ -2428,7 +2428,7 @@ Object.assign(I18N, {
     "f6.title": "Жива дуель та ігри",
     "f6.desc": "Змагайтеся на Змішаній арені, запрошуйте друзів або грайте реванш. Тренуйтеся самостійно зі словесними іграми або зверніться до Fino, щоб знайти наступний урок.",
     "product.exams.title": "Незалежна підготовка до іспитів",
-    "product.exams.desc": "Готуйтеся до Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule та TestDaF. Практикуйтеся з екзаменаційним таймером, банками слів і правилами повторного прослуховування. Архів регулярно поповнюється новими наборами.",
+    "product.exams.desc": "Готуйтеся до Goethe, telc, ÖSD, DTZ, Goethe C1 та telc C1 Hochschule. Практикуйтеся з екзаменаційним таймером, банками слів і правилами повторного прослуховування. Архів регулярно поповнюється новими наборами.",
     "product.learning.title": "Повний курс навчання A1–C1",
     "product.learning.desc": "Навчайтеся від A1 до C1 за допомогою діалогів, історій, лексики та граматики. Зберігайте слова з контекстного словника, повторюйте їх за методом інтервальних повторень і застосовуйте в іграх, сценаріях «Життя в Німеччині» та Живій дуелі.",
     "product.ai.title": "Письмо, говоріння із ШІ та Fino",
@@ -2475,7 +2475,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "शब्दों की ऑडियो के साथ संदर्भ-आधारित शब्दकोश",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "आधिकारिक परीक्षा प्रारूपों पर आधारित सैकड़ों मॉड्यूल",
-    "hero.stat2Sub": "Goethe, telc, ÖSD, DTZ, telc C1 Hochschule और TestDaF के लिए स्वतंत्र तैयारी",
+    "hero.stat2Sub": "Goethe, telc, ÖSD, DTZ, Goethe C1 और telc C1 Hochschule के लिए स्वतंत्र तैयारी",
 
     "hero.stat3Num": "फ़ॉर्मेट",
     "hero.stat3Label": "Goethe और ÖSD फ़ॉर्मेट",
@@ -2639,7 +2639,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "बिना विज्ञापनों के पूरे A1–C1 लर्निंग पाथ, किताबों, जर्मनी में जीवन के परिदृश्यों और मुख्य मॉक परीक्षाओं के साथ अध्ययन करें। प्रति माह 5 AI लेखन और 2 AI बोलने के मूल्यांकन शामिल हैं।",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "पूर्ण Goethe C1 और telc C1 Hochschule परीक्षाएँ, TestDaF, FSP रोगी सिमुलेशन और लाइव AI स्पीकिंग पार्टनर का उपयोग करें। प्रति माह 45 AI लेखन और 15 AI बोलने के मूल्यांकन शामिल हैं।",
+    "plans.proDesc": "Goethe C1 और telc C1 Hochschule की पूरी परीक्षाओं का अभ्यास करें, FSP रोगी सिमुलेशन आज़माएँ और लाइव AI स्पीकिंग पार्टनर के साथ बोलने का अभ्यास करें। प्रति माह 45 AI लेखन और 15 AI बोलने के मूल्यांकन शामिल हैं।",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "बिना विज्ञापनों के 12 सप्ताह की Pro पहुँच पाएँ, जिसमें कुल 120 AI लेखन और 40 AI बोलने के मूल्यांकन शामिल हैं। यह पास अपने-आप नवीनीकृत नहीं होता।",
     "f5.title": "स्वास्थ्य सेवा के लिए जर्मन (बीटा)",
@@ -2647,7 +2647,7 @@ Object.assign(I18N, {
     "f6.title": "लाइव ड्यूल और गेम",
     "f6.desc": "मिक्स्ड एरीना में प्रतिस्पर्धा करें, किसी दोस्त को आमंत्रित करें या रीमैच खेलें। अकेले शब्द खेलों से अभ्यास करें या अपना अगला पाठ खोजने के लिए Fino की मदद लें।",
     "product.exams.title": "स्वतंत्र परीक्षा अभ्यास",
-    "product.exams.desc": "Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule और TestDaF की तैयारी करें। परीक्षा समय-सीमा, वर्ड बैंक और ऑडियो दोहराने के नियमों के साथ अभ्यास करें। नए सेट नियमित रूप से जोड़े जाते हैं।",
+    "product.exams.desc": "Goethe, telc, ÖSD, DTZ, Goethe C1 और telc C1 Hochschule की तैयारी करें। परीक्षा समय-सीमा, वर्ड बैंक और ऑडियो दोहराने के नियमों के साथ अभ्यास करें। नए सेट नियमित रूप से जोड़े जाते हैं।",
     "product.learning.title": "संपूर्ण A1–C1 लर्निंग पाथ",
     "product.learning.desc": "संवाद, कहानियों, शब्दावली और व्याकरण के साथ A1 से C1 तक सीखें। प्रासंगिक शब्दकोश से शब्द सहेजें, स्पेस्ड रिपीटिशन से दोहराएँ और उन्हें गेम्स, जर्मनी में जीवन के परिदृश्यों तथा लाइव ड्यूल में आज़माएँ।",
     "product.ai.title": "AI लेखन, बोलना और Fino",
@@ -2694,7 +2694,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Từ điển ngữ cảnh kèm âm thanh từng từ",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Hàng trăm mô-đun theo định dạng thi chính thức",
-    "hero.stat2Sub": "Luyện thi độc lập cho Goethe, telc, ÖSD, DTZ, telc C1 Hochschule và TestDaF",
+    "hero.stat2Sub": "Luyện thi độc lập cho Goethe, telc, ÖSD, DTZ, Goethe C1 và telc C1 Hochschule",
 
     "hero.stat3Num": "Định dạng",
     "hero.stat3Label": "Định dạng Goethe & ÖSD",
@@ -2858,7 +2858,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Học không quảng cáo với trọn bộ lộ trình A1–C1, sách, tình huống Cuộc sống ở Đức và các đề thi thử cốt lõi. Bao gồm 5 lượt chấm viết AI và 2 lượt chấm nói AI mỗi tháng.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Chinh phục trọn bộ kỳ thi Goethe C1 và telc C1 Hochschule, TestDaF, Mô phỏng bệnh nhân FSP và Bạn luyện nói AI trực tiếp. Bao gồm 45 lượt chấm viết AI và 15 lượt chấm nói AI mỗi tháng.",
+    "plans.proDesc": "Chinh phục trọn bộ kỳ thi Goethe C1 và telc C1 Hochschule, Mô phỏng bệnh nhân FSP và Bạn luyện nói AI trực tiếp. Bao gồm 45 lượt chấm viết AI và 15 lượt chấm nói AI mỗi tháng.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Nhận 12 tuần truy cập Pro không quảng cáo với tổng cộng 120 lượt chấm viết AI và 40 lượt chấm nói AI. Gói không tự động gia hạn.",
     "f5.title": "Tiếng Đức ngành y tế (Beta)",
@@ -2866,7 +2866,7 @@ Object.assign(I18N, {
     "f6.title": "Đấu trực tiếp và trò chơi",
     "f6.desc": "Thi đấu tại Đấu trường Hỗn hợp, mời bạn bè hoặc đấu lại. Tự luyện tập với trò chơi từ vựng hoặc nhờ Fino gợi ý bài học tiếp theo.",
     "product.exams.title": "Luyện thi độc lập",
-    "product.exams.desc": "Ôn luyện cho Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule và TestDaF. Luyện tập theo giới hạn thời gian thi, ngân hàng từ và quy tắc nghe lại. Kho đề được cập nhật thường xuyên với bộ đề mới.",
+    "product.exams.desc": "Ôn luyện cho Goethe, telc, ÖSD, DTZ, Goethe C1 và telc C1 Hochschule. Luyện tập theo giới hạn thời gian thi, ngân hàng từ và quy tắc nghe lại. Kho đề được cập nhật thường xuyên với bộ đề mới.",
     "product.learning.title": "Lộ trình học trọn vẹn A1–C1",
     "product.learning.desc": "Học từ A1 đến C1 qua hội thoại, truyện đọc, từ vựng và ngữ pháp. Lưu từ trong từ điển ngữ cảnh, ôn tập bằng lặp lại ngắt quãng và áp dụng vào trò chơi, tình huống Cuộc sống ở Đức và Đấu trực tiếp.",
     "product.ai.title": "Viết, nói với AI và Fino",
@@ -2913,7 +2913,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "Kamus kontekstual dengan audio kata",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "Ratusan modul sesuai format ujian resmi",
-    "hero.stat2Sub": "Persiapan independen untuk Goethe, telc, ÖSD, DTZ, telc C1 Hochschule dan TestDaF",
+    "hero.stat2Sub": "Persiapan independen untuk Goethe, telc, ÖSD, DTZ, Goethe C1, dan telc C1 Hochschule",
 
     "hero.stat3Num": "Format",
     "hero.stat3Label": "Format Goethe & ÖSD",
@@ -3077,7 +3077,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "Belajar bebas iklan dengan jalur A1–C1 lengkap, buku, skenario Hidup di Jerman, dan simulasi ujian inti. Termasuk 5 evaluasi menulis AI dan 2 evaluasi berbicara AI per bulan.",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "Hadapi ujian lengkap Goethe C1 dan telc C1 Hochschule, TestDaF, Simulasi Pasien FSP, serta Partner Bicara AI Langsung. Termasuk 45 evaluasi menulis AI dan 15 evaluasi berbicara AI per bulan.",
+    "plans.proDesc": "Hadapi ujian lengkap Goethe C1 dan telc C1 Hochschule, Simulasi Pasien FSP, serta Partner Bicara AI Langsung. Termasuk 45 evaluasi menulis AI dan 15 evaluasi berbicara AI per bulan.",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "Dapatkan 12 minggu akses Pro bebas iklan dengan total 120 evaluasi menulis AI dan 40 evaluasi berbicara AI. Paket ini tidak diperpanjang otomatis.",
     "f5.title": "Bahasa Jerman untuk Kesehatan (Beta)",
@@ -3085,7 +3085,7 @@ Object.assign(I18N, {
     "f6.title": "Duel Langsung dan permainan",
     "f6.desc": "Bersaing di Arena Campuran, undang teman, atau mainkan tanding ulang. Berlatih mandiri dengan permainan kata atau gunakan Fino untuk menemukan pelajaran berikutnya.",
     "product.exams.title": "Latihan Ujian Mandiri",
-    "product.exams.desc": "Persiapkan diri untuk Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule, dan TestDaF. Berlatih dengan batas waktu ujian, bank kata, dan aturan pemutaran ulang audio. Arsip rutin bertambah dengan paket soal baru.",
+    "product.exams.desc": "Persiapkan diri untuk Goethe, telc, ÖSD, DTZ, Goethe C1, dan telc C1 Hochschule. Berlatih dengan batas waktu ujian, bank kata, dan aturan pemutaran ulang audio. Arsip rutin bertambah dengan paket soal baru.",
     "product.learning.title": "Jalur Belajar Lengkap A1–C1",
     "product.learning.desc": "Belajar dari A1 hingga C1 lewat dialog, cerita, kosakata, dan tata bahasa. Simpan kata dari kamus kontekstual, ulangi dengan pengulangan berjarak, lalu praktikkan di permainan, skenario Hidup di Jerman, dan Duel Langsung.",
     "product.ai.title": "Menulis, Berbicara AI, dan Fino",
@@ -3132,7 +3132,7 @@ Object.assign(I18N, {
     "hero.stat1Sub": "带单词音频的语境词典",
     "hero.stat2Num": "A1–C1",
     "hero.stat2Label": "数百个按官方考试题型编排的练习模块",
-    "hero.stat2Sub": "独立备考，覆盖 Goethe、telc、ÖSD、DTZ、telc C1 Hochschule 和 TestDaF",
+    "hero.stat2Sub": "独立备考，覆盖 Goethe、telc、ÖSD、DTZ、Goethe C1 和 telc C1 Hochschule",
 
     "hero.stat3Num": "格式",
     "hero.stat3Label": "Goethe 与 ÖSD 格式",
@@ -3296,7 +3296,7 @@ Object.assign(I18N, {
     "plans.plusTitle": "Plus",
     "plans.plusDesc": "无广告畅学完整 A1–C1 学习路径、书籍、“德国生活”场景与核心模拟考试。每月包含 5 次 AI 写作评估和 2 次 AI 口语评估。",
     "plans.proTitle": "Pro",
-    "plans.proDesc": "解锁完整的 Goethe C1、telc C1 Hochschule、TestDaF 考试、FSP 问诊模拟及实时 AI 口语陪练。每月包含 45 次 AI 写作评估和 15 次 AI 口语评估。",
+    "plans.proDesc": "解锁完整的 Goethe C1、telc C1 Hochschule 考试、FSP 问诊模拟及实时 AI 口语陪练。每月包含 45 次 AI 写作评估和 15 次 AI 口语评估。",
     "plans.passTitle": "Exam Pass",
     "plans.passDesc": "畅享 12 周无广告 Pro 权限，共含 120 次 AI 写作评估与 40 次 AI 口语评估。到期后不会自动续费。",
     "f5.title": "医疗健康德语（测试版）",
@@ -3304,7 +3304,7 @@ Object.assign(I18N, {
     "f6.title": "实时对战与小游戏",
     "f6.desc": "在混合竞技场一较高下、邀请好友或发起复赛。独自畅玩词汇游戏，或让 Fino 帮你找到下一节课。",
     "product.exams.title": "独立备考训练",
-    "product.exams.desc": "备考 Goethe、telc、ÖSD、DTZ、Goethe C1、telc C1 Hochschule 和 TestDaF。按真实考试限时、词库和听力重播规则练习，题库定期新增套题。",
+    "product.exams.desc": "备考 Goethe、telc、ÖSD、DTZ、Goethe C1 和 telc C1 Hochschule。按真实考试限时、词库和听力重播规则练习，题库定期新增套题。",
     "product.learning.title": "完整 A1–C1 学习路径",
     "product.learning.desc": "通过对话、故事、词汇与语法系统学习 A1 至 C1。从语境词典收藏生词，利用间隔重复复习，并在游戏、“德国生活”场景与实时对战中活学活用。",
     "product.ai.title": "AI 写作、口语与 Fino",
@@ -4045,6 +4045,210 @@ const GALLERY_COPY = {
       ["Spiele", "Trainiere der, die und das spielerisch im Artikelregen und in weiteren Kurzspielen."],
       ["Podcasts & Hörverstehen", "Übe Hörverstehen mit Alltagssituationen und prüfe dein Verständnis mit einem kurzen Quiz."]
     ]
+  },
+  ar: {
+    title: "لقطات من التطبيق",
+    enlarge: "تكبير لقطة الشاشة",
+    close: "إغلاق لقطة الشاشة",
+    screenLangNote: "لقطات الشاشة باللغة الإنجليزية.",
+    cards: [
+      ["مسار التعلّم (A1–C1)", "تقدّم في دروس الألمانية خطوة بخطوة من A1 إلى C1."],
+      ["اختبارات تجريبية", "اختر صيغة الامتحان ومستواك والمهارة التي تريد التدرب عليها."],
+      ["الألمانية للمهن الصحية (Beta)", "تدرّب على الألمانية في مواقف من مجالي الصحة والرعاية."],
+      ["مبارزة مباشرة", "تحدَّ صديقًا في لعبة بالألمانية تستغرق 75 ثانية."],
+      ["مساعد التعلّم Fino", "اطرح أسئلتك على Fino، مساعد الذكاء الاصطناعي، أثناء الدرس."],
+      ["كتب حسب المستوى", "طوّر مهارة القراءة بكتب تناسب مستواك في الألمانية."],
+      ["مركز التدريب", "تدرّب على القواعد والنطق وراجع ما يصعب عليك."],
+      ["ألعاب", "التقط الأسماء المتساقطة واختر der أو die أو das في لعبة مطر أدوات التعريف وألعاب سريعة أخرى."],
+      ["بودكاست وفهم المسموع", "استمع إلى مواقف يومية واختبر فهمك بأسئلة قصيرة."]
+    ]
+  },
+  es: {
+    title: "Por dentro de la app",
+    enlarge: "Ampliar captura de pantalla",
+    close: "Cerrar captura de pantalla",
+    screenLangNote: "Las capturas de pantalla están en inglés.",
+    cards: [
+      ["Ruta de aprendizaje (A1–C1)", "Avanza paso a paso por las lecciones de alemán de A1 a C1."],
+      ["Simulacros de examen", "Elige el formato, el nivel y la destreza para encontrar un examen de práctica."],
+      ["Alemán para profesionales de la salud (Beta)", "Practica con situaciones del ámbito sanitario y asistencial."],
+      ["Duelo en directo", "Reta a un amigo a una partida de alemán de 75 segundos."],
+      ["Fino, tu asistente de aprendizaje", "Hazle preguntas a Fino, el asistente de IA, mientras estudias."],
+      ["Lecturas por nivel", "Mejora tu comprensión lectora con libros adaptados a tu nivel de alemán."],
+      ["Centro de práctica", "Practica la gramática y la pronunciación o repasa lo que más te cuesta."],
+      ["Juegos", "Atrapa los sustantivos que caen con der, die y das en Lluvia de artículos y otros juegos rápidos."],
+      ["Pódcasts y comprensión auditiva", "Escucha situaciones cotidianas y comprueba lo que has entendido con un breve test."]
+    ]
+  },
+  fr: {
+    title: "Aperçu de l’application",
+    enlarge: "Agrandir la capture d’écran",
+    close: "Fermer la capture d’écran",
+    screenLangNote: "Les captures d’écran sont en anglais.",
+    cards: [
+      ["Parcours d’apprentissage (A1–C1)", "Progresse pas à pas dans les leçons d’allemand du niveau A1 au niveau C1."],
+      ["Examens blancs", "Choisis le format, le niveau et la compétence à travailler pour trouver un examen blanc."],
+      ["Allemand pour les métiers de la santé (Beta)", "Pratique l’allemand dans des situations du secteur de la santé et des soins."],
+      ["Duel en direct", "Défie un ami dans un jeu d’allemand de 75 secondes."],
+      ["Fino, ton assistant d’apprentissage", "Pose une question à Fino, l’assistant IA, pendant ta leçon."],
+      ["Lectures par niveau", "Améliore ta compréhension écrite avec des livres adaptés à ton niveau d’allemand."],
+      ["Espace d’entraînement", "Travaille la grammaire, la prononciation ou les points qui te posent problème."],
+      ["Jeux", "Attrape les noms qui tombent avec der, die et das dans Pluie d’articles et d’autres jeux rapides."],
+      ["Podcasts et compréhension orale", "Écoute des situations du quotidien et vérifie ta compréhension avec un petit quiz."]
+    ]
+  },
+  hi: {
+    title: "ऐप की एक झलक",
+    enlarge: "स्क्रीनशॉट बड़ा करें",
+    close: "स्क्रीनशॉट बंद करें",
+    screenLangNote: "स्क्रीनशॉट अंग्रेज़ी में हैं।",
+    cards: [
+      ["सीखने का सफ़र (A1–C1)", "A1 से C1 तक जर्मन के पाठों में कदम-दर-कदम आगे बढ़ें।"],
+      ["अभ्यास परीक्षाएँ", "अभ्यास परीक्षा ढूँढ़ने के लिए उसका प्रारूप, स्तर और कौशल चुनें।"],
+      ["स्वास्थ्यकर्मियों के लिए जर्मन (Beta)", "स्वास्थ्य सेवा और देखभाल से जुड़ी परिस्थितियों में जर्मन का अभ्यास करें।"],
+      ["लाइव मुकाबला", "75 सेकंड के जर्मन भाषा के खेल में किसी दोस्त को चुनौती दें।"],
+      ["Fino, सीखने का सहायक", "पाठ पढ़ते समय AI सहायक Fino से सवाल पूछें।"],
+      ["स्तर के अनुसार किताबें", "अपने जर्मन स्तर की किताबों से पढ़ने की क्षमता बढ़ाएँ।"],
+      ["अभ्यास केंद्र", "व्याकरण, उच्चारण और मुश्किल लगने वाले विषयों का अभ्यास करें।"],
+      ["खेल", "आर्टिकल की बारिश और दूसरे छोटे खेलों में गिरती संज्ञाओं को सही आर्टिकल der, die या das के साथ पकड़ें।"],
+      ["पॉडकास्ट और सुनने का अभ्यास", "रोज़मर्रा की बातचीत सुनें और छोटी क्विज़ से देखें कि कितना समझ आया।"]
+    ]
+  },
+  id: {
+    title: "Intip isi aplikasi",
+    enlarge: "Perbesar tangkapan layar",
+    close: "Tutup tangkapan layar",
+    screenLangNote: "Tangkapan layar menggunakan bahasa Inggris.",
+    cards: [
+      ["Jalur belajar (A1–C1)", "Ikuti pelajaran bahasa Jerman selangkah demi selangkah dari A1 hingga C1."],
+      ["Simulasi ujian", "Pilih format ujian, tingkat, dan keterampilan untuk menemukan tes latihan."],
+      ["Bahasa Jerman untuk tenaga kesehatan (Beta)", "Berlatih bahasa Jerman lewat skenario di bidang kesehatan dan perawatan."],
+      ["Duel langsung", "Tantang teman dalam permainan bahasa Jerman selama 75 detik."],
+      ["Fino, asisten belajar", "Ajukan pertanyaan kepada Fino, asisten AI, saat mengikuti pelajaran."],
+      ["Bacaan sesuai tingkat", "Tingkatkan kemampuan membaca dengan buku yang sesuai dengan tingkat bahasa Jermanmu."],
+      ["Pusat latihan", "Latih tata bahasa dan pelafalan, atau ulangi materi yang masih sulit."],
+      ["Permainan", "Tangkap kata benda yang jatuh dengan der, die, dan das dalam Hujan Artikel dan permainan singkat lainnya."],
+      ["Siniar dan latihan menyimak", "Simak percakapan sehari-hari dan uji pemahamanmu dengan kuis singkat."]
+    ]
+  },
+  it: {
+    title: "Uno sguardo all’app",
+    enlarge: "Ingrandisci la schermata",
+    close: "Chiudi la schermata",
+    screenLangNote: "Le schermate sono in inglese.",
+    cards: [
+      ["Percorso di apprendimento (A1–C1)", "Segui le lezioni di tedesco passo dopo passo, da A1 a C1."],
+      ["Simulazioni d’esame", "Scegli il formato d’esame, il livello e l’abilità da esercitare per trovare una prova."],
+      ["Tedesco per le professioni sanitarie (Beta)", "Esercitati con situazioni del mondo sanitario e assistenziale."],
+      ["Duello in diretta", "Sfida un amico in un gioco di tedesco di 75 secondi."],
+      ["Fino, assistente di apprendimento", "Fai una domanda a Fino, l’assistente IA, mentre segui una lezione."],
+      ["Letture per livello", "Migliora la comprensione scritta con libri adatti al tuo livello di tedesco."],
+      ["Area di esercitazione", "Esercitati con la grammatica e la pronuncia o ripassa gli argomenti più difficili."],
+      ["Giochi", "Acchiappa i sostantivi che cadono con der, die e das in Pioggia di articoli e in altri giochi rapidi."],
+      ["Podcast e ascolto", "Ascolta situazioni quotidiane e verifica la comprensione con un breve quiz."]
+    ]
+  },
+  pl: {
+    title: "Zajrzyj do aplikacji",
+    enlarge: "Powiększ zrzut ekranu",
+    close: "Zamknij zrzut ekranu",
+    screenLangNote: "Zrzuty ekranu są w języku angielskim.",
+    cards: [
+      ["Ścieżka nauki (A1–C1)", "Przechodź przez lekcje niemieckiego krok po kroku, od A1 do C1."],
+      ["Egzaminy próbne", "Wybierz format egzaminu, poziom i umiejętność, aby znaleźć odpowiedni test."],
+      ["Niemiecki dla pracowników ochrony zdrowia (Beta)", "Ćwicz niemiecki w sytuacjach związanych z opieką i ochroną zdrowia."],
+      ["Pojedynek na żywo", "Rzuć znajomemu wyzwanie w 75-sekundowej grze językowej."],
+      ["Fino, asystent nauki", "Zadaj pytanie asystentowi AI Fino w trakcie lekcji."],
+      ["Lektury według poziomu", "Rozwijaj umiejętność czytania z książkami dopasowanymi do twojego poziomu niemieckiego."],
+      ["Centrum ćwiczeń", "Ćwicz gramatykę, wymowę i zagadnienia, które sprawiają ci trudność."],
+      ["Gry", "Łap spadające rzeczowniki z der, die i das w Deszczu rodzajników i innych krótkich grach."],
+      ["Podcasty i słuchanie", "Słuchaj nagrań z codziennych sytuacji i sprawdzaj rozumienie krótkim quizem."]
+    ]
+  },
+  pt: {
+    title: "Por dentro do app",
+    enlarge: "Ampliar captura de tela",
+    close: "Fechar captura de tela",
+    screenLangNote: "As capturas de tela estão em inglês.",
+    cards: [
+      ["Trilha de aprendizado (A1–C1)", "Avance passo a passo nas aulas de alemão, do A1 ao C1."],
+      ["Simulados", "Escolha o formato da prova, o nível e a habilidade para encontrar um simulado."],
+      ["Alemão para profissionais da saúde (Beta)", "Pratique alemão em situações de saúde e de cuidados."],
+      ["Duelo ao vivo", "Desafie um amigo em um jogo de alemão de 75 segundos."],
+      ["Fino, seu assistente de estudos", "Faça perguntas ao Fino, o assistente de IA, durante a aula."],
+      ["Leituras por nível", "Melhore sua compreensão de leitura com livros adequados ao seu nível de alemão."],
+      ["Central de prática", "Pratique gramática e pronúncia ou revise os assuntos mais difíceis."],
+      ["Jogos", "Pegue os substantivos que caem com der, die e das na Chuva de Artigos e em outros jogos rápidos."],
+      ["Podcasts e compreensão auditiva", "Ouça situações do dia a dia e teste sua compreensão com um quiz rápido."]
+    ]
+  },
+  ru: {
+    title: "Что внутри приложения",
+    enlarge: "Увеличить снимок экрана",
+    close: "Закрыть снимок экрана",
+    screenLangNote: "Снимки экрана на английском языке.",
+    cards: [
+      ["Путь обучения (A1–C1)", "Проходите уроки немецкого шаг за шагом, от A1 до C1."],
+      ["Пробные экзамены", "Выберите формат экзамена, уровень и навык, чтобы найти тренировочный тест."],
+      ["Немецкий для медицинских работников (Beta)", "Практикуйте немецкий на примерах из медицины и ухода за пациентами."],
+      ["Дуэль в реальном времени", "Вызовите друга на 75-секундную игру по немецкому."],
+      ["Fino, помощник в обучении", "Задавайте вопросы ИИ-помощнику Fino прямо во время урока."],
+      ["Книги по уровню", "Развивайте навыки чтения с книгами для вашего уровня немецкого."],
+      ["Центр практики", "Тренируйте грамматику и произношение или повторяйте сложные темы."],
+      ["Игры", "Ловите падающие существительные с der, die и das в «Дожде артиклей» и других мини-играх."],
+      ["Подкасты и аудирование", "Слушайте записи из повседневной жизни и проверяйте понимание коротким тестом."]
+    ]
+  },
+  uk: {
+    title: "Зазирніть у застосунок",
+    enlarge: "Збільшити знімок екрана",
+    close: "Закрити знімок екрана",
+    screenLangNote: "Знімки екрана англійською мовою.",
+    cards: [
+      ["Навчальний шлях (A1–C1)", "Проходьте уроки німецької крок за кроком, від A1 до C1."],
+      ["Пробні іспити", "Виберіть формат іспиту, рівень і навичку, щоб знайти тренувальний тест."],
+      ["Німецька для медичних працівників (Beta)", "Практикуйте німецьку в ситуаціях із медицини та догляду за пацієнтами."],
+      ["Дуель наживо", "Викличте друга на 75-секундну гру з німецької."],
+      ["Fino, помічник у навчанні", "Ставте запитання ШІ-помічнику Fino під час уроку."],
+      ["Книжки за рівнем", "Розвивайте навички читання з книжками для вашого рівня німецької."],
+      ["Центр практики", "Тренуйте граматику й вимову або повторюйте складні теми."],
+      ["Ігри", "Ловіть іменники, що падають, з der, die та das у «Дощі артиклів» та інших мінііграх."],
+      ["Подкасти й аудіювання", "Слухайте записи з повсякденного життя й перевіряйте розуміння коротким тестом."]
+    ]
+  },
+  vi: {
+    title: "Khám phá ứng dụng",
+    enlarge: "Phóng to ảnh chụp màn hình",
+    close: "Đóng ảnh chụp màn hình",
+    screenLangNote: "Ảnh chụp màn hình hiển thị bằng tiếng Anh.",
+    cards: [
+      ["Lộ trình học (A1–C1)", "Học tiếng Đức từng bước qua các bài học từ A1 đến C1."],
+      ["Đề thi thử", "Chọn dạng đề, trình độ và kỹ năng để tìm bài thi thử phù hợp."],
+      ["Tiếng Đức cho ngành y tế (Beta)", "Luyện tiếng Đức qua các tình huống trong y tế và chăm sóc."],
+      ["Đấu trực tiếp", "Thách đấu bạn bè trong trò chơi tiếng Đức kéo dài 75 giây."],
+      ["Fino, trợ lý học tập", "Đặt câu hỏi cho trợ lý AI Fino ngay trong lúc học."],
+      ["Sách theo trình độ", "Rèn kỹ năng đọc với sách phù hợp trình độ tiếng Đức của bạn."],
+      ["Trung tâm luyện tập", "Luyện ngữ pháp, phát âm hoặc ôn lại những phần còn khó."],
+      ["Trò chơi", "Bắt các danh từ đang rơi với der, die và das trong Mưa Mạo Từ và các trò chơi ngắn khác."],
+      ["Podcast và luyện nghe", "Nghe các tình huống thường ngày rồi kiểm tra mức độ hiểu bằng bài trắc nghiệm ngắn."]
+    ]
+  },
+  zh: {
+    title: "应用一览",
+    enlarge: "放大截图",
+    close: "关闭截图",
+    screenLangNote: "截图为英文界面。",
+    cards: [
+      ["学习路径（A1–C1）", "循序渐进地学习 A1 到 C1 的德语课程。"],
+      ["模拟考试", "选择考试形式、级别和想练习的技能，找到合适的模拟试题。"],
+      ["医护德语 (Beta)", "在医疗和护理场景中练习德语。"],
+      ["实时对决", "邀请好友来一场 75 秒的德语游戏对决。"],
+      ["学习助手 Fino", "上课时随时向 AI 助手 Fino 提问。"],
+      ["分级读物", "阅读适合自己德语水平的书籍，提升阅读能力。"],
+      ["练习中心", "练习语法和发音，也可以针对薄弱环节加强训练。"],
+      ["游戏", "在“冠词雨”等小游戏中，用 der、die 或 das 接住落下的名词。"],
+      ["播客与听力", "听日常情景录音，再做个小测验检验理解程度。"]
+    ]
   }
 };
 
@@ -4081,10 +4285,11 @@ function setupAppGallery() {
     <div class="container app-gallery-container">
       <div class="section-header app-gallery-header">
         <h2 id="app-gallery-title"></h2>
+        <p class="app-gallery-screen-note" hidden></p>
       </div>
       <div class="app-gallery-grid">${GALLERY_SCREENS.map(() => `
         <article class="app-gallery-card">
-          <div class="app-gallery-stage">
+          <div class="app-gallery-stage" dir="ltr">
             <button class="device-frame" type="button" aria-haspopup="dialog">
               <img alt="" width="780" height="1688" loading="lazy" decoding="async">
               <span class="app-gallery-enlarge" aria-hidden="true">⤢</span>
@@ -4106,11 +4311,12 @@ function setupAppGallery() {
         <form method="dialog">
           <button class="app-gallery-close" type="submit" autofocus>×</button>
         </form>
-        <img width="780" height="1688" decoding="async">
+        <img width="780" height="1688" decoding="async" dir="ltr">
       </figure>
     </dialog>`;
 
   const heading = gallery.querySelector("h2");
+  const screenNote = gallery.querySelector(".app-gallery-screen-note");
   const cta = gallery.querySelector(".app-gallery-cta a");
   const cards = Array.from(gallery.querySelectorAll(".app-gallery-card"), (card) => ({
     title: card.querySelector("h3"),
@@ -4145,9 +4351,12 @@ function setupAppGallery() {
   return (lang) => {
     const galleryLang = Object.hasOwn(GALLERY_COPY, lang) ? lang : "en";
     const copy = GALLERY_COPY[galleryLang];
+    const imageLang = lang === "tr" || lang === "de" ? lang : "en";
     gallery.lang = galleryLang;
-    gallery.dir = "ltr";
+    gallery.dir = document.documentElement.dir || (lang === "ar" ? "rtl" : "ltr");
     heading.textContent = copy.title;
+    screenNote.textContent = imageLang !== lang ? (copy.screenLangNote ?? "") : "";
+    screenNote.hidden = !screenNote.textContent;
     cta.lang = lang;
     cta.textContent = I18N[lang]["hero.ctaPrimary"];
     closeButton.setAttribute("aria-label", copy.close);
@@ -4156,7 +4365,7 @@ function setupAppGallery() {
       card.title.textContent = title;
       card.description.textContent = description;
       card.button.setAttribute("aria-label", `${copy.enlarge} · ${title}`);
-      card.image.src = resolveAssetPath(`./screens/${galleryLang}-${GALLERY_SCREENS[index]}.png?v=20261220-v57`);
+      card.image.src = resolveAssetPath(`./screens/${imageLang}-${GALLERY_SCREENS[index]}.png?v=20261220-v57`);
     });
     if (dialog.open) updatePreview();
     gallery.hidden = false;

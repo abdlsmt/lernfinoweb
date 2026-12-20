@@ -16,3 +16,19 @@ test('argon-P1-8: first-line greeting boundaries, Unicode and letter body senten
   const result=tools.analyzeWriting('b2-t2',draft);
   assert.equal(result.sentences,1);assert.equal(result.hasOpening,true);assert.equal(result.hasSignoff,true);
 });
+
+test('V9-T2-07: keeps the body after an exclamation-mark greeting on the same line', () => {
+  assert.equal(tools.analyzeWriting('a1-t2', 'Guten Tag! Ich lerne Deutsch.').sentences, 1);
+});
+
+test('V9-T2-07: counts the body below the greeting', () => {
+  assert.equal(tools.analyzeWriting('a1-t2', 'Guten Tag!\nIch lerne Deutsch.').sentences, 1);
+});
+
+test('V9-T2-07: keeps the body after a comma greeting on the same line', () => {
+  assert.equal(tools.analyzeWriting('a1-t2', 'Guten Tag, ich lerne Deutsch.').sentences, 1);
+});
+
+test('V9-T2-07: counts a body sentence without a greeting', () => {
+  assert.equal(tools.analyzeWriting('a1-t2', 'Ich lerne Deutsch.').sentences, 1);
+});

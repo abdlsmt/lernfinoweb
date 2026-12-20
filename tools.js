@@ -220,8 +220,8 @@
               return '';
           }
           if (letterOpening.test(plain)) {
-              const comma = line.indexOf(',');
-              return comma < 0 ? '' : line.slice(comma + 1);
+              const boundary = line.search(/[,!.]/);
+              return boundary < 0 ? '' : line.slice(boundary + 1);
           }
           return line;
       }).join('\n');

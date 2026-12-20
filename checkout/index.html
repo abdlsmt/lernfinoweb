@@ -4,7 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#181E29">
+  <meta name="theme-color" content="#FAF7F2">
+  <script>
+    (() => {
+      let savedTheme;
+      try {
+        savedTheme = localStorage.getItem("lernfino_web_theme");
+      } catch {}
+      const theme = savedTheme === "dark" || savedTheme === "light"
+        ? savedTheme
+        : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#11151E" : "#FAF7F2";
+    })();
+  </script>
   <title>Lernfino · Checkout</title>
   <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png">
   <link rel="stylesheet" href="../styles.css?v=20261220-v57">
