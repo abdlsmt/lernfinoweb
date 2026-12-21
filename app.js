@@ -4384,6 +4384,9 @@ function detectInitialLang() {
 
 function switchPageLanguage(lang) {
   if (!Object.hasOwn(I18N, lang)) return;
+  try {
+    localStorage.setItem("lernfino_web_lang_manual", lang);
+  } catch {}
   if (PAGE_LANG && lang !== PAGE_LANG && window.location.protocol !== "file:") {
     const hash = window.location.hash || "";
     const target = lang === "en" ? `${ASSET_BASE}/${hash}` : `${ASSET_BASE}/${lang}/${hash}`;

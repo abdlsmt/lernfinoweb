@@ -35,6 +35,29 @@
   <link rel="icon" type="image/png" href="./Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="apple-touch-icon" href="./Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="manifest" href="./site.webmanifest?v=20261220-v57" />
+  <script id="auto-lang-redirect">
+    (() => {
+      const { pathname, protocol, search, hash } = window.location;
+      if (protocol === "file:" || (pathname !== "/" && pathname !== "/index.html")) return;
+      if (new URLSearchParams(search).has("lang")) return;
+      if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegram|twitterbot|linkedinbot|lighthouse|pagespeed/i.test(navigator.userAgent)) return;
+      try {
+        if (localStorage.getItem("lernfino_web_lang_manual") !== null) return;
+      } catch {}
+
+      const supported = /^(en|tr|de|es|pt|fr|it|pl|ar|ru|uk|hi|vi|id|zh)$/;
+      const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+      for (const locale of languages) {
+        const lang = locale?.split("-")[0].toLowerCase();
+        if (!supported.test(lang)) continue;
+        if (lang !== "en") {
+          window.location.replace(`/${lang}/${search}${hash}`);
+          document.documentElement.hidden = true;
+        }
+        return;
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="./styles.css?v=20261220-v57" />
 </head>
 <body>
@@ -773,6 +796,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=20261220-v57-v9"></script>
+  <script src="./app.js?v=20261220-v57-v10"></script>
 </body>
 </html>
