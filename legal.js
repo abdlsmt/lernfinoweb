@@ -785,10 +785,112 @@ function updateDeleteMailto() {
 
 document.addEventListener("DOMContentLoaded", () => {
   const launchUntil = document.documentElement.dataset.launchUntil;
-  if (launchUntil && Date.now() > Date.parse(launchUntil)) {
+  const launchExpired = !!(launchUntil && Date.now() > Date.parse(launchUntil));
+  if (launchExpired) {
     document.querySelectorAll("[data-launch-offer]").forEach((offer) => { offer.hidden = true; });
     document.querySelectorAll("[data-launch-prices] tr").forEach((row) => { row.cells[3].hidden = true; });
     document.querySelectorAll("[data-launch-plan] s").forEach((price) => { price.replaceWith(price.textContent); });
+  }
+
+  // Live localized Paddle pricing on /pricing/
+  if (document.querySelector("[data-launch-prices]") && window.location.protocol !== "file:") {
+    const PADDLE_LIVE_TOKEN = "live_5603b40fcfec047daa98c4c97da";
+    const PADDLE_LAUNCH_DISCOUNT = "dsc_01ma1zj8r7m910rpg7e83psrzp";
+    const PRICE_MAP = {
+      "plus-monthly": "pri_01m8f4f3m3f4g0dpkg34e3xqz5",
+      "plus-yearly": "pri_01m8f4gqggpzypbqf58a0yq90e",
+      "pro-monthly": "pri_01m8f4hqbz4gd9zc7gza4wxnpr",
+      "pro-yearly": "pri_01m8f4j4qmkxesevsbvvdj211n",
+      "exam-pass": "pri_01m8f4kg2dbjm0nb8nh7s64b4f"
+    };
+    const replaceEur = (str, amountPattern, replacement) => {
+      if (!replacement) return str;
+      const re = new RegExp(`(?:€\\s*${amountPattern}(?!\\d)|(?<!\\d)${amountPattern}\\s*€)`, "g");
+      return str.replace(re, replacement);
+    };
+    const applyPricingPreview = () => {
+      const Paddle = window.Paddle;
+      if (!Paddle || typeof Paddle.Initialize !== "function" || typeof Paddle.PricePreview !== "function") return;
+      try {
+        if (!window.__lfPaddleInit) {
+          Paddle.Initialize({ token: PADDLE_LIVE_TOKEN });
+          window.__lfPaddleInit = true;
+        }
+        const entries = Object.entries(PRICE_MAP);
+        const idToKey = new Map(entries.map(([k, id]) => [id, k]));
+        const items = entries.map(([, priceId]) => ({ priceId, quantity: 1 }));
+        Promise.all([
+          Paddle.PricePreview({ items }),
+          !launchExpired
+            ? Paddle.PricePreview({ items, discountId: PADDLE_LAUNCH_DISCOUNT }).catch(() => null)
+            : Promise.resolve(null)
+        ]).then(([regRes, discRes]) => {
+          const currency = regRes?.data?.currencyCode || regRes?.data?.currency_code;
+          const regLines = regRes?.data?.details?.lineItems || regRes?.data?.details?.line_items || [];
+          if (!currency || !regLines.length) return;
+          const discMap = new Map();
+          for (const line of discRes?.data?.details?.lineItems || discRes?.data?.details?.line_items || []) {
+            if (line?.price?.id) discMap.set(line.price.id, line);
+          }
+          const parsed = {};
+          for (const line of regLines) {
+            const pid = line?.price?.id;
+            const key = pid ? idToKey.get(pid) : null;
+            const regTotals = line?.formattedTotals || line?.formatted_totals;
+            const regular = regTotals?.total || regTotals?.subtotal;
+            if (!key || !regular) continue;
+            const discLine = pid ? discMap.get(pid) : null;
+            const discTotals = discLine?.formattedTotals || discLine?.formatted_totals;
+            const launch = key !== "exam-pass" ? discTotals?.total : null;
+            parsed[key] = { regular, ...(launch && launch !== regular ? { launch } : {}) };
+          }
+          // Update plan summary cards (longest numbers first!)
+          const zeroFormatted = (() => {
+            try { return new Intl.NumberFormat(document.documentElement.lang || "en", { style: "currency", currency, maximumFractionDigits: 0 }).format(0); }
+            catch { return `0 ${currency}`; }
+          })();
+          document.querySelectorAll(".pricing-plan-grid .live-feature-card p strong").forEach((el) => {
+            let txt = el.textContent || "";
+            if (/^(?:€\s*0|0\s*€)$/.test(txt.trim())) { el.textContent = zeroFormatted; return; }
+            txt = replaceEur(txt, "119[.,]98", parsed["pro-yearly"]?.regular);
+            txt = replaceEur(txt, "59[.,]98", parsed["plus-yearly"]?.regular);
+            txt = replaceEur(txt, "34[.,]99", parsed["exam-pass"]?.regular);
+            txt = replaceEur(txt, "19[.,]98", parsed["pro-monthly"]?.regular);
+            txt = replaceEur(txt, "9[.,]98", parsed["plus-monthly"]?.regular);
+            el.textContent = txt;
+          });
+          // Update pricing tables
+          document.querySelectorAll("[data-launch-prices]").forEach((table) => {
+            const headerCell = table.querySelector("thead th:nth-child(3)");
+            if (headerCell && headerCell.textContent) {
+              headerCell.textContent = headerCell.textContent.replace(/\(EUR\)/g, `(${currency})`);
+            }
+            const firstRow = table.querySelector("tbody tr:first-child");
+            if (firstRow && firstRow.cells[2] && /^(?:€\s*0|0\s*€)$/.test((firstRow.cells[2].textContent || "").trim())) {
+              firstRow.cells[2].textContent = zeroFormatted;
+            }
+            table.querySelectorAll("tr[data-launch-plan]").forEach((row) => {
+              const plan = row.getAttribute("data-launch-plan");
+              const info = parsed[plan];
+              if (!info) return;
+              const regEl = row.cells[2]?.querySelector("s") || row.cells[2];
+              if (regEl) regEl.textContent = info.regular;
+              const discEl = row.cells[3]?.querySelector("strong") || row.cells[3];
+              if (discEl && info.launch) discEl.textContent = info.launch;
+            });
+            const lastRow = table.querySelector("tbody tr:last-child");
+            if (lastRow && !lastRow.hasAttribute("data-launch-plan") && parsed["exam-pass"]?.regular && lastRow.cells[2]) {
+              lastRow.cells[2].textContent = parsed["exam-pass"].regular;
+            }
+          });
+        }).catch(() => {});
+      } catch {}
+    };
+    const script = document.createElement("script");
+    script.src = "https://cdn.paddle.com/paddle/v2/paddle.js";
+    script.async = true;
+    script.onload = applyPricingPreview;
+    document.head.append(script);
   }
 
   // 1. Theme Initialization

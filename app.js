@@ -3327,12 +3327,122 @@ const LAUNCH_PRICES = {
   "pro-monthly": [1998, 999],
   "pro-yearly": [11998, 5999]
 };
+const PADDLE_LIVE_TOKEN = "live_5603b40fcfec047daa98c4c97da";
+const PADDLE_LAUNCH_DISCOUNT = "dsc_01ma1zj8r7m910rpg7e83psrzp";
+const PADDLE_PRICE_MAP = {
+  "plus-monthly": "pri_01m8f4f3m3f4g0dpkg34e3xqz5",
+  "plus-yearly": "pri_01m8f4gqggpzypbqf58a0yq90e",
+  "pro-monthly": "pri_01m8f4hqbz4gd9zc7gza4wxnpr",
+  "pro-yearly": "pri_01m8f4j4qmkxesevsbvvdj211n",
+  "exam-pass": "pri_01m8f4kg2dbjm0nb8nh7s64b4f"
+};
+let localizedPaddlePrices = null;
 
 function formatLaunchPrices(plan, lang) {
+  const live = localizedPaddlePrices?.items?.[plan];
+  if (live?.regular) {
+    return [live.regular, live.launch || live.regular];
+  }
   return LAUNCH_PRICES[plan].map((cents) => {
     const amount = (cents / 100).toFixed(2);
     return lang === "en" ? `€${amount}` : `${amount.replace(".", ",")} €`;
   });
+}
+
+function applyLocalizedPlanText(key, text) {
+  const items = localizedPaddlePrices?.items;
+  if (!items || typeof text !== "string") return text;
+  const replaceEur = (str, amountPattern, replacement) => {
+    if (!replacement) return str;
+    const re = new RegExp(`(?:€\\s*${amountPattern}(?!\\d)|(?<!\\d)${amountPattern}\\s*€)`, "g");
+    return str.replace(re, replacement);
+  };
+  if (key === "plans.plusPrice") {
+    let out = replaceEur(text, "59[.,]98", items["plus-yearly"]?.regular);
+    out = replaceEur(out, "9[.,]98", items["plus-monthly"]?.regular);
+    return out;
+  }
+  if (key === "plans.proPrice") {
+    let out = replaceEur(text, "119[.,]98", items["pro-yearly"]?.regular);
+    out = replaceEur(out, "19[.,]98", items["pro-monthly"]?.regular);
+    return out;
+  }
+  if (key === "plans.passPrice") {
+    return replaceEur(text, "34[.,]99", items["exam-pass"]?.regular);
+  }
+  return text;
+}
+
+function refreshLocalizedPriceDom(lang) {
+  document.querySelectorAll('[data-i18n="plans.plusPrice"], [data-i18n="plans.proPrice"], [data-i18n="plans.passPrice"]').forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    const base = I18N[lang]?.[key] ?? I18N.en[key];
+    if (base) el.innerHTML = applyLocalizedPlanText(key, base);
+  });
+  document.querySelectorAll("[data-offer-price]").forEach((price) => {
+    const [regular, offer] = formatLaunchPrices(price.dataset.offerPrice, lang);
+    const s = price.querySelector("s");
+    const strong = price.querySelector("strong");
+    if (s) s.textContent = regular;
+    if (strong) strong.textContent = offer;
+  });
+}
+
+function loadLocalizedPaddlePrices() {
+  if (window.location.protocol === "file:") return;
+  const runPreview = () => {
+    const Paddle = window.Paddle;
+    if (!Paddle || typeof Paddle.Initialize !== "function" || typeof Paddle.PricePreview !== "function") return;
+    try {
+      if (!window.__lfPaddleInit) {
+        Paddle.Initialize({ token: PADDLE_LIVE_TOKEN });
+        window.__lfPaddleInit = true;
+      }
+      const entries = Object.entries(PADDLE_PRICE_MAP);
+      const idToKey = new Map(entries.map(([k, id]) => [id, k]));
+      const items = entries.map(([, priceId]) => ({ priceId, quantity: 1 }));
+      const launchActive = Date.now() <= WEB_LAUNCH_UNTIL;
+      Promise.all([
+        Paddle.PricePreview({ items }),
+        launchActive
+          ? Paddle.PricePreview({ items, discountId: PADDLE_LAUNCH_DISCOUNT }).catch(() => null)
+          : Promise.resolve(null)
+      ]).then(([regRes, discRes]) => {
+        const currency = regRes?.data?.currencyCode || regRes?.data?.currency_code;
+        const regLines = regRes?.data?.details?.lineItems || regRes?.data?.details?.line_items || [];
+        if (!currency || !regLines.length) return;
+        const discMap = new Map();
+        for (const line of discRes?.data?.details?.lineItems || discRes?.data?.details?.line_items || []) {
+          if (line?.price?.id) discMap.set(line.price.id, line);
+        }
+        const parsed = {};
+        for (const line of regLines) {
+          const pid = line?.price?.id;
+          const key = pid ? idToKey.get(pid) : null;
+          const regTotals = line?.formattedTotals || line?.formatted_totals;
+          const regular = regTotals?.total || regTotals?.subtotal;
+          if (!key || !regular) continue;
+          const discLine = pid ? discMap.get(pid) : null;
+          const discTotals = discLine?.formattedTotals || discLine?.formatted_totals;
+          const launch = key !== "exam-pass" ? discTotals?.total : null;
+          parsed[key] = { regular, ...(launch && launch !== regular ? { launch } : {}) };
+        }
+        if (Object.keys(parsed).length) {
+          localizedPaddlePrices = { currency, items: parsed };
+          refreshLocalizedPriceDom(currentLang);
+        }
+      }).catch(() => {});
+    } catch {}
+  };
+  if (window.Paddle) {
+    runPreview();
+    return;
+  }
+  const script = document.createElement("script");
+  script.src = "https://cdn.paddle.com/paddle/v2/paddle.js";
+  script.async = true;
+  script.onload = runPreview;
+  document.head.append(script);
 }
 
 for (const dictionary of Object.values(I18N)) {
@@ -4462,6 +4572,7 @@ function setLanguage(lang) {
       el.lang = val === undefined ? "en" : lang;
       el.dir = lang === "ar" ? "rtl" : "ltr";
       val ??= I18N.en[key].replace(/€(\d+)\.(\d+)/g, "$1,$2 €");
+      val = applyLocalizedPlanText(key, val);
     }
     if (val !== undefined) el.innerHTML = val;
   });
@@ -4653,4 +4764,5 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initial render
   updateAppGallery = setupAppGallery();
   setLanguage(detectInitialLang());
+  loadLocalizedPaddlePrices();
 });
