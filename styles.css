@@ -1233,7 +1233,7 @@ h2[id^="launch-notification-privacy-"] {
 }
 
 .app-gallery-dialog {
-  width: min(448px, calc((100dvh - 104px) * 780 / 1688 + 18px));
+  width: min(448px, calc((100dvh - 104px) * 1290 / 2430 + 18px));
   max-width: calc(100% - 24px);
   max-height: calc(100% - 24px);
   padding: 0;
@@ -4513,11 +4513,13 @@ html:has(.app-gallery-dialog[open]) {
 }
 
 .lf-showcase-phone-btn img {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 21px;
-  aspect-ratio: 780 / 1688;
-  object-fit: cover;
+  aspect-ratio: 1290 / 2430;
+  object-fit: contain;
+  background: #faf7f2;
 }
 
 .lf-showcase-zoom-hint {
