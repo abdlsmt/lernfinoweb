@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lernfino — Sedikit bahasa Jerman di setiap halaman bersama Fino · Kini tersedia</title>
-  <meta name="description" content="Belajar bahasa Jerman dari A1 hingga C1 dengan pelajaran terpandu dan latihan ujian. Mulai gratis di web atau unduh di App Store dan Google Play. Promo peluncuran 50% hingga 15 Januari 2027." />
+  <title>Lernfino · Bahasa Jerman A1–C1 Serba Ada, Ujian Simulasi Terus Bertambah &amp; Pelatih AI</title>
+  <meta name="description" content="Ganti 4 aplikasi terpisah dengan satu ekosistem bahasa Jerman lengkap: jalur A1–C1, arsip simulasi ujian berwaktu yang terus bertambah (Goethe, telc, ÖSD, DTZ, C1), pelatih AI berbicara &amp; menulis, buku audio, gim, dan bahasa Jerman medis. Diskon peluncuran 50% hingga 15 Januari 2027." />
   <meta name="theme-color" content="#181E29" />
   <link rel="canonical" href="https://lernfino.com/id/" />
   <link rel="alternate" hreflang="en" href="https://lernfino.com/" />
@@ -28,30 +28,54 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="id_ID" />
   <meta property="og:url" content="https://lernfino.com/id/" />
-  <meta property="og:title" content="Lernfino — Sedikit bahasa Jerman di setiap halaman bersama Fino · Kini tersedia" />
-  <meta property="og:description" content="Belajar bahasa Jerman dari A1 hingga C1 dengan pelajaran terpandu dan latihan ujian. Mulai gratis di web atau unduh di App Store dan Google Play. Promo peluncuran 50% hingga 15 Januari 2027." />
+  <meta property="og:title" content="Lernfino · Bahasa Jerman A1–C1 Serba Ada, Ujian Simulasi Terus Bertambah &amp; Pelatih AI" />
+  <meta property="og:description" content="Ganti 4 aplikasi terpisah dengan satu ekosistem bahasa Jerman lengkap: jalur A1–C1, arsip simulasi ujian berwaktu yang terus bertambah (Goethe, telc, ÖSD, DTZ, C1), pelatih AI berbicara &amp; menulis, buku audio, gim, dan bahasa Jerman medis. Diskon peluncuran 50% hingga 15 Januari 2027." />
   <meta property="og:image" content="https://lernfino.com/Lernfino%20Deutsch%20Fox%20Icon.png" />
 
   <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="apple-touch-icon" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
-  <link rel="manifest" href="../site.webmanifest?v=20261220-v57" />
-  <link rel="stylesheet" href="../styles.css?v=20261220-v57" />
+  <link rel="manifest" href="../site.webmanifest?v=20261225-v2" />
+  <script id="auto-lang-redirect">
+    (() => {
+      const { pathname, protocol, search, hash } = window.location;
+      if (protocol === "file:" || (pathname !== "/" && pathname !== "/index.html")) return;
+      if (new URLSearchParams(search).has("lang")) return;
+      if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegram|twitterbot|linkedinbot|lighthouse|pagespeed/i.test(navigator.userAgent)) return;
+      try {
+        if (localStorage.getItem("lernfino_web_lang_manual") !== null) return;
+      } catch {}
+
+      const supported = /^(en|tr|de|es|pt|fr|it|pl|ar|ru|uk|hi|vi|id|zh)$/;
+      const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+      for (const locale of languages) {
+        const lang = locale?.split("-")[0].toLowerCase();
+        if (!supported.test(lang)) continue;
+        if (lang !== "en") {
+          window.location.replace(`/${lang}/${search}${hash}`);
+          document.documentElement.hidden = true;
+        }
+        return;
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="../styles.css?v=20261225-v2" />
 </head>
 <body>
   <!-- Header -->
   <header class="site-header home-header">
     <!-- launch-banner:start -->
     <div class="launch-promo" data-launch-offer>
-      <a class="container launch-promo-inner" href="#launch-offer">
+      <a class="container launch-promo-inner" href="#pricing">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9L12 2zM19 14v6m-3-3h6"/>
         </svg>
-        <strong data-i18n="conversion.offerTitle" dir="auto">Diskon peluncuran 50%</strong>
-        <time datetime="2027-01-15" data-i18n="conversion.deadline" dir="auto">Hingga 15 Januari 2027</time>
-        <span class="launch-promo-action"><span data-i18n="conversion.offerLink" dir="auto">Lihat penawaran</span> <span class="conversion-arrow" aria-hidden="true">→</span></span>
+        <strong data-i18n="conversion.offerTitle">Diskon 50% untuk peluncuran</strong>
+        <time datetime="2027-01-15" data-i18n="conversion.deadline">Hingga 15 Januari 2027</time>
+        <span class="launch-promo-action"><span data-i18n="conversion.offerLink">Lihat penawaran</span> <span class="conversion-arrow" aria-hidden="true">→</span></span>
       </a>
     </div>
     <!-- launch-banner:end -->
+
     <div class="container header-inner">
       <a href="#" class="brand-logo" aria-label="Lernfino Home">
         <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino Fino mascot logo" class="brand-img" />
@@ -62,24 +86,20 @@
       </a>
 
       <nav class="main-nav" aria-label="Main Navigation">
-        <a href="#demo" data-i18n="nav.demo">Demo langsung</a>
-        <a href="#features" data-i18n="nav.features">Apa isinya?</a>
-        <a href="#compare" data-i18n="nav.compare">Sudah ada di aplikasi</a>
-        <a href="#how" data-i18n="nav.how">Cara kerja</a>
+        <a href="#why" data-i18n="nav.why">Mengapa Lernfino?</a>
+        <a href="#showcase" data-i18n="nav.showcase">Isi Aplikasi</a>
+        <a href="#pricing" data-i18n="nav.pricing">Harga</a>
+        <a href="#how" data-i18n="nav.how">Rutinitas Harian</a>
         <a href="#channel" data-i18n="nav.channel">YouTube</a>
-        <a href="#launch" data-i18n="nav.launch">Peluncuran</a>
-        <a href="../level-test/" data-i18n="nav.tools">Alat belajar</a>
       </nav>
 
       <div class="header-actions">
-        <!-- Language Switcher (TR | EN | DE) -->
         <div class="lang-switcher" role="group" aria-label="Language Selection">
           <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
-          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
         </div>
 
-        <!-- Language Selector (all 15 languages) -->
         <select class="lang-select" id="langSelect" aria-label="Language">
           <option value="en">English</option>
           <option value="tr">Türkçe</option>
@@ -98,7 +118,6 @@
           <option value="zh">中文</option>
         </select>
 
-        <!-- Theme Toggle -->
         <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
           <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -116,483 +135,307 @@
           </svg>
         </button>
 
+        <a href="https://app.lernfino.com" class="header-cta-pill" data-i18n="nav.cta">Mulai Gratis</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- launch-hero:start -->
-    <section class="conversion-hero" aria-labelledby="conversion-title">
-      <div class="container conversion-grid">
-        <div class="conversion-copy">
-          <p class="conversion-kicker"><span aria-hidden="true"></span><span data-i18n="conversion.kicker" dir="auto">Bahasa Jerman A1–C1 &amp; persiapan ujian</span></p>
-          <h1 id="conversion-title" data-i18n="conversion.title" dir="auto">Belajar bahasa Jerman.<br><em>Siap hadapi ujian.</em></h1>
-          <p class="conversion-subtitle" data-i18n="conversion.subtitle" dir="auto">Belajar dengan pelajaran terpandu dan simulasi ujian berwaktu. Coba pelajaran pertama langsung di browser Anda.</p>
-        </div>
+    <!-- HERO -->
+    <section class="lf-hero" aria-labelledby="hero-title">
+      <div class="container lf-hero-grid">
+        <div class="lf-hero-copy">
+          <p class="lf-kicker"><span class="lf-kicker-dot" aria-hidden="true"></span><span data-i18n="conversion.kicker">A1–C1 · Ekosistem Bahasa Jerman Serba Ada</span></p>
+          <h1 id="hero-title" data-i18n="conversion.title">Satu Aplikasi.<br><em>Setiap Langkah Menuju Jerman yang Fasih.</em></h1>
+          <p class="lf-hero-sub" data-i18n="conversion.subtitle">Jauh melampaui sekadar mencocokkan kata: pelajaran A1–C1 terstruktur, arsip simulasi ujian berwaktu yang terus bertambah, pelatihan AI langsung untuk berbicara &amp; menulis, buku audio Jerman jernih, podcast, gim, dan bahasa Jerman medis — semuanya di satu tempat.</p>
 
-        <div class="conversion-preview">
-          <div class="preview-showcase">
-            <div class="preview-badges preview-badges-top">
-              <bdi class="preview-badge preview-badge-level">A1–C1</bdi>
-              <span class="preview-badge preview-badge-languages" data-i18n="conversion.previewLanguages">15 bahasa</span>
+          <div class="lf-hero-actions" id="download">
+            <a class="lf-cta-web" href="https://app.lernfino.com">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4.5V21"/>
+              </svg>
+              <span><strong data-i18n="conversion.web">Mulai gratis di web</strong><small data-i18n="conversion.webNote">Pelajaran pertama · tanpa instalasi</small></span>
+              <span class="conversion-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="lf-store-btn" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="24" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
+              <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.appleBadge">Unduh di</small><strong>App Store</strong></span>
+              <span class="conversion-sr-only" data-i18n="conversion.appleAction">Unduh di App Store</span>
+            </a>
+
+            <a class="lf-store-btn" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 512 512" width="22" height="24"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
+              <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.playBadge">Temukan di</small><strong>Google Play</strong></span>
+              <span class="conversion-sr-only" data-i18n="conversion.playAction">Dapatkan di Google Play</span>
+            </a>
+          </div>
+
+          <div class="lf-hero-stats" aria-label="Highlights">
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat1Top">Jalur A1–C1</strong>
+              <span data-i18n="hero.stat1Sub">Dari nol hingga tingkat akademik</span>
             </div>
-            <div class="preview-mascot">
-              <img src="../02_Fino_Selam_Veriyor.png" width="360" height="360" alt="Fino" fetchpriority="high">
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat2Top">Ujian Terus Bertambah</strong>
+              <span data-i18n="hero.stat2Sub">Goethe · telc · ÖSD · DTZ · C1</span>
             </div>
-            <div class="preview-badges preview-badges-bottom">
-              <bdi class="preview-badge preview-badge-exams">Goethe · telc · ÖSD · DTZ</bdi>
-              <span class="preview-badge preview-badge-roleplay" dir="auto" data-i18n="demo.modeRoleplay">🎭 Karakter bermain peran</span>
-              <span class="preview-badge preview-badge-practice" data-i18n="conversion.previewPractice">Umpan balik AI opsional</span>
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat3Top">Audio Jernih</strong>
+              <span data-i18n="hero.stat3Sub">Setiap kata, buku &amp; ujian</span>
+            </div>
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat4Top">15 Bahasa</strong>
+              <span data-i18n="hero.stat4Sub">Mulai gratis · tanpa kartu</span>
             </div>
           </div>
-          <span class="conversion-sr-only" data-i18n="conversion.preview" dir="auto">Jalur belajar</span>
-          <div class="preview-phone" aria-hidden="true">
-            <img src="../screens/hero-en-path.webp" width="420" height="791" alt="">
+        </div>
+
+        <div class="lf-hero-stage">
+          <div class="lf-stage-inner">
+            <div class="lf-stage-mascot-col">
+              <div class="lf-hero-mascot">
+                <img src="../02_Fino_Selam_Veriyor.png" width="360" height="360" alt="Fino mascot welcoming you" fetchpriority="high" />
+              </div>
+            </div>
+            <div class="lf-stage-phone" aria-hidden="true">
+              <img id="heroPhoneImg" src="../screens/hero-en-path.webp" width="420" height="791" alt="" />
+            </div>
+          </div>
+          <div class="lf-hero-float-badges">
+            <span class="lf-float-chip" data-i18n="hero.chip1">🎓 Goethe · telc · ÖSD · DTZ · C1</span>
+            <span class="lf-float-chip" data-i18n="hero.chip2">🎭 Roleplay Langsung Fino AI</span>
+            <span class="lf-float-chip" data-i18n="hero.chip3">🎧 Buku Audio &amp; Podcast</span>
+            <span class="lf-float-chip" data-i18n="hero.chip4">🩺 Jerman Medis · FSP</span>
           </div>
         </div>
-
-        <div class="conversion-actions" id="download">
-          <a class="conversion-web" href="https://app.lernfino.com">
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4.5V21"/>
-            </svg>
-            <span><strong data-i18n="conversion.web" dir="auto">Mulai gratis di web</strong><small data-i18n="conversion.webNote" dir="auto">Pelajaran pertama · tanpa instalasi</small></span>
-            <span class="conversion-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="conversion-store" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="25" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
-            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.appleBadge" dir="auto">Unduh di</small><strong>App Store</strong></span>
-            <span class="conversion-sr-only" data-i18n="conversion.appleAction" dir="auto">Unduh di App Store</span>
-          </a>
-          <a class="conversion-store" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 512 512" width="24" height="26"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
-            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.playBadge" dir="auto">Temukan di</small><strong>Google Play</strong></span>
-            <span class="conversion-sr-only" data-i18n="conversion.playAction" dir="auto">Temukan di Google Play</span>
-          </a>
-        </div>
-
-        <ul class="conversion-proof">
-          <li data-i18n="conversion.proofFree" dir="auto">Mulai gratis</li>
-          <li data-i18n="conversion.proofCard" dir="auto">Tanpa kartu kredit</li>
-          <li><bdi>A1–C1</bdi></li>
-          <li><bdi>Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule</bdi></li>
-          <li data-i18n="conversion.proofLanguages" dir="auto">15 bahasa</li>
-        </ul>
       </div>
     </section>
-    <!-- launch-hero:end -->
 
-    <!-- launch-pricing:start -->
-    <section class="container conversion-offer" id="launch-offer" aria-labelledby="launch-offer-title" data-launch-offer>
-      <div class="conversion-offer-card">
-        <div class="conversion-offer-content">
-          <h2 id="launch-offer-title" data-i18n="conversion.offerTitle" dir="auto">Diskon peluncuran 50%</h2>
-          <time datetime="2027-01-15" data-i18n="conversion.deadline" dir="auto">Hingga 15 Januari 2027</time>
-          <p data-i18n="conversion.offerDetails" dir="auto">Langganan web Plus dan Pro yang memenuhi syarat mendapat diskon 50% untuk bulan atau tahun pertama. Harga standar berlaku saat perpanjangan. Pastikan kelayakan saat pembayaran.</p>
-          <div class="conversion-offer-actions">
-            <a href="https://app.lernfino.com" class="btn btn-primary" data-i18n="conversion.web" dir="auto">Mulai gratis di web</a>
-            <a href="../pricing/" class="btn conversion-all-plans" data-i18n="conversion.plans" dir="auto">Lihat semua paket</a>
+    <!-- WHY LERNFINO: ALL-IN-ONE DIFFERENTIATION -->
+    <section class="lf-sec lf-sec--soft" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="why.eyebrow">MENGAPA LERNFINO?</span>
+          <h2 id="why-title" data-i18n="why.title">Gim kata sederhana tak cukup untuk lulus ujian — <em>dapatkan semuanya dalam satu aplikasi.</em></h2>
+          <p data-i18n="why.subtitle">Berhenti berpindah-pindah antara aplikasi kursus, buku ujian mahal, tutor berbicara, dan langganan buku audio. Lernfino menyatukan seluruh ekosistem belajar bahasa Jerman di bawah satu atap.</p>
+        </div>
+
+        <div class="lf-replace-bar">
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old1">Hanya mencocokkan kata dasar</span>
+            <span class="lf-replace-new" data-i18n="why.new1">Jalur lengkap A1–C1, dialog &amp; tata bahasa</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old2">Buku ujian cetak yang mahal</span>
+            <span class="lf-replace-new" data-i18n="why.new2">Arsip simulasi ujian berwaktu yang terus bertambah</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old3">Ragu saat mulai berbicara</span>
+            <span class="lf-replace-new" data-i18n="why.new3">Roleplay Fino AI &amp; pelatih ujian 24/7</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old4">Aplikasi belajar yang terpisah-pisah</span>
+            <span class="lf-replace-new" data-i18n="why.new4">Buku audio, gim, duel &amp; bahasa Jerman medis</span>
           </div>
         </div>
-        <div class="conversion-offer-prices">
-          <div class="conversion-price-plan">
-            <h3>Plus</h3>
-            <dl>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstMonth" dir="auto">Bulan pertama</dt>
+
+        <div class="lf-bento-grid">
+          <article class="lf-bento-card" data-accent="gold">
+            <div class="lf-bento-icon" aria-hidden="true">🎓</div>
+            <span class="lf-bento-tag" data-i18n="why.b1Tag">Paket baru ditambah rutin</span>
+            <h3 data-i18n="why.b1Title">Arsip Simulasi Ujian yang Terus Bertambah</h3>
+            <p data-i18n="why.b1Desc">Bersiaplah untuk Goethe, telc, ÖSD, DTZ, Goethe C1, dan telc C1 Hochschule dengan batas waktu nyata, bank kata, serta aturan putar ulang audio — dengan paket simulasi lengkap baru yang ditambahkan terus-menerus.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="sky">
+            <div class="lf-bento-icon" aria-hidden="true">🔊</div>
+            <span class="lf-bento-tag" data-i18n="why.b2Tag">Termasuk Mode Perjalanan</span>
+            <h3 data-i18n="why.b2Title">Audio Bahasa Jerman Jernih di Mana Saja</h3>
+            <p data-i18n="why.b2Desc">Dengarkan pelafalan bahasa Jerman yang jelas pada setiap kata, dialog, bab buku, podcast, dan rekaman ujian — lengkap dengan kontrol kecepatan serta Mode Perjalanan saat layar terkunci.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="violet">
+            <div class="lf-bento-icon" aria-hidden="true">🎭</div>
+            <span class="lf-bento-tag" data-i18n="why.b3Tag">AI · EU AI Act, Pasal 50(1)</span>
+            <h3 data-i18n="why.b3Title">Pelatih AI Langsung untuk Berbicara &amp; Menulis</h3>
+            <p data-i18n="why.b3Desc">Latih skenario harian dan ujian bersama Fino tanpa tekanan, serta dapatkan umpan balik AI opsional untuk tulisan dan ucapanmu berdasarkan kriteria ujian resmi.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="emerald">
+            <div class="lf-bento-icon" aria-hidden="true">📚</div>
+            <span class="lf-bento-tag" data-i18n="why.b4Tag">Ketuk kata mana pun + SRS</span>
+            <h3 data-i18n="why.b4Title">Buku Audio Berjenjang, Podcast &amp; Kamus</h3>
+            <p data-i18n="why.b4Desc">Baca cerita sesuai level dan ketuk kata Jerman mana pun untuk melihat artikel (der/die/das), bentuk jamak, dan catatan tata bahasa secara instan — langsung tersimpan ke dek SRS pintarmu.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="amber">
+            <div class="lf-bento-icon" aria-hidden="true">🎮</div>
+            <span class="lf-bento-tag" data-i18n="why.b5Tag">Kebiasaan harian yang seru</span>
+            <h3 data-i18n="why.b5Title">Gim, Duel Langsung &amp; Lemari Fino</h3>
+            <p data-i18n="why.b5Desc">Kuasai artikel dan kosakata lewat Hujan Artikel, Wordle Jerman, Balap Kata, Buku Kesalahan, peti harian, kostum Fino, dan Duel Langsung bersama teman.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="crimson">
+            <div class="lf-bento-icon" aria-hidden="true">🩺</div>
+            <span class="lf-bento-tag" data-i18n="why.b6Tag">Jalur Khusus · Beta</span>
+            <h3 data-i18n="why.b6Title">Bahasa Jerman Medis (Pflege · Medizin · FSP)</h3>
+            <p data-i18n="why.b6Desc">Dirancang bagi tenaga kesehatan yang bekerja di Jerman: Pflege, Altenpflege, Medizin, Ergotherapie, Physiotherapie, serta simulasi wawancara pasien FSP.</p>
+          </article>
+        </div>
+
+        <small class="exam-disclaimer" data-i18n="f4.disclaimer">Lernfino adalah aplikasi belajar independen. Simulasi ujiannya bukan materi ujian resmi. Lernfino tidak berafiliasi dengan Goethe-Institut, telc gGmbH, ÖSD, atau penyelenggara ujian lain dan tidak menjamin hasil ujian.</small>
+      </div>
+    </section>
+
+    <!-- 5-TAB INTERACTIVE APP SHOWCASE -->
+    <section class="lf-sec" id="showcase" aria-labelledby="showcase-title">
+      <div class="container">
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="showcase.eyebrow">TUR APLIKASI INTERAKTIF</span>
+          <h2 id="showcase-title" data-i18n="showcase.title">Jelajahi Setiap Sudut Lernfino</h2>
+          <p data-i18n="showcase.subtitle">Pilih tab di bawah untuk melihat tampilan asli di dalam aplikasi dan memutar contoh audio bahasa Jerman langsung dari browsermu.</p>
+        </div>
+
+        <div class="lf-tab-bar" role="tablist" aria-label="App Modules">
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="true" data-tab="path">🗺️ <span data-i18n="showcase.tab1">Jalur A1–C1</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="exams">🎓 <span data-i18n="showcase.tab2">Ujian &amp; Pelatih AI</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="roleplay">🦊 <span data-i18n="showcase.tab3">Roleplay Fino AI</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="library">📚 <span data-i18n="showcase.tab4">Buku, Audio &amp; Gim</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="health">🩺 <span data-i18n="showcase.tab5">Jerman Medis</span></button>
+        </div>
+
+        <div class="lf-showcase-panel" role="tabpanel" aria-live="polite">
+          <div class="lf-showcase-copy">
+            <span class="lf-showcase-kicker" id="showcaseKicker">JALUR BELAJAR TERSTRUKTUR</span>
+            <h3 id="showcaseHeading">Fasih selangkah demi selangkah dari A1 ke C1</h3>
+            <p id="showcaseDesc">Pelajaran harian yang singkat memadukan dialog nyata, audio Jerman yang jelas, latihan tata bahasa, dan pengulangan berjarak SRS pintar agar setiap kata melekat.</p>
+            <ul class="lf-showcase-bullets" id="showcaseBullets">
+              <li>Kurikulum lengkap A1–C1 dengan kartu pos kota berilustrasi</li>
+              <li>Kamus kontekstual sekali ketuk dengan artikel (der/die/das)</li>
+              <li>Latihan tata bahasa Kasus, susunan kalimat &amp; kata kerja berpreposisi</li>
+              <li>Tersinkronisasi di Web, Android &amp; iOS — plus paket offline</li>
+            </ul>
+            <p class="lf-showcase-sample-quote" id="showcaseQuote" lang="de">„Guten Morgen! Ich lerne jeden Tag zehn Minuten Deutsch mit Fino.“</p>
+            <div class="lf-showcase-controls">
+              <button type="button" class="lf-audio-sample-btn" id="showcaseAudioBtn">
+                <span aria-hidden="true">🔊</span>
+                <span id="showcaseAudioLabel" data-i18n="showcase.playAudio">Putar Contoh Audio Jerman</span>
+              </button>
+              <a href="https://app.lernfino.com" class="btn btn-primary" data-i18n="showcase.tryWeb">Coba gratis di web →</a>
+            </div>
+          </div>
+
+          <div class="lf-showcase-visual">
+            <button type="button" class="lf-showcase-phone-btn" id="showcaseZoomBtn" aria-label="Enlarge screenshot">
+              <img id="showcasePhoneImg" src="../screens/en-01-ogrenme-yolu.png?v=20261220-v57" width="780" height="1688" alt="Lernfino App Screen" />
+              <span class="lf-showcase-zoom-hint" aria-hidden="true">⤢</span>
+            </button>
+            <div class="lf-showcase-subscreens" id="showcaseSubscreens" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL 9-SCREEN REAL APP GALLERY -->
+    <section class="app-gallery" id="app-gallery" aria-labelledby="app-gallery-title" hidden></section>
+
+    <!-- LIVE LOCALIZED PADDLE PRICING (50% LAUNCH OFFER) -->
+    <section class="lf-sec lf-sec--soft" id="pricing" aria-labelledby="pricing-title">
+      <div class="container" id="launch-offer">
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="pricing.eyebrow">PAKET TRANSPARAN · MATA UANG LOKAL</span>
+          <h2 id="pricing-title" data-i18n="pricing.title">Mulai Gratis, Upgrade dengan Hemat 50% Peluncuran</h2>
+          <p data-i18n="pricing.subtitle" data-launch-offer>Langganan web Plus dan Pro yang memenuhi syarat mendapat diskon 50% untuk periode tagihan pertama hingga 15 Januari 2027. Harga tampil otomatis dalam mata uang lokalmu.</p>
+        </div>
+
+        <p class="lf-anchor-banner" data-i18n="pricing.anchor">💡 Bandingkan satu tahun penuh Lernfino dengan satu jam les privat atau satu buku ujian cetak — satu keanggotaan membuka seluruh ekosistem di Web, Android &amp; iOS.</p>
+
+        <div class="lf-plans-grid">
+          <article class="lf-plan-card">
+            <div class="lf-plan-head">
+              <span aria-hidden="true">🌱</span>
+              <h3 data-i18n="plans.freeTitle">Gratis</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.freeLabel">Paket gratis selamanya</dt>
+                <dd><strong data-i18n="plans.freePrice">0 €</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.freeDesc">Mulai dari pelajaran A1, coba unit dan buku pilihan dari level lebih tinggi, mainkan latihan harian, dan uji 2 evaluasi menulis + 2 evaluasi berbicara AI per akun. Mungkin menampilkan iklan.</p>
+            <a href="https://app.lernfino.com" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.freeCta">Mulai Gratis</a>
+          </article>
+
+          <article class="lf-plan-card">
+            <div class="lf-plan-head">
+              <span aria-hidden="true">⭐</span>
+              <h3 data-i18n="plans.plusTitle">Plus</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstMonth">Bulan pertama</dt>
                 <dd data-offer-price="plus-monthly" dir="ltr"><s>9,98 €</s><strong>4,99 €</strong></dd>
               </div>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstYear" dir="auto">Tahun pertama</dt>
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstYear">Tahun pertama</dt>
                 <dd data-offer-price="plus-yearly" dir="ltr"><s>59,98 €</s><strong>29,99 €</strong></dd>
               </div>
             </dl>
-          </div>
-          <div class="conversion-price-plan">
-            <h3>Pro</h3>
-            <dl>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstMonth" dir="auto">Bulan pertama</dt>
+            <p class="lf-plan-desc" data-i18n="plans.plusDesc">Akses bebas iklan ke jalur lengkap A1–C1, semua buku berjenjang, podcast, gim, skenario Hidup di Jerman, dan simulasi ujian inti. Termasuk 5 evaluasi menulis &amp; 2 berbicara AI/bulan.</p>
+            <a href="https://app.lernfino.com/paywall?plan=plus" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.plusCta">Pilih Plus (-50%)</a>
+          </article>
+
+          <article class="lf-plan-card lf-plan-card--pro">
+            <span class="lf-plan-badge" data-i18n="pricing.popularBadge" data-launch-offer>PALING POPULER · DISKON 50%</span>
+            <div class="lf-plan-head">
+              <span aria-hidden="true">👑</span>
+              <h3 data-i18n="plans.proTitle">Pro</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstMonth">Bulan pertama</dt>
                 <dd data-offer-price="pro-monthly" dir="ltr"><s>19,98 €</s><strong>9,99 €</strong></dd>
               </div>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstYear" dir="auto">Tahun pertama</dt>
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstYear">Tahun pertama</dt>
                 <dd data-offer-price="pro-yearly" dir="ltr"><s>119,98 €</s><strong>59,99 €</strong></dd>
               </div>
             </dl>
-          </div>
+            <p class="lf-plan-desc" data-i18n="plans.proDesc">Semua fitur Plus, ditambah ujian lengkap Goethe C1 &amp; telc C1 Hochschule, simulasi pasien FSP, Mitra Berbicara AI Langsung, serta 45 evaluasi menulis + 15 berbicara AI/bulan.</p>
+            <a href="https://app.lernfino.com/paywall?plan=pro" class="btn btn-primary lf-plan-cta" data-i18n="pricing.proCta">Pilih Pro (-50%)</a>
+          </article>
+
+          <article class="lf-plan-card">
+            <span class="lf-plan-badge" style="background:#181e29" data-i18n="pricing.passBadge">TANPA PERPANJANGAN</span>
+            <div class="lf-plan-head">
+              <span aria-hidden="true">🎫</span>
+              <h3 data-i18n="plans.passTitle">Tiket Ujian</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.oneTime">Sekali bayar · 12 minggu</dt>
+                <dd data-offer-price="exam-pass" dir="ltr"><strong data-i18n="plans.passPrice">34,99 €</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.passDesc">12 minggu akses Pro bebas iklan dengan total 120 evaluasi menulis dan 40 evaluasi berbicara AI. Dirancang untuk jadwal ujian terdekat — sekali bayar, tidak diperpanjang.</p>
+            <a href="https://app.lernfino.com/paywall?plan=exam-pass" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.passCta">Ambil Tiket Ujian</a>
+          </article>
         </div>
-      </div>
-    </section>
-    <!-- launch-pricing:end -->
 
-    <!-- INTERACTIVE DEMO SECTION -->
-    <section class="demo-section" id="demo">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="demo.eyebrow">PRATINJAU APLIKASI INTERAKTIF</span>
-          <h2 data-i18n="demo.title">Rasakan sekarang cara kerja Lernfino</h2>
-          <p data-i18n="demo.subtitle">Ganti level CEFR (A1–B2) pada kalimat cerita di bawah, ketuk kata apa pun untuk melihat kartu tata bahasa kontekstualnya, atau dengarkan audio bahasa Jerman.</p>
-        </div>
-
-        <div class="interactive-workbench">
-          <!-- Left: Reader Paper -->
-          <div class="demo-reader-card">
-            <div class="reader-topbar">
-              <div class="story-meta-row">
-                <img src="../01_Fino_Kitap_Okuyor_Sade.png" alt="Fino reading a book" class="fino-reader-badge" />
-                <div class="story-meta">
-                  <span class="story-tag" data-i18n="demo.storyTag">CERITA &amp; EPISODE VIDEO</span>
-                  <strong id="demoStoryTitle">Der kleine Garten</strong>
-                </div>
-              </div>
-
-              <!-- CEFR Level Switcher -->
-              <div class="cefr-pills" role="tablist" aria-label="CEFR Level">
-                <button type="button" class="cefr-btn active" data-level="A1">A1</button>
-                <button type="button" class="cefr-btn" data-level="A2">A2</button>
-                <button type="button" class="cefr-btn" data-level="B1">B1</button>
-                <button type="button" class="cefr-btn" data-level="B2">B2</button>
-              </div>
-            </div>
-
-            <!-- Reader Mode Bar -->
-            <div class="reader-modes-bar">
-              <span class="mode-chip active">
-                <span class="dot-green"></span>
-                <span data-i18n="demo.modeRead">Membaca dengan sorotan sinkron</span>
-              </span>
-              <span class="mode-chip" data-i18n="demo.modeListenFirst">🎧 Mode Dengarkan dulu</span>
-              <span class="mode-chip" data-i18n="demo.modeRoleplay">🎭 Karakter bermain peran</span>
-            </div>
-
-            <!-- Active Sentence Area -->
-            <div class="sentence-stage">
-              <div class="sentence-header">
-                <span class="level-indicator" id="demoLevelBadge">A1 · Beginner (Präsens)</span>
-                <button type="button" class="audio-play-btn" id="speakSentenceBtn">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                  <span data-i18n="demo.listenBtn">Dengarkan kalimat</span>
-                </button>
-              </div>
-
-              <p class="german-sentence" id="demoGermanSentence" lang="de">
-                <!-- Populated dynamically by app.js -->
-              </p>
-
-              <p class="sentence-translation" id="demoSentenceTranslation">
-                <!-- Populated dynamically by app.js -->
-              </p>
-
-              <div class="tap-instruction">
-                <span class="pulse-ring"></span>
-                <span data-i18n="demo.tapHint">Tips: setiap kata dalam kalimat bisa diketuk. Ketuk satu kata untuk langsung melihat artikel, catatan tata bahasa, dan pengucapan bahasa Jermannya.</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Live Contextual Dictionary Panel -->
-          <aside class="demo-dict-card" aria-live="polite">
-            <div class="dict-card-header">
-              <span data-i18n="demo.dictHeader">KAMUS KONTEKSTUAL &amp; TATA BAHASA</span>
-              <button type="button" class="dict-audio-btn" id="speakWordBtn" title="Play word audio">
-                🔊 <span id="dictWordAudioLabel" data-i18n="demo.listenWord">Dengarkan</span>
-              </button>
-            </div>
-
-            <div class="dict-card-body">
-              <div class="dict-article" id="dictArticle">Preposition</div>
-              <h3 class="dict-headword" id="dictHeadword" lang="de">Brief</h3>
-              <div class="dict-meaning" id="dictMeaning">letter</div>
-
-              <div class="dict-grammar-box">
-                <strong data-i18n="demo.grammarTitle">Catatan tata bahasa &amp; konteks:</strong>
-                <p id="dictGrammarNote">Two-way preposition. Answers 'Where?' and therefore takes the Dative case: 'hinter ihrem Haus'.</p>
-              </div>
-
-              <div class="dict-example-box">
-                <small data-i18n="demo.exampleTitle">KALIMAT CONTOH</small>
-                <p class="dict-example-de" id="dictExampleDe" lang="de">Ich schreibe meiner Mutter einen langen Brief.</p>
-                <p class="dict-example-tr" id="dictExampleTr">The garden is behind the building.</p>
-              </div>
-
-              <button type="button" class="btn btn-srs full-w" id="saveWordBtn">
-                <span id="saveWordIcon">＋</span>
-                <span id="saveWordText" data-i18n="demo.saveBtn">Tambahkan ke kosakata saya (SRS)</span>
-              </button>
-            </div>
-          </aside>
+        <div class="lf-pricing-foot">
+          <a href="../pricing/" class="btn btn-secondary" data-i18n="pricing.allDetails">Bandingkan semua fitur, kuota &amp; ketentuan →</a>
+          <p class="lf-pricing-note" data-i18n="pricing.legalNote">Harga standar berlaku saat perpanjangan paket bulanan/tahunan. Batalkan kapan saja. Tiket Ujian adalah pembayaran sekali bayar untuk 12 minggu dan tidak pernah diperpanjang otomatis. Pesanan web diproses oleh Paddle (Merchant of Record).</p>
         </div>
       </div>
     </section>
 
-    <!-- 4 CORE MODULES (BENTO GRID) -->
-    <section class="features-section" id="features">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="features.eyebrow">ADA APA DI DALAM LERNFINO?</span>
-          <h2 data-i18n="features.title">Ekosistem lengkap untuk belajar bahasa Jerman</h2>
-          <p data-i18n="features.subtitle">Cerita bacaan bertingkat, pelajaran video interaktif, kamus kontekstual, dan latihan format ujian Goethe/ÖSD dalam satu aplikasi.</p>
-        </div>
-
-        <div class="bento-grid">
-          <!-- Feature 1: Stories -->
-          <article class="bento-card bento-large">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-amber" data-i18n="f1.badge">PERPUSTAKAAN BERTINGKAT A1 · A2 · B1 · B2</span>
-              <img src="../06_Fino_Kitap_Okuyor_Alternatif.png" alt="Fino reading" class="bento-mini-fino" />
-            </div>
-            <h3 data-i18n="f1.title">Cerita &amp; buku audio per level</h3>
-            <p data-i18n="f1.desc">Ikuti jalur belajar terstruktur dari A1 hingga B2 dengan cerita dan artikel bernarasi bahasa Jerman.</p>
-            <ul class="feature-list">
-              <li data-i18n="f1.b1">Sorotan audio sinkron kata demi kata dan pengaturan kecepatan putar</li>
-              <li data-i18n="f1.b2">Mode <strong>«Dengarkan dulu»</strong> untuk melatih telinga sebelum teks ditampilkan</li>
-              <li data-i18n="f1.b3">Mode <strong>«Karakter bermain peran»</strong> untuk bergiliran berbicara dalam dialog cerita</li>
-              <li data-i18n="f1.b4">Terjemahan kalimat dan kuis pemahaman di akhir bab</li>
-              <li data-i18n="f1.b5"><strong>Mulai dari nol:</strong> jalur belajar langkah demi langkah dari A1 sampai B2 dengan pelajaran singkat</li>
-            </ul>
-          </article>
-
-          <!-- Feature 2: Interactive Videos -->
-          <article class="bento-card">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-gold" data-i18n="f2.badge">PELAJARAN VIDEO &amp; SHORTS</span>
-              <img src="../08_Fino_Klaper_Video.png" alt="Fino with clapperboard" class="bento-mini-fino fino-scale-up" />
-            </div>
-            <h3 data-i18n="f2.title">Video interaktif &amp; Shorts</h3>
-            <p data-i18n="f2.desc">Tonton episode interaktif <em>Brief im falschen Kasten</em> (Tim &amp; Lea, A2) dan klip Shorts vertikal, atau beralih ke mode <strong>«Belajar sebagai pelajaran»</strong> dengan titik cek adegan demi adegan.</p>
-            <ul class="feature-list">
-              <li data-i18n="f2.b1">Pertanyaan pemahaman interaktif yang berhenti otomatis di akhir adegan</li>
-              <li data-i18n="f2.b2">Ketuk kata apa pun di transkrip video untuk membuka kartu kamusnya</li>
-              <li data-i18n="f2.b3">Pelajaran <strong>Shorts</strong> vertikal dengan kuis mini yang cepat</li>
-              <li data-i18n="f2.b4"><strong>Hidup di Jerman:</strong> skenario sehari-hari dengan dialog, latihan, dan bermain peran</li>
-            </ul>
-          </article>
-
-          <!-- Feature 3: Smart Dictionary & SRS -->
-          <article class="bento-card">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-crimson" data-i18n="f3.badge">KAMUS PINTAR &amp; SRS</span>
-              <img src="../03_Fino_Basparmak_Gosteriyor.png" alt="Fino thumbs up" class="bento-mini-fino" />
-            </div>
-            <h3 data-i18n="f3.title">Buku kosakata kontekstual</h3>
-            <p data-i18n="f3.desc">Artikel kata benda (<em>der/die/das</em>), bentuk jamak, dan konjugasi kata kerja ada di ujung jari. Setiap kata yang disimpan menyimpan kalimat cerita dan video tempat Anda menemukannya.</p>
-
-            <div class="bento-stat-callout">
-              <div class="bento-stat-tag">
-                <span class="pulse-mini-dot"></span>
-                <span data-i18n="f3.statPill">KAMUS AUDIO</span>
-              </div>
-              <p data-i18n="f3.statHighlight">Arsip kosakata Lernfino mencakup audio kata, panduan artikel, bentuk jamak, dan contoh nyata dari cerita A1 sampai B2.</p>
-            </div>
-
-            <ul class="feature-list">
-              <li data-i18n="f3.b1">Algoritma pengulangan berjarak (SRS) untuk ulasan harian yang terstruktur</li>
-              <li data-i18n="f3.b2">Lihat konteks cerita yang disimpan langsung di kartu hafalan Anda</li>
-              <li data-i18n="f3.b3">Catatan tata bahasa yang jelas dan ramah bagi pembelajar</li>
-              <li data-i18n="f3.b4"><strong>Pelatih tata bahasa:</strong> artikel, kasus &amp; preposisi, penyusunan kalimat, dan kata kerja</li>
-              <li data-i18n="f3.b5"><strong>Antarmuka 15 bahasa:</strong> gunakan aplikasi dalam bahasa Anda sendiri</li>
-            </ul>
-          </article>
-
-          <!-- Feature 4: Goethe & ÖSD Format Practice -->
-          <article class="bento-card bento-large">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-navy" data-i18n="f4.badge">LATIHAN FORMAT GOETHE &amp; ÖSD</span>
-              <img src="../05_Fino_Lernfino_Kitabiyla.png" alt="Fino holding exam book" class="bento-mini-fino fino-scale-up" />
-            </div>
-            <h3 data-i18n="f4.title">Latihan format ujian Goethe/ÖSD</h3>
-            <p data-i18n="f4.desc">Ujian latihan Hören dan Lesen berwaktu dalam format Goethe/ÖSD dari A1 sampai B2, set latihan, tugas menulis, dan set berbicara, plus umpan balik AI opsional (perlu persetujuan eksplisit dari orang dewasa berusia 18 tahun ke atas).</p>
-            <ul class="feature-list">
-              <li data-i18n="f4.b1"><strong>Ujian latihan Hören &amp; Lesen:</strong> ujian Hören dan Lesen berwaktu dari A1 sampai B2 dengan navigasi langkah demi langkah dan lompatan ke bagian audio yang memuat jawaban</li>
-              <li data-i18n="f4.b2"><strong>Tugas Schreiben &amp; Sprechen:</strong> tugas menulis Schreiben dan set berbicara Sprechen dengan teks contoh serta penilaian AI opsional untuk usia 18 tahun ke atas (dengan persetujuan eksplisit, sesuai batas paket)</li>
-              <li data-i18n="f4.b3"><strong>Set latihan ujian:</strong> set A1 sampai B2 yang mencakup Grammatik, Hören, Lesen, dan Wortschatz</li>
-              <li data-i18n="f4.b4"><strong>Mode ujian &amp; mode belajar:</strong> berlatih dengan pengatur waktu format atau belajar bebas sesuai pengaturan Anda sendiri</li>
-              <li data-i18n="f4.b5"><strong>8 ujian latihan lengkap &amp; set format telc:</strong> delapan ujian latihan lengkap dalam format Goethe/ÖSD plus set latihan independen dalam format telc</li>
-            </ul>
-            <small class="exam-disclaimer" data-i18n="f4.disclaimer">* Bukan materi ujian resmi Goethe-Institut, ÖSD, atau telc gGmbH. Latihan independen dalam format ujian; tidak menjanjikan hasil ujian apa pun.</small>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- LIVE IN THE APP SECTION (Lernfino-only, non-comparative) -->
-    <section class="compare-section" id="compare">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="compare.eyebrow">SUDAH ADA DI APLIKASI HARI INI</span>
-          <h2 data-i18n="compare.title">Yang ditawarkan Lernfino hari ini</h2>
-          <p data-i18n="compare.subtitle">Jelajahi fitur Lernfino.</p>
-        </div>
-
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📖</span>
-              <h3 data-i18n="compare.c1Title">Cerita per level (A1–C1)</h3>
-            </div>
-            <p data-i18n="compare.c1Desc">Versi cerita dari A1 sampai B2 dengan sorotan yang sinkron kata demi kata, terjemahan kalimat, dan kuis pemahaman.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎙️</span>
-              <h3 data-i18n="compare.c2Title">Setiap kalimat dan kata ada audionya</h3>
-            </div>
-            <p data-i18n="compare.c2Desc">File audio kata, narasi cerita, dan trek mendengarkan dengan kecepatan putar yang dapat diatur serta mode «Dengarkan dulu».</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🔍</span>
-              <h3 data-i18n="compare.c3Title">Kamus kontekstual &amp; SRS</h3>
-            </div>
-            <p data-i18n="compare.c3Desc">Ketuk kata apa pun di cerita atau transkrip video untuk melihat artikel (der/die/das), bentuk jamak, dan catatan tata bahasa, lalu ulangi kata yang disimpan dengan pengulangan berjarak.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎬</span>
-              <h3 data-i18n="compare.c4Title">Video interaktif &amp; unit jalur belajar</h3>
-            </div>
-            <p data-i18n="compare.c4Desc">Unit terstruktur dari A1 sampai B2, video interaktif dengan titik cek per adegan, pelajaran Shorts, serta alat untuk artikel, angka, dan kesalahan.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎓</span>
-              <h3 data-i18n="compare.c5Title">Latihan format Goethe &amp; ÖSD</h3>
-            </div>
-            <p data-i18n="compare.c5Desc">Ujian latihan Hören dan Lesen berwaktu, set latihan, tugas Schreiben, dan set Sprechen. Format latihan independen; bukan materi resmi Goethe-Institut atau ÖSD.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">⚡</span>
-              <h3 data-i18n="compare.c6Title">Mulai gratis · Paket berbayar lewat toko aplikasi</h3>
-            </div>
-            <p data-i18n="compare.c6Desc">Mulai gratis dengan cerita A1 dan bab contoh A2–B2; paket gratis memiliki batas penggunaan harian yang dihapus dengan berlangganan.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- V2: AND MORE -->
-    <section class="compare-section" id="more">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="more.eyebrow">ALAT BELAJAR LAINNYA</span>
-          <h2 data-i18n="more.title">Belajar sesuai kecepatan Anda</h2>
-          <p data-i18n="more.subtitle">Skenario sehari-hari, latihan tata bahasa, paket offline, dan pelacakan progres.</p>
-        </div>
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">✍️</span>
-              <h3 data-i18n="more.m1Title">Pelatih Tata Bahasa</h3>
-            </div>
-            <p data-i18n="more.m1Desc">Kasus dan preposisi (Kasus), menyusun kalimat dari kata termasuk mode sprint berwaktu, serta kata kerja dengan preposisi. Jawaban salah otomatis masuk ke buku catatan kesalahan.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📚</span>
-              <h3 data-i18n="more.m2Title">Pembaca Buku, Podcast, dan Mode Perjalanan</h3>
-            </div>
-            <p data-i18n="more.m2Desc">Baca dengan lancar di pembaca buku dan ketuk kata untuk membuka kamus. Dengarkan podcast atau gunakan Mode Perjalanan dengan headphone untuk mendengarkan di latar belakang saat layar terkunci.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🏠</span>
-              <h3 data-i18n="more.m3Title">Hidup di Jerman</h3>
-            </div>
-            <p data-i18n="more.m3Desc">Latih dialog, soal, dan bermain peran untuk situasi sehari-hari. Akses gratis dimulai dari A1. Plus, Pro, dan Exam Pass mencakup semua skenario Hidup di Jerman.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🤖</span>
-              <h3 data-i18n="more.m4Title">Umpan balik AI opsional</h3>
-            </div>
-            <p data-i18n="more.m4Desc">Penilaian otomatis gratis di perangkat berjalan secara terpisah. Umpan balik opsional untuk menulis dan berbicara diberi label <strong>AI</strong>. Fitur ini tersedia untuk pengguna berusia 18 tahun ke atas, memerlukan akun Lernfino serta persetujuan eksplisit, dan mengikuti batas paket. Jawaban hanya dikirim setelah konfirmasi.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📴</span>
-              <h3 data-i18n="more.m5Title">Paket Offline</h3>
-            </div>
-            <p data-i18n="more.m5Desc">Unduh paket untuk level pilihan dan terus berlatih tanpa koneksi internet.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🔥</span>
-              <h3 data-i18n="more.m6Title">Target, Streak &amp; Progres</h3>
-            </div>
-            <p data-i18n="more.m6Desc">Tetapkan target harian, jaga streak Anda, dan pantau progres secara sekilas.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- V2: PLANS -->
-    <section class="compare-section" id="plans">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="plans.eyebrow">PAKET GRATIS DAN BERBAYAR</span>
-          <h2 data-i18n="plans.title">Mulai gratis, upgrade kapan pun Anda butuh lebih</h2>
-          <p data-i18n="plans.subtitle">Langganan Plus dan Pro yang memenuhi syarat mendapat diskon 50% untuk periode penagihan pertama. Lihat halaman Harga untuk detail pembayaran pertama, perpanjangan, dan pembatalan.</p>
-        </div>
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🌱</span>
-              <h3 data-i18n="plans.freeTitle">Gratis</h3>
-            </div>
-            <p data-i18n="plans.freeDesc">Mulai dari A1 dan coba unit serta bab buku pilihan di level lebih tinggi. Batas latihan harian berlaku. Termasuk 2 evaluasi menulis AI dan 2 evaluasi berbicara AI per akun. Dapat menampilkan iklan.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">⭐</span>
-              <h3 data-i18n="plans.plusTitle">Plus</h3>
-            </div>
-            <p><strong data-i18n="plans.plusPrice" dir="ltr">€9,98/bulan · €59,98/tahun</strong></p>
-            <p data-i18n="plans.plusDesc">Belajar bebas iklan dengan jalur A1–C1 lengkap, buku, skenario Hidup di Jerman, dan simulasi ujian inti. Termasuk 5 evaluasi menulis AI dan 2 evaluasi berbicara AI per bulan.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🚀</span>
-              <h3 data-i18n="plans.proTitle">Pro</h3>
-            </div>
-            <p><strong data-i18n="plans.proPrice" dir="ltr">€19,98/bulan · €119,98/tahun</strong></p>
-            <p data-i18n="plans.proDesc">Hadapi ujian lengkap Goethe C1 dan telc C1 Hochschule, Simulasi Pasien FSP, serta Partner Bicara AI Langsung. Termasuk 45 evaluasi menulis AI dan 15 evaluasi berbicara AI per bulan.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎓</span>
-              <h3 data-i18n="plans.passTitle">Exam Pass</h3>
-            </div>
-            <p><strong data-i18n="plans.passPrice" dir="ltr">€34,99 sekali bayar</strong></p>
-            <p data-i18n="plans.passDesc">Dapatkan 12 minggu akses Pro bebas iklan dengan total 120 evaluasi menulis AI dan 40 evaluasi berbicara AI. Paket ini tidak diperpanjang otomatis.</p>
-          </article>
-        </div>
-        <p style="text-align:center;margin-top:28px"><a href="../pricing/" class="btn btn-primary btn-lg" data-i18n="plans.cta">Lihat harga</a></p>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS / FINO ROUTINE -->
+    <!-- HOW IT WORKS / 10-MINUTE DAILY ROUTINE -->
     <section class="how-section" id="how">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="how.eyebrow">ALUR BELAJAR HARIAN</span>
-          <h2 data-i18n="how.title">Rutinitas harian yang tenang bersama Fino</h2>
+          <span class="eyebrow-tag" data-i18n="how.eyebrow">RUTINITAS HARIAN</span>
+          <h2 data-i18n="how.title">10 Menit Sehari bersama Fino</h2>
         </div>
 
         <div class="steps-grid">
@@ -601,26 +444,26 @@
               <div class="step-num">01</div>
               <img src="../11_Fino_Kulaklikla_Dinliyor.png" alt="Fino listening" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s1Title">Pilih level, baca &amp; dengarkan</h3>
-            <p data-i18n="how.s1Desc">Lanjutkan unit atau cerita Anda dari dasbor «Hari Ini». Ikuti audio bahasa Jerman yang jelas kata demi kata dan ketuk kata yang belum dikenal dengan mudah.</p>
+            <h3 data-i18n="how.s1Title">Lanjutkan tepat dari bagian terakhir</h3>
+            <p data-i18n="how.s1Desc">Buka Hari Ini dan ketuk sekali untuk melanjutkan pelajaran A1–C1, cerita berjenjang, atau podcast dengan audio Jerman jelas.</p>
           </div>
 
           <div class="step-card">
             <div class="step-top-row">
               <div class="step-num">02</div>
-              <img src="../10_Fino_Mikrofon_Konusuyor.png" alt="Fino with studio microphone" class="step-fino-img" />
+              <img src="../10_Fino_Mikrofon_Konusuyor.png" alt="Fino speaking" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s2Title">Tonton episode &amp; ulas dengan SRS</h3>
-            <p data-i18n="how.s2Desc">Jawab pertanyaan cek adegan di pelajaran video dan perkuat kata yang disimpan dengan kartu pengulangan berjarak harian dari Fino.</p>
+            <h3 data-i18n="how.s2Title">Berbicara, bermain &amp; kunci kosakata</h3>
+            <p data-i18n="how.s2Desc">Latih roleplay dunia nyata, mainkan 2 menit Hujan Artikel atau Wordle, dan ulangi kata tersimpan lewat SRS.</p>
           </div>
 
           <div class="step-card">
             <div class="step-top-row">
               <div class="step-num">03</div>
-              <img src="../09_Fino_Dusunuyor_Soru.png" alt="Fino solving exam question" class="step-fino-img" />
+              <img src="../09_Fino_Dusunuyor_Soru.png" alt="Fino solving exam" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s3Title">Berlatih dalam format ujian</h3>
-            <p data-i18n="how.s3Desc">Kerjakan ujian latihan Hören dan Lesen serta set latihan A1–C1 dalam format Goethe/ÖSD (latihan independen, bukan materi ujian resmi).</p>
+            <h3 data-i18n="how.s3Title">Uji dirimu &amp; lulus ujian</h3>
+            <p data-i18n="how.s3Desc">Kerjakan simulasi ujian berwaktu saat siap, terima umpan balik AI instan untuk menulis &amp; berbicara, dan pantau kesiapanmu.</p>
           </div>
         </div>
       </div>
@@ -635,22 +478,22 @@
               <span class="yt-dot-live"></span>
               <span class="yt-brand-text" data-i18n="yt.brand">LERNFINO DI YOUTUBE · @LernfinoDeutsch</span>
             </div>
-            <h2 data-i18n="yt.title">Belajar bahasa Jerman di kanal YouTube kami</h2>
-            <p data-i18n="yt.subtitle">Tonton dan dengarkan video latihan independen format Goethe/ÖSD, cerita animasi, dan pelajaran praktis singkat.</p>
+            <h2 data-i18n="yt.title">Tonton &amp; Dengarkan di Kanal YouTube Kami</h2>
+            <p data-i18n="yt.subtitle">Perkuat bahasa Jermanmu lewat video latihan independen berformat Goethe/ÖSD, cerita animasi, dan Shorts harian.</p>
 
             <ul class="yt-pillars-list">
               <li>
                 <span class="pillar-icon">🎓</span>
                 <div>
-                  <strong data-i18n="yt.p1Title">Latihan format Goethe &amp; ÖSD:</strong>
-                  <span data-i18n="yt.p1Desc">Latihan video berwaktu dalam format ujian Hören dan Sprechen A1–B2 dengan hitung mundur dan pembahasan bertanda waktu tempat jawaban berada.</span>
+                  <strong data-i18n="yt.p1Title">Video Menyimak &amp; Berbicara Format Ujian:</strong>
+                  <span data-i18n="yt.p1Desc">Latihan Hören dan Sprechen berwaktu dengan hitung mundur serta penjelasan bertanda waktu.</span>
                 </div>
               </li>
               <li>
                 <span class="pillar-icon">📖</span>
                 <div>
-                  <strong data-i18n="yt.p2Title">Cerita animasi bahasa Jerman:</strong>
-                  <span data-i18n="yt.p2Desc">Adegan sehari-hari bersama Tim &amp; Lea dan tokoh cerita lainnya, dengan narasi bahasa Jerman yang jelas dan subtitle multibahasa:</span>
+                  <strong data-i18n="yt.p2Title">Cerita Jerman Beranimasi:</strong>
+                  <span data-i18n="yt.p2Desc">Dialog sehari-hari bersama Tim &amp; Lea, audio Jerman jelas, dan takarir multibahasa:</span>
                   <div class="yt-lang-pills" aria-label="YouTube subtitle languages">
                     <span class="lang-tag">Deutsch</span>
                     <span class="lang-tag">English</span>
@@ -671,8 +514,8 @@
               <li>
                 <span class="pillar-icon">⚡</span>
                 <div>
-                  <strong data-i18n="yt.p3Title">Shorts &amp; tips harian:</strong>
-                  <span data-i18n="yt.p3Desc">Klip pendek tentang artikel (der/die/das), kesalahan umum dalam ujian, dan frasa sehari-hari.</span>
+                  <strong data-i18n="yt.p3Title">Shorts &amp; Tips Harian:</strong>
+                  <span data-i18n="yt.p3Desc">Klip singkat tentang trik der/die/das, jebakan ujian yang umum, dan frasa sehari-hari.</span>
                 </div>
               </li>
             </ul>
@@ -680,12 +523,12 @@
             <div class="yt-cta-row">
               <a href="https://www.youtube.com/@LernfinoDeutsch" target="_blank" rel="noopener noreferrer" class="btn btn-youtube">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                <span data-i18n="yt.btn">Kunjungi kanal YouTube kami</span>
+                <span data-i18n="yt.btn">Kunjungi Kanal YouTube Kami</span>
                 <span>➔</span>
               </a>
-              <span class="yt-cta-note" data-i18n="yt.ctaNote">Subtitle multibahasa · Latihan independen</span>
+              <span class="yt-cta-note" data-i18n="yt.ctaNote">Takarir Multibahasa · Latihan Independen</span>
             </div>
-            <small class="yt-disclaimer" data-i18n="yt.disclaimer">* Latihan independen dalam format ujian; bukan materi resmi dan tidak berafiliasi atau didukung oleh Goethe-Institut, ÖSD, maupun telc gGmbH.</small>
+            <small class="yt-disclaimer" data-i18n="yt.disclaimer">* Materi belajar independen berformat ujian; bukan materi resmi dan tidak berafiliasi dengan Goethe-Institut, ÖSD, atau telc gGmbH.</small>
           </div>
 
           <div class="yt-simple-right">
@@ -695,80 +538,43 @@
       </div>
     </section>
 
-    <!-- LAUNCH OFFER -->
-    <section class="launch-section" id="launch">
+    <!-- WARM CLOSING CTA -->
+    <section class="lf-final-cta" aria-labelledby="final-cta-title">
       <div class="container">
-        <div class="launch-box">
-          <div class="launch-left">
-            <div class="launch-mascot-row">
-              <img src="../07_Fino_Kitapla_Selam_Veriyor.png" alt="Fino waving" class="launch-mini-mascot" />
-              <span class="eyebrow-tag" data-i18n="launch.eyebrow">Kini tersedia</span>
+        <div class="lf-final-box">
+          <img src="../07_Fino_Kitapla_Selam_Veriyor.png" alt="Fino waving with a book" class="lf-final-mascot" />
+          <div class="lf-final-copy">
+            <span class="eyebrow-tag" data-i18n="final.eyebrow">MULAI DALAM 2 MENIT</span>
+            <h2 id="final-cta-title" data-i18n="final.title">Siap Menguasai Bahasa Jerman bersama Fino?</h2>
+            <p data-i18n="final.desc">Coba pelajaran pertamamu gratis di web sekarang — atau unduh Lernfino di iOS dan Android. Satu akun tersinkronisasi di mana saja.</p>
+            <div class="lf-final-actions">
+              <a class="lf-cta-web" href="https://app.lernfino.com">
+                <span><strong data-i18n="conversion.web">Mulai gratis di web</strong><small data-i18n="conversion.webNote">Pelajaran pertama · tanpa instalasi</small></span>
+                <span class="conversion-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="lf-store-btn" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="22" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
+                <span dir="ltr"><small data-i18n="conversion.appleBadge">Unduh di</small><strong>App Store</strong></span>
+              </a>
+              <a class="lf-store-btn" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 512 512" width="20" height="22"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
+                <span dir="ltr"><small data-i18n="conversion.playBadge">Temukan di</small><strong>Google Play</strong></span>
+              </a>
             </div>
-            <h2 data-i18n="launch.title">Lernfino kini tersedia</h2>
-            <p data-i18n="launch.desc">Mulai belajar bahasa Jerman gratis di web atau unduh Lernfino di Google Play.</p>
-
-            <!-- Verified Live App Summary -->
-            <div class="launch-highlights-grid">
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">📚</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card1Tag">A1 · A2 · B1 · B2</span>
-                </div>
-                <h4 data-i18n="launch.card1Title">Cerita &amp; bacaan per level</h4>
-                <p data-i18n="launch.card1Desc">Cerita A1 sampai B2 dengan pengucapan bahasa Jerman yang jelas.</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">🎬</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card2Tag">Latihan interaktif</span>
-                </div>
-                <h4 data-i18n="launch.card2Title">Episode video &amp; Shorts</h4>
-                <p data-i18n="launch.card2Desc">Episode video interaktif dengan titik cek per adegan dan kuis mini di Shorts.</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">📝</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card3Tag">Format ujian · A1–C1</span>
-                </div>
-                <h4 data-i18n="launch.card3Title">Latihan format Goethe &amp; ÖSD</h4>
-                <p data-i18n="launch.card3Desc">Ujian latihan Hören &amp; Lesen, set latihan A1–C1, tugas menulis &amp; berbicara (independen).</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">🧠</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card4Tag">Kamus audio · A1–C1</span>
-                </div>
-                <h4 data-i18n="launch.card4Title">Kamus kontekstual &amp; SRS</h4>
-                <p data-i18n="launch.card4Desc">Audio kata, panduan artikel, dan SRS.</p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="launch-download">
-            <div class="launch-actions">
-              <a href="https://app.lernfino.com" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Mulai gratis di web</a>
-              <a href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener" class="btn btn-secondary btn-lg" data-i18n="store.play">Unduh di Google Play</a>
-              <a href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">App Store</a>
-            </div>
-            <a href="../pricing/" class="launch-pricing-link" data-i18n="plans.cta">Lihat harga</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- CLEAN FOOTER (No Study Tools links) -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino" class="footer-logo" />
         <div>
           <strong>lernfino.com</strong>
-          <p data-i18n="footer.tagline">Bahasa Jerman A1–C1 dan persiapan ujian. Tersedia di web dan Google Play.</p>
+          <p data-i18n="footer.tagline">Bahasa Jerman A1–C1 &amp; persiapan ujian serba ada. Web, App Store, dan Google Play.</p>
         </div>
       </div>
 
@@ -791,14 +597,6 @@
             <span>TikTok</span>
           </a>
         </div>
-        <div class="footer-tools">
-          <span class="footer-tools-label" data-i18n="footer.toolsLabel">Alat belajar:</span>
-          <a href="../exam-calculator/" class="footer-nav-link" data-i18n="footer.toolCalc">Kalkulator skor Goethe/ÖSD</a>
-          <span>·</span>
-          <a href="../word-counter/" class="footer-nav-link" data-i18n="footer.toolCounter">Penghitung kata Schreiben</a>
-          <span>·</span>
-          <a href="../level-test/" class="footer-nav-link" data-i18n="footer.toolLevel">Tes level A1–B2</a>
-        </div>
         <div class="footer-links">
           <a href="../privacy/" class="footer-nav-link" data-i18n="footer.privacy">Kebijakan Privasi</a>
           <span>·</span>
@@ -806,15 +604,15 @@
           <span>·</span>
           <a href="../support/" class="footer-nav-link" data-i18n="footer.support">Bantuan &amp; FAQ</a>
           <span>·</span>
-          <a href="../delete-account/" class="footer-nav-link" data-i18n="footer.deleteAccount">Hapus akun</a>
+          <a href="../delete-account/" class="footer-nav-link" data-i18n="footer.deleteAccount">Hapus Akun</a>
           <span>·</span>
-          <a href="../imprint/" class="footer-nav-link" data-i18n="footer.imprint">Informasi hukum</a>
+          <a href="../imprint/" class="footer-nav-link" data-i18n="footer.imprint">Informasi Hukum</a>
           <span>·</span>
           <a href="../pricing/" class="footer-nav-link" data-i18n="footer.pricing">Harga</a>
           <span>·</span>
-          <a href="../refund/" class="footer-nav-link" data-i18n="footer.refund">Kebijakan Pengembalian Dana</a>
+          <a href="../refund/" class="footer-nav-link" data-i18n="footer.refund">Kebijakan Pengembalian</a>
           <span>·</span>
-          <a href="mailto:support@lernfino.com" class="footer-nav-link" data-i18n="footer.contact">Kontak: support@lernfino.com</a>
+          <a href="mailto:support@lernfino.com" class="footer-nav-link" data-i18n="footer.contact">Hubungi dukungan</a>
         </div>
         <div class="footer-langs">
           <button type="button" class="text-link" data-lang-switch="tr">Türkçe</button>
@@ -823,12 +621,12 @@
           <span>·</span>
           <button type="button" class="text-link" data-lang-switch="de">Deutsch</button>
         </div>
-        <p class="footer-disclaimer" data-i18n="footer.disclaimer">Goethe-Zertifikat, ÖSD, dan telc adalah merek dagang dari pemiliknya masing-masing. Lernfino adalah platform belajar independen dan bukan materi resmi Goethe-Institut, ÖSD, atau telc gGmbH.</p>
-        <small>© 2026 Lernfino · Respecode. <span data-i18n="footer.rights">Semua hak dilindungi.</span></small>
+        <p class="footer-disclaimer" data-i18n="footer.disclaimer">Goethe-Zertifikat, ÖSD, dan telc adalah merek dagang milik pemiliknya masing-masing. Lernfino adalah platform belajar independen dan bukan materi resmi Goethe-Institut, ÖSD, atau telc gGmbH.</p>
+        <small>© 2026 Lernfino · Respecode. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></small>
       </div>
     </div>
   </footer>
 
-  <script src="../app.js?v=20261225-v109"></script>
+  <script src="../app.js?v=20261225-v2"></script>
 </body>
 </html>

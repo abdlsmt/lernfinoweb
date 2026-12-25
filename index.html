@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lernfino · A1–C1 German and Exam Practice · Now Available</title>
-  <meta name="description" content="Learn German from A1 to C1 with guided lessons and exam practice. Start free on the web or download on the App Store and Google Play. 50% launch offer through 15 January 2027." />
+  <title>Lernfino · All-in-One A1–C1 German, Ever-Growing Mock Exams &amp; AI Coach</title>
+  <meta name="description" content="Replace 4 separate apps with one complete German ecosystem: A1–C1 path, ever-growing timed mock exams (Goethe, telc, ÖSD, DTZ, C1), AI speaking &amp; writing coach, audio books, games and Medical German. 50% launch offer through 15 January 2027." />
   <meta name="theme-color" content="#181E29" />
   <link rel="canonical" href="https://lernfino.com/" />
   <link rel="alternate" hreflang="en" href="https://lernfino.com/" />
@@ -28,13 +28,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://lernfino.com/" />
-  <meta property="og:title" content="Lernfino · A1–C1 German and Exam Practice · Now Available" />
-  <meta property="og:description" content="Learn German from A1 to C1 with guided lessons and exam practice. Start free on the web or download on the App Store and Google Play. 50% launch offer through 15 January 2027." />
+  <meta property="og:title" content="Lernfino · All-in-One A1–C1 German, Ever-Growing Mock Exams &amp; AI Coach" />
+  <meta property="og:description" content="Replace 4 separate apps with one complete German ecosystem: A1–C1 path, ever-growing timed mock exams (Goethe, telc, ÖSD, DTZ, C1), AI speaking &amp; writing coach, audio books, games and Medical German. 50% launch offer through 15 January 2027." />
   <meta property="og:image" content="https://lernfino.com/Lernfino%20Deutsch%20Fox%20Icon.png" />
 
   <link rel="icon" type="image/png" href="./Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="apple-touch-icon" href="./Lernfino%20Deutsch%20Fox%20Icon.png" />
-  <link rel="manifest" href="./site.webmanifest?v=20261220-v57" />
+  <link rel="manifest" href="./site.webmanifest?v=20261225-v2" />
   <script id="auto-lang-redirect">
     (() => {
       const { pathname, protocol, search, hash } = window.location;
@@ -58,14 +58,14 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css?v=20261220-v57" />
+  <link rel="stylesheet" href="./styles.css?v=20261225-v2" />
 </head>
 <body>
   <!-- Header -->
   <header class="site-header home-header">
     <!-- launch-banner:start -->
     <div class="launch-promo" data-launch-offer>
-      <a class="container launch-promo-inner" href="#launch-offer">
+      <a class="container launch-promo-inner" href="#pricing">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9L12 2zM19 14v6m-3-3h6"/>
         </svg>
@@ -75,6 +75,7 @@
       </a>
     </div>
     <!-- launch-banner:end -->
+
     <div class="container header-inner">
       <a href="#" class="brand-logo" aria-label="Lernfino Home">
         <img src="./Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino Fino mascot logo" class="brand-img" />
@@ -85,24 +86,20 @@
       </a>
 
       <nav class="main-nav" aria-label="Main Navigation">
-        <a href="#demo" data-i18n="nav.demo">Live Demo</a>
-        <a href="#features" data-i18n="nav.features">Features</a>
-        <a href="#compare" data-i18n="nav.compare">In the App Today</a>
-        <a href="#how" data-i18n="nav.how">How It Works</a>
+        <a href="#why" data-i18n="nav.why">Why Lernfino?</a>
+        <a href="#showcase" data-i18n="nav.showcase">Inside the App</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="#how" data-i18n="nav.how">Daily Routine</a>
         <a href="#channel" data-i18n="nav.channel">YouTube</a>
-        <a href="#launch" data-i18n="nav.launch">Launch</a>
-        <a href="./level-test/" data-i18n="nav.tools">Study Tools</a>
       </nav>
 
       <div class="header-actions">
-        <!-- Language Switcher (TR | EN | DE) -->
         <div class="lang-switcher" role="group" aria-label="Language Selection">
           <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
           <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
         </div>
 
-        <!-- Language Selector (all 15 languages) -->
         <select class="lang-select" id="langSelect" aria-label="Language">
           <option value="en" selected>English</option>
           <option value="tr">Türkçe</option>
@@ -121,7 +118,6 @@
           <option value="zh">中文</option>
         </select>
 
-        <!-- Theme Toggle -->
         <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
           <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -139,427 +135,307 @@
           </svg>
         </button>
 
+        <a href="https://app.lernfino.com" class="header-cta-pill" data-i18n="nav.cta">Start Free</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- launch-hero:start -->
-    <section class="conversion-hero" aria-labelledby="conversion-title">
-      <div class="container conversion-grid">
-        <div class="conversion-copy">
-          <p class="conversion-kicker"><span aria-hidden="true"></span><span data-i18n="conversion.kicker">A1–C1 German &amp; exam prep</span></p>
-          <h1 id="conversion-title" data-i18n="conversion.title">Learn German.<br><em>Get exam-ready.</em></h1>
-          <p class="conversion-subtitle" data-i18n="conversion.subtitle">Learn with guided lessons and timed mock exams. Try your first lesson right in your browser.</p>
-        </div>
+    <!-- HERO -->
+    <section class="lf-hero" aria-labelledby="hero-title">
+      <div class="container lf-hero-grid">
+        <div class="lf-hero-copy">
+          <p class="lf-kicker"><span class="lf-kicker-dot" aria-hidden="true"></span><span data-i18n="conversion.kicker">A1–C1 · All-in-One German Ecosystem</span></p>
+          <h1 id="hero-title" data-i18n="conversion.title">One App.<br><em>Every Step to Fluent German.</em></h1>
+          <p class="lf-hero-sub" data-i18n="conversion.subtitle">Go far beyond basic word matching: structured A1–C1 lessons, an ever-growing archive of timed mock exams, live AI speaking &amp; writing coaching, crystal-clear German audio books, podcasts, games and Medical German — all in one place.</p>
 
-        <div class="conversion-preview">
-          <div class="preview-showcase">
-            <div class="preview-badges preview-badges-top">
-              <bdi class="preview-badge preview-badge-level">A1–C1</bdi>
-              <span class="preview-badge preview-badge-languages" data-i18n="conversion.previewLanguages">15 languages</span>
+          <div class="lf-hero-actions" id="download">
+            <a class="lf-cta-web" href="https://app.lernfino.com">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4.5V21"/>
+              </svg>
+              <span><strong data-i18n="conversion.web">Start free on the web</strong><small data-i18n="conversion.webNote">First lesson · no install</small></span>
+              <span class="conversion-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="lf-store-btn" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="24" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
+              <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.appleBadge">Download on the</small><strong>App Store</strong></span>
+              <span class="conversion-sr-only" data-i18n="conversion.appleAction">Download on the App Store</span>
+            </a>
+
+            <a class="lf-store-btn" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 512 512" width="22" height="24"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
+              <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.playBadge">Get it on</small><strong>Google Play</strong></span>
+              <span class="conversion-sr-only" data-i18n="conversion.playAction">Get it on Google Play</span>
+            </a>
+          </div>
+
+          <div class="lf-hero-stats" aria-label="Highlights">
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat1Top">A1–C1 Path</strong>
+              <span data-i18n="hero.stat1Sub">Zero to academic level</span>
             </div>
-            <div class="preview-mascot">
-              <img src="./02_Fino_Selam_Veriyor.png" width="360" height="360" alt="Fino" fetchpriority="high">
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat2Top">Ever-Growing Exams</strong>
+              <span data-i18n="hero.stat2Sub">Goethe · telc · ÖSD · DTZ · C1</span>
             </div>
-            <div class="preview-badges preview-badges-bottom">
-              <bdi class="preview-badge preview-badge-exams">Goethe · telc · ÖSD · DTZ</bdi>
-              <span class="preview-badge preview-badge-roleplay" dir="auto" data-i18n="demo.modeRoleplay">🎭 Roleplay Character</span>
-              <span class="preview-badge preview-badge-practice" data-i18n="conversion.previewPractice">Optional AI feedback</span>
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat3Top">Crystal-Clear Audio</strong>
+              <span data-i18n="hero.stat3Sub">Every word, book &amp; exam</span>
+            </div>
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat4Top">15 Languages</strong>
+              <span data-i18n="hero.stat4Sub">Free start · no card</span>
             </div>
           </div>
-          <span class="conversion-sr-only" data-i18n="conversion.preview">Learning path</span>
-          <div class="preview-phone" aria-hidden="true">
-            <img src="./screens/hero-en-path.webp" width="420" height="791" alt="">
-          </div>
         </div>
 
-        <div class="conversion-actions" id="download">
-          <a class="conversion-web" href="https://app.lernfino.com">
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4.5V21"/>
-            </svg>
-            <span><strong data-i18n="conversion.web">Start free on the web</strong><small data-i18n="conversion.webNote">First lesson · no install</small></span>
-            <span class="conversion-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="conversion-store" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="25" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
-            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.appleBadge">Download on the</small><strong>App Store</strong></span>
-            <span class="conversion-sr-only" data-i18n="conversion.appleAction">Download on the App Store</span>
-          </a>
-          <a class="conversion-store" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 512 512" width="24" height="26"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
-            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.playBadge">Get it on</small><strong>Google Play</strong></span>
-            <span class="conversion-sr-only" data-i18n="conversion.playAction">Get it on Google Play</span>
-          </a>
-        </div>
-
-        <ul class="conversion-proof">
-          <li data-i18n="conversion.proofFree">Free to start</li>
-          <li data-i18n="conversion.proofCard">No credit card required</li>
-          <li><bdi>A1–C1</bdi></li>
-          <li><bdi>Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule</bdi></li>
-          <li data-i18n="conversion.proofLanguages">15 languages</li>
-        </ul>
-      </div>
-    </section>
-    <!-- launch-hero:end -->
-
-    <!-- launch-pricing:start -->
-    <section class="container conversion-offer" id="launch-offer" aria-labelledby="launch-offer-title" data-launch-offer>
-      <div class="conversion-offer-card">
-        <div class="conversion-offer-content">
-          <h2 id="launch-offer-title" data-i18n="conversion.offerTitle">50% off for launch</h2>
-          <time datetime="2027-01-15" data-i18n="conversion.deadline">Through 15 January 2027</time>
-          <p data-i18n="conversion.offerDetails">Eligible Plus and Pro web subscriptions get 50% off the first month or year. Standard prices apply at renewal. Confirm eligibility at checkout.</p>
-          <div class="conversion-offer-actions">
-            <a href="https://app.lernfino.com" class="btn btn-primary" data-i18n="conversion.web">Start free on the web</a>
-            <a href="./pricing/" class="btn conversion-all-plans" data-i18n="conversion.plans">See all plans</a>
+        <div class="lf-hero-stage">
+          <div class="lf-stage-inner">
+            <div class="lf-stage-mascot-col">
+              <div class="lf-hero-mascot">
+                <img src="./02_Fino_Selam_Veriyor.png" width="360" height="360" alt="Fino mascot welcoming you" fetchpriority="high" />
+              </div>
+            </div>
+            <div class="lf-stage-phone" aria-hidden="true">
+              <img id="heroPhoneImg" src="./screens/hero-en-path.webp" width="420" height="791" alt="" />
+            </div>
           </div>
-        </div>
-        <div class="conversion-offer-prices">
-          <div class="conversion-price-plan">
-            <h3>Plus</h3>
-            <dl>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstMonth">First month</dt>
-                <dd data-offer-price="plus-monthly" dir="ltr"><s>€9.98</s><strong>€4.99</strong></dd>
-              </div>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstYear">First year</dt>
-                <dd data-offer-price="plus-yearly" dir="ltr"><s>€59.98</s><strong>€29.99</strong></dd>
-              </div>
-            </dl>
-          </div>
-          <div class="conversion-price-plan">
-            <h3>Pro</h3>
-            <dl>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstMonth">First month</dt>
-                <dd data-offer-price="pro-monthly" dir="ltr"><s>€19.98</s><strong>€9.99</strong></dd>
-              </div>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstYear">First year</dt>
-                <dd data-offer-price="pro-yearly" dir="ltr"><s>€119.98</s><strong>€59.99</strong></dd>
-              </div>
-            </dl>
+          <div class="lf-hero-float-badges">
+            <span class="lf-float-chip" data-i18n="hero.chip1">🎓 Goethe · telc · ÖSD · DTZ · C1</span>
+            <span class="lf-float-chip" data-i18n="hero.chip2">🎭 Live Fino AI Roleplay</span>
+            <span class="lf-float-chip" data-i18n="hero.chip3">🎧 Audio Books &amp; Podcasts</span>
+            <span class="lf-float-chip" data-i18n="hero.chip4">🩺 Medical German · FSP</span>
           </div>
         </div>
       </div>
     </section>
-    <!-- launch-pricing:end -->
 
-    <section class="app-gallery" id="app-gallery" aria-labelledby="app-gallery-title" hidden></section>
-
-    <!-- INTERACTIVE DEMO SECTION -->
-    <section class="demo-section" id="demo">
+    <!-- WHY LERNFINO: ALL-IN-ONE DIFFERENTIATION -->
+    <section class="lf-sec lf-sec--soft" id="why" aria-labelledby="why-title">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="demo.eyebrow">INTERACTIVE APP PREVIEW</span>
-          <h2 data-i18n="demo.title">Experience How Lernfino Works Right Now</h2>
-          <p data-i18n="demo.subtitle">Switch between the sample levels below, tap any word to inspect its contextual grammar card, or listen to the German audio.</p>
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="why.eyebrow">WHY LERNFINO?</span>
+          <h2 id="why-title" data-i18n="why.title">Simple word games aren't enough to pass exams — <em>get everything in one app.</em></h2>
+          <p data-i18n="why.subtitle">Stop juggling a course app, expensive exam books, a speaking tutor and an audiobook subscription. Lernfino unites the full German learning ecosystem under one roof.</p>
         </div>
 
-        <div class="interactive-workbench">
-          <!-- Left: Reader Paper -->
-          <div class="demo-reader-card">
-            <div class="reader-topbar">
-              <div class="story-meta-row">
-                <img src="./01_Fino_Kitap_Okuyor_Sade.png" alt="Fino reading a book" class="fino-reader-badge" />
-                <div class="story-meta">
-                  <span class="story-tag" data-i18n="demo.storyTag">STORY &amp; VIDEO EPISODE</span>
-                  <strong id="demoStoryTitle">Der kleine Garten</strong>
-                </div>
-              </div>
-
-              <!-- CEFR Level Switcher -->
-              <div class="cefr-pills" role="tablist" aria-label="CEFR Level">
-                <button type="button" class="cefr-btn active" data-level="A1">A1</button>
-                <button type="button" class="cefr-btn" data-level="A2">A2</button>
-                <button type="button" class="cefr-btn" data-level="B1">B1</button>
-                <button type="button" class="cefr-btn" data-level="B2">B2</button>
-              </div>
-            </div>
-
-            <!-- Reader Mode Bar -->
-            <div class="reader-modes-bar">
-              <span class="mode-chip active">
-                <span class="dot-green"></span>
-                <span data-i18n="demo.modeRead">Word-Synced Reading</span>
-              </span>
-              <span class="mode-chip" data-i18n="demo.modeListenFirst">🎧 Listen-First Mode</span>
-              <span class="mode-chip" data-i18n="demo.modeRoleplay">🎭 Roleplay Character</span>
-            </div>
-
-            <!-- Active Sentence Area -->
-            <div class="sentence-stage">
-              <div class="sentence-header">
-                <span class="level-indicator" id="demoLevelBadge">A1 · Beginner (Präsens)</span>
-                <button type="button" class="audio-play-btn" id="speakSentenceBtn">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                  <span data-i18n="demo.listenBtn">Listen to Sentence</span>
-                </button>
-              </div>
-
-              <p class="german-sentence" id="demoGermanSentence" lang="de">
-                <!-- Populated dynamically by app.js -->
-              </p>
-
-              <p class="sentence-translation" id="demoSentenceTranslation">
-                <!-- Populated dynamically by app.js -->
-              </p>
-
-              <div class="tap-instruction">
-                <span class="pulse-ring"></span>
-                <span data-i18n="demo.tapHint">Tip: Every word in the sentence is clickable. Tap any word to instantly reveal its article, grammar note, and German pronunciation.</span>
-              </div>
-            </div>
+        <div class="lf-replace-bar">
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old1">Only basic word matching</span>
+            <span class="lf-replace-new" data-i18n="why.new1">Full A1–C1 path, dialogues &amp; grammar</span>
           </div>
-
-          <!-- Right: Live Contextual Dictionary Panel -->
-          <aside class="demo-dict-card" aria-live="polite">
-            <div class="dict-card-header">
-              <span data-i18n="demo.dictHeader">CONTEXTUAL DICTIONARY &amp; GRAMMAR</span>
-              <button type="button" class="dict-audio-btn" id="speakWordBtn" title="Play word audio">
-                🔊 <span id="dictWordAudioLabel" data-i18n="demo.listenWord">Listen</span>
-              </button>
-            </div>
-
-            <div class="dict-card-body">
-              <div class="dict-article" id="dictArticle">Preposition</div>
-              <h3 class="dict-headword" id="dictHeadword" lang="de">hinter</h3>
-              <div class="dict-meaning" id="dictMeaning">behind</div>
-
-              <div class="dict-grammar-box">
-                <strong data-i18n="demo.grammarTitle">Grammar &amp; Context Note:</strong>
-                <p id="dictGrammarNote">Two-way preposition. Answers 'Where?' and therefore takes the Dative case: 'hinter ihrem Haus'.</p>
-              </div>
-
-              <div class="dict-example-box">
-                <small data-i18n="demo.exampleTitle">EXAMPLE SENTENCE</small>
-                <p class="dict-example-de" id="dictExampleDe" lang="de">Der Garten liegt hinter dem Gebäude.</p>
-                <p class="dict-example-tr" id="dictExampleTr">The garden is behind the building.</p>
-              </div>
-
-              <button type="button" class="btn btn-srs full-w" id="saveWordBtn">
-                <span id="saveWordIcon">＋</span>
-                <span id="saveWordText" data-i18n="demo.saveBtn">Add to My Vocabulary (SRS)</span>
-              </button>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 CORE MODULES (BENTO GRID) -->
-    <section class="features-section" id="features">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="features.eyebrow">FEATURES</span>
-          <h2 data-i18n="features.title">German learning and exam practice</h2>
-          <p data-i18n="features.subtitle">Learn German, prepare for a certificate or practise communication for your healthcare role.</p>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old2">Expensive printed exam books</span>
+            <span class="lf-replace-new" data-i18n="why.new2">Ever-growing timed mock exam archive</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old3">Hesitation when speaking</span>
+            <span class="lf-replace-new" data-i18n="why.new3">24/7 Fino AI roleplay &amp; exam coach</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old4">Scattered learning apps</span>
+            <span class="lf-replace-new" data-i18n="why.new4">Audio books, games, duels &amp; Medical German</span>
+          </div>
         </div>
 
-        <div class="live-features-grid product-grid" data-product-overview>
-          <article class="live-feature-card">
-            <h3 data-i18n="product.exams.title">Independent Exam Practice</h3>
-            <p data-i18n="product.exams.desc">Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule. Practise with exam time limits, word banks and listening replay rules. The archive grows regularly with new sets.</p>
+        <div class="lf-bento-grid">
+          <article class="lf-bento-card" data-accent="gold">
+            <div class="lf-bento-icon" aria-hidden="true">🎓</div>
+            <span class="lf-bento-tag" data-i18n="why.b1Tag">Fresh sets added regularly</span>
+            <h3 data-i18n="why.b1Title">Ever-Growing Mock Exam Archive</h3>
+            <p data-i18n="why.b1Desc">Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule with real time limits, word banks and listening replay rules — with new full mock exams added continuously.</p>
           </article>
-          <article class="live-feature-card">
-            <h3 data-i18n="product.learning.title">Complete A1–C1 Learning Path</h3>
-            <p data-i18n="product.learning.desc">Learn from A1 through C1 with dialogues, stories, vocabulary and grammar. Save words from the contextual dictionary, review them with spaced repetition and put them into practice in games, Life in Germany scenarios and Live Duel.</p>
+
+          <article class="lf-bento-card" data-accent="sky">
+            <div class="lf-bento-icon" aria-hidden="true">🔊</div>
+            <span class="lf-bento-tag" data-i18n="why.b2Tag">Includes Commute Mode</span>
+            <h3 data-i18n="why.b2Title">Crystal-Clear German Audio Everywhere</h3>
+            <p data-i18n="why.b2Desc">Hear clear German pronunciation on every word, dialogue, book chapter, podcast and exam listening track — with speed control and lock-screen Commute Mode.</p>
           </article>
-          <article class="live-feature-card">
-            <h3 data-i18n="product.ai.title">AI Writing, Speaking and Fino</h3>
-            <small class="product-ai-label" data-i18n="product.ai.label">AI · EU AI Act, Article 50(1)</small>
-            <p data-i18n="product.ai.desc">Get optional AI feedback on writing and speaking using exam criteria. Practise with the Live AI Speaking Partner on Pro or Exam Pass. Ask Fino, the AI assistant, for study guidance and help finding your way around Lernfino.</p>
+
+          <article class="lf-bento-card" data-accent="violet">
+            <div class="lf-bento-icon" aria-hidden="true">🎭</div>
+            <span class="lf-bento-tag" data-i18n="why.b3Tag">AI · EU AI Act, Article 50(1)</span>
+            <h3 data-i18n="why.b3Title">Live AI Speaking &amp; Writing Coach</h3>
+            <p data-i18n="why.b3Desc">Practise everyday and exam scenarios with Fino without pressure, and get optional AI feedback on your writing and speaking based on official exam criteria.</p>
           </article>
-          <article class="live-feature-card">
-            <h3 data-i18n="product.health.title">German for Healthcare Professionals (Beta)</h3>
-            <p data-i18n="product.health.desc">Practise professional German for Pflege, Altenpflege, Medizin, Ergotherapie and Physiotherapie. Doctors can rehearse FSP patient interviews with Pro or Exam Pass.</p>
+
+          <article class="lf-bento-card" data-accent="emerald">
+            <div class="lf-bento-icon" aria-hidden="true">📚</div>
+            <span class="lf-bento-tag" data-i18n="why.b4Tag">Tap any word + SRS</span>
+            <h3 data-i18n="why.b4Title">Graded Audio Books, Podcasts &amp; Dictionary</h3>
+            <p data-i18n="why.b4Desc">Read graded stories and tap any German word for instant article (der/die/das), plural form and grammar notes — saved straight to your smart SRS vocabulary deck.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="amber">
+            <div class="lf-bento-icon" aria-hidden="true">🎮</div>
+            <span class="lf-bento-tag" data-i18n="why.b5Tag">Fun daily habit</span>
+            <h3 data-i18n="why.b5Title">Games, Live Duel &amp; Fino Wardrobe</h3>
+            <p data-i18n="why.b5Desc">Master articles and vocabulary with Article Rain, German Wordle, Word Race, Mistake Notebook, daily chests, Fino outfits and Live Duels with friends.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="crimson">
+            <div class="lf-bento-icon" aria-hidden="true">🩺</div>
+            <span class="lf-bento-tag" data-i18n="why.b6Tag">Specialized Track · Beta</span>
+            <h3 data-i18n="why.b6Title">German for Healthcare (Pflege · Medizin · FSP)</h3>
+            <p data-i18n="why.b6Desc">Built for healthcare professionals working in Germany: Pflege, Altenpflege, Medizin, Ergotherapie, Physiotherapie and FSP patient interview simulations.</p>
           </article>
         </div>
+
         <small class="exam-disclaimer" data-i18n="f4.disclaimer">Lernfino is an independent study app. Its mock exams are not official exam materials. Lernfino is not affiliated with Goethe-Institut, telc gGmbH, ÖSD or other exam providers and does not guarantee exam results.</small>
       </div>
     </section>
 
-    <!-- LIVE IN THE APP SECTION (Lernfino-only, non-comparative) -->
-    <section class="compare-section" id="compare">
+    <!-- 5-TAB INTERACTIVE APP SHOWCASE -->
+    <section class="lf-sec" id="showcase" aria-labelledby="showcase-title">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="compare.eyebrow">IN THE APP TODAY</span>
-          <h2 data-i18n="compare.title">What’s Inside Lernfino</h2>
-          <p data-i18n="compare.subtitle">Explore the features available in Lernfino.</p>
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="showcase.eyebrow">INTERACTIVE APP TOUR</span>
+          <h2 id="showcase-title" data-i18n="showcase.title">Explore Every Corner of Lernfino</h2>
+          <p data-i18n="showcase.subtitle">Switch tabs below to inspect real screens inside the app and play sample German audio right from your browser.</p>
         </div>
 
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📖</span>
-              <h3 data-i18n="compare.c1Title">Learning path (A1–C1)</h3>
-            </div>
-            <p data-i18n="compare.c1Desc">Dialogue, story, vocabulary and grammar units, with free automatic on-device assessment for writing, speaking and role-play.</p>
-          </article>
+        <div class="lf-tab-bar" role="tablist" aria-label="App Modules">
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="true" data-tab="path">🗺️ <span data-i18n="showcase.tab1">A1–C1 Path</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="exams">🎓 <span data-i18n="showcase.tab2">Exams &amp; AI Coach</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="roleplay">🦊 <span data-i18n="showcase.tab3">Fino AI Roleplay</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="library">📚 <span data-i18n="showcase.tab4">Books, Audio &amp; Games</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="health">🩺 <span data-i18n="showcase.tab5">Medical German</span></button>
+        </div>
 
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🩺</span>
-              <h3 data-i18n="compare.c2Title">German for Healthcare (Beta)</h3>
+        <div class="lf-showcase-panel" role="tabpanel" aria-live="polite">
+          <div class="lf-showcase-copy">
+            <span class="lf-showcase-kicker" id="showcaseKicker">STRUCTURED LEARNING PATH</span>
+            <h3 id="showcaseHeading">Step-by-step fluency from A1 to C1</h3>
+            <p id="showcaseDesc">Short daily lessons blend real dialogues, clear German audio, grammar trainers and smart spaced repetition so every word sticks.</p>
+            <ul class="lf-showcase-bullets" id="showcaseBullets">
+              <li>Complete A1–C1 curriculum with illustrated city postcards</li>
+              <li>Contextual tap-to-translate dictionary with articles (der/die/das)</li>
+              <li>Grammar trainers for Kasus, sentence order &amp; verbs with prepositions</li>
+              <li>Synced across Web, Android &amp; iOS — plus offline packs</li>
+            </ul>
+            <p class="lf-showcase-sample-quote" id="showcaseQuote" lang="de">„Guten Morgen! Ich lerne jeden Tag zehn Minuten Deutsch mit Fino.“</p>
+            <div class="lf-showcase-controls">
+              <button type="button" class="lf-audio-sample-btn" id="showcaseAudioBtn">
+                <span aria-hidden="true">🔊</span>
+                <span id="showcaseAudioLabel" data-i18n="showcase.playAudio">Play German Audio Sample</span>
+              </button>
+              <a href="https://app.lernfino.com" class="btn btn-primary" data-i18n="showcase.tryWeb">Try free on the web →</a>
             </div>
-            <p data-i18n="compare.c2Desc">Explore Pflege, Altenpflege, Medizin, Ergotherapie and Physiotherapie. FSP Patient Simulation is included in Pro and Exam Pass.</p>
-          </article>
+          </div>
 
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🔍</span>
-              <h3 data-i18n="compare.c3Title">Contextual Dictionary &amp; SRS</h3>
-            </div>
-            <p data-i18n="compare.c3Desc">Tap any word in stories or video transcripts to inspect articles (der/die/das), plurals, and grammar notes, and review saved words with spaced repetition.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎮</span>
-              <h3 data-i18n="compare.c4Title">Live Duel</h3>
-            </div>
-            <p data-i18n="compare.c4Desc">Play in Mixed Arena, invite a friend and play a rematch.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎓</span>
-              <h3 data-i18n="compare.c5Title">Independent mock exams</h3>
-            </div>
-            <p data-i18n="compare.c5Desc">Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule. Get optional AI writing and speaking feedback and save vocabulary from the results.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🦊</span>
-              <h3 data-i18n="compare.c6Title">Fino AI assistant</h3>
-            </div>
-            <p data-i18n="compare.c6Desc">Ask Fino what to study next or where to find a feature in the app.</p>
-          </article>
+          <div class="lf-showcase-visual">
+            <button type="button" class="lf-showcase-phone-btn" id="showcaseZoomBtn" aria-label="Enlarge screenshot">
+              <img id="showcasePhoneImg" src="./screens/en-01-ogrenme-yolu.png?v=20261220-v57" width="780" height="1688" alt="Lernfino App Screen" />
+              <span class="lf-showcase-zoom-hint" aria-hidden="true">⤢</span>
+            </button>
+            <div class="lf-showcase-subscreens" id="showcaseSubscreens" hidden></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- V2: AND MORE -->
-    <section class="compare-section" id="more">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="more.eyebrow">MORE STUDY TOOLS</span>
-          <h2 data-i18n="more.title">Study at your own pace</h2>
-          <p data-i18n="more.subtitle">Everyday scenarios, grammar exercises, offline packs and progress tracking.</p>
+    <!-- FULL 9-SCREEN REAL APP GALLERY -->
+    <section class="app-gallery" id="app-gallery" aria-labelledby="app-gallery-title" hidden></section>
+
+    <!-- LIVE LOCALIZED PADDLE PRICING (50% LAUNCH OFFER) -->
+    <section class="lf-sec lf-sec--soft" id="pricing" aria-labelledby="pricing-title">
+      <div class="container" id="launch-offer">
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="pricing.eyebrow">TRANSPARENT PLANS · LOCAL CURRENCY</span>
+          <h2 id="pricing-title" data-i18n="pricing.title">Start Free, Upgrade with 50% Launch Savings</h2>
+          <p data-i18n="pricing.subtitle" data-launch-offer>Eligible Plus and Pro web subscriptions get 50% off the first billing period through 15 January 2027. Prices automatically display in your local currency.</p>
         </div>
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">✍️</span>
-              <h3 data-i18n="more.m1Title">Grammar Trainers</h3>
-            </div>
-            <p data-i18n="more.m1Desc">Cases and prepositions (Kasus), sentence building by ordering words, including a timed sprint mode, and verbs with prepositions. Wrong answers go into your mistake notebook.</p>
-          </article>
 
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📚</span>
-              <h3 data-i18n="more.m2Title">Book Reader, Podcasts and Commute Mode</h3>
-            </div>
-            <p data-i18n="more.m2Desc">Read smoothly with the book reader and tap a word to open the dictionary. Listen to podcasts or use Commute Mode with headphones to listen in the background when your screen is locked.</p>
-          </article>
+        <p class="lf-anchor-banner" data-i18n="pricing.anchor">💡 Compare a full year of Lernfino to a single hour of private tutoring or one printed exam book — one membership unlocks the entire German ecosystem across Web, Android &amp; iOS.</p>
 
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🏠</span>
-              <h3 data-i18n="more.m3Title">Life in Germany</h3>
-            </div>
-            <p data-i18n="more.m3Desc">Practise dialogues, exercises and role-play for everyday situations. Free access starts at A1. Plus, Pro and Exam Pass include all Life in Germany scenarios.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🤖</span>
-              <h3 data-i18n="more.m4Title">Optional AI feedback</h3>
-            </div>
-            <p data-i18n="more.m4Desc">Free automatic on-device assessment works separately. Optional feedback on writing and speaking is labelled <strong>AI</strong>. It is available to users aged 18 and over, requires a Lernfino account and explicit consent, and is subject to plan limits. Submissions are sent only after confirmation.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📴</span>
-              <h3 data-i18n="more.m5Title">Offline Packs</h3>
-            </div>
-            <p data-i18n="more.m5Desc">Download packs for selected levels and keep practicing without a connection.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🔥</span>
-              <h3 data-i18n="more.m6Title">Goals, Streaks & Progress</h3>
-            </div>
-            <p data-i18n="more.m6Desc">Set daily goals, keep your streak and see your progress at a glance.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- V2: PLANS -->
-    <section class="compare-section" id="plans">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="plans.eyebrow">FREE AND PAID PLANS</span>
-          <h2 data-i18n="plans.title">Start Free, Upgrade When You Want More</h2>
-          <p data-i18n="plans.subtitle" data-launch-offer>Eligible Plus and Pro subscriptions get 50% off the first billing period. See Pricing for the first payment, renewal and cancellation terms.</p>
-        </div>
-        <div class="live-features-grid product-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🌱</span>
+        <div class="lf-plans-grid">
+          <article class="lf-plan-card">
+            <div class="lf-plan-head">
+              <span aria-hidden="true">🌱</span>
               <h3 data-i18n="plans.freeTitle">Free</h3>
             </div>
-            <p data-i18n="plans.freeDesc">Start with A1 and try selected higher-level units. Get 1 full book per day at each of A2, B1 and B2 on mobile and selected book previews on web. Daily practice limits apply. Includes 2 AI writing and 2 AI speaking evaluations per account. May show ads.</p>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.freeLabel">Forever free tier</dt>
+                <dd><strong data-i18n="plans.freePrice">€0</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.freeDesc">Start with A1 lessons, try selected higher-level units and books, play daily practice rounds, and test 2 AI writing + 2 AI speaking evaluations per account. May show ads.</p>
+            <a href="https://app.lernfino.com" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.freeCta">Start Free</a>
           </article>
 
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">⭐</span>
+          <article class="lf-plan-card">
+            <div class="lf-plan-head">
+              <span aria-hidden="true">⭐</span>
               <h3 data-i18n="plans.plusTitle">Plus</h3>
             </div>
-            <p><strong data-i18n="plans.plusPrice">€9.98 monthly · €59.98 annually</strong></p>
-            <p data-i18n="plans.plusDesc">Study ad-free with the full A1–C1 learning path, books, Life in Germany scenarios and core mock exams. Includes 5 AI writing and 2 AI speaking evaluations per month.</p>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstMonth">First month</dt>
+                <dd data-offer-price="plus-monthly" dir="ltr"><s>€9.98</s><strong>€4.99</strong></dd>
+              </div>
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstYear">First year</dt>
+                <dd data-offer-price="plus-yearly" dir="ltr"><s>€59.98</s><strong>€29.99</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.plusDesc">Ad-free access to the full A1–C1 path, all graded books, podcasts, games, Life in Germany scenarios and core mock exams. Includes 5 AI writing &amp; 2 AI speaking evaluations/month.</p>
+            <a href="https://app.lernfino.com/paywall?plan=plus" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.plusCta">Get Plus (50% Off)</a>
           </article>
 
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🚀</span>
+          <article class="lf-plan-card lf-plan-card--pro">
+            <span class="lf-plan-badge" data-i18n="pricing.popularBadge" data-launch-offer>MOST POPULAR · 50% OFF</span>
+            <div class="lf-plan-head">
+              <span aria-hidden="true">👑</span>
               <h3 data-i18n="plans.proTitle">Pro</h3>
             </div>
-            <p><strong data-i18n="plans.proPrice">€19.98 monthly · €119.98 annually</strong></p>
-            <p data-i18n="plans.proDesc">Take on the full Goethe C1 and telc C1 Hochschule exams, FSP Patient Simulation and the Live AI Speaking Partner. Includes 45 AI writing and 15 AI speaking evaluations per month.</p>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstMonth">First month</dt>
+                <dd data-offer-price="pro-monthly" dir="ltr"><s>€19.98</s><strong>€9.99</strong></dd>
+              </div>
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstYear">First year</dt>
+                <dd data-offer-price="pro-yearly" dir="ltr"><s>€119.98</s><strong>€59.99</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.proDesc">Everything in Plus, plus full Goethe C1 &amp; telc C1 Hochschule exams, FSP Patient Simulation, Live AI Speaking Partner, and 45 AI writing + 15 AI speaking evaluations/month.</p>
+            <a href="https://app.lernfino.com/paywall?plan=pro" class="btn btn-primary lf-plan-cta" data-i18n="pricing.proCta">Get Pro (50% Off)</a>
           </article>
 
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎓</span>
+          <article class="lf-plan-card">
+            <span class="lf-plan-badge" style="background:#181e29" data-i18n="pricing.passBadge">NO RENEWAL</span>
+            <div class="lf-plan-head">
+              <span aria-hidden="true">🎫</span>
               <h3 data-i18n="plans.passTitle">Exam Pass</h3>
             </div>
-            <p><strong data-i18n="plans.passPrice">€34.99 one time</strong></p>
-            <p data-i18n="plans.passDesc">Get 12 weeks of ad-free Pro access with 120 AI writing and 40 AI speaking evaluations in total. The pass does not renew.</p>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.oneTime">One-time · 12 weeks</dt>
+                <dd data-offer-price="exam-pass" dir="ltr"><strong data-i18n="plans.passPrice">€34.99</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.passDesc">12 weeks of ad-free Pro access with 120 AI writing and 40 AI speaking evaluations total. Built for upcoming exam dates — one-time payment, does not renew.</p>
+            <a href="https://app.lernfino.com/paywall?plan=exam-pass" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.passCta">Get Exam Pass</a>
           </article>
         </div>
-        <p style="text-align:center;margin-top:28px"><a href="./pricing/" class="btn btn-primary btn-lg" data-i18n="plans.cta">See Pricing</a></p>
+
+        <div class="lf-pricing-foot">
+          <a href="./pricing/" class="btn btn-secondary" data-i18n="pricing.allDetails">Compare all features, quotas &amp; terms →</a>
+          <p class="lf-pricing-note" data-i18n="pricing.legalNote">Standard prices apply at renewal for monthly/annual plans. Cancel anytime. Exam Pass is a one-time 12-week payment and never auto-renews. Web orders are processed by Paddle (Merchant of Record).</p>
+        </div>
       </div>
     </section>
 
-    <!-- HOW IT WORKS / FINO ROUTINE -->
+    <!-- HOW IT WORKS / 10-MINUTE DAILY ROUTINE -->
     <section class="how-section" id="how">
       <div class="container">
         <div class="section-header">
           <span class="eyebrow-tag" data-i18n="how.eyebrow">DAILY ROUTINE</span>
-          <h2 data-i18n="how.title">A daily routine with Fino</h2>
+          <h2 data-i18n="how.title">10 Minutes a Day with Fino</h2>
         </div>
 
         <div class="steps-grid">
@@ -568,26 +444,26 @@
               <div class="step-num">01</div>
               <img src="./11_Fino_Kulaklikla_Dinliyor.png" alt="Fino listening" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s1Title">Pick up where you left off</h3>
-            <p data-i18n="how.s1Desc">Resume your unit from the Today screen or find your next step with Fino. Follow a dialogue or story with clear German audio.</p>
+            <h3 data-i18n="how.s1Title">Pick up right where you left off</h3>
+            <p data-i18n="how.s1Desc">Open Today and tap once to continue your A1–C1 lesson, graded story or podcast with clear German audio.</p>
           </div>
 
           <div class="step-card">
             <div class="step-top-row">
               <div class="step-num">02</div>
-              <img src="./10_Fino_Mikrofon_Konusuyor.png" alt="Fino with studio microphone" class="step-fino-img" />
+              <img src="./10_Fino_Mikrofon_Konusuyor.png" alt="Fino speaking" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s2Title">Practise and review vocabulary</h3>
-            <p data-i18n="how.s2Desc">Get on-device assessment for writing, speaking or role-play. Review saved words with spaced repetition (SRS).</p>
+            <h3 data-i18n="how.s2Title">Speak, play &amp; lock in vocabulary</h3>
+            <p data-i18n="how.s2Desc">Practise a real-life roleplay, play a 2-minute round of Article Rain or Wordle, and review saved words with SRS.</p>
           </div>
 
           <div class="step-card">
             <div class="step-top-row">
               <div class="step-num">03</div>
-              <img src="./09_Fino_Dusunuyor_Soru.png" alt="Fino solving exam question" class="step-fino-img" />
+              <img src="./09_Fino_Dusunuyor_Soru.png" alt="Fino solving exam" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s3Title">Work towards your goal</h3>
-            <p data-i18n="how.s3Desc">Take an independent mock exam and save words from the results. For a shorter session, try a game or a Live Duel.</p>
+            <h3 data-i18n="how.s3Title">Test yourself &amp; pass your exam</h3>
+            <p data-i18n="how.s3Desc">Take a timed mock exam whenever you're ready, get instant AI feedback on writing &amp; speaking, and track readiness.</p>
           </div>
         </div>
       </div>
@@ -602,22 +478,22 @@
               <span class="yt-dot-live"></span>
               <span class="yt-brand-text" data-i18n="yt.brand">LERNFINO ON YOUTUBE · @LernfinoDeutsch</span>
             </div>
-            <h2 data-i18n="yt.title">Learn German on Our YouTube Channel</h2>
-            <p data-i18n="yt.subtitle">Watch and listen along with independent Goethe/ÖSD format practice videos, animated stories, and short practical lessons.</p>
+            <h2 data-i18n="yt.title">Watch &amp; Listen on Our YouTube Channel</h2>
+            <p data-i18n="yt.subtitle">Reinforce your German with independent Goethe/ÖSD format exam videos, animated stories and daily Shorts.</p>
 
             <ul class="yt-pillars-list">
               <li>
                 <span class="pillar-icon">🎓</span>
                 <div>
-                  <strong data-i18n="yt.p1Title">Goethe &amp; ÖSD Exam-Format Practice:</strong>
-                  <span data-i18n="yt.p1Desc">Timed video practice in Hören and Sprechen exam format with countdown timers and timestamped evidence walkthroughs.</span>
+                  <strong data-i18n="yt.p1Title">Exam-Format Listening &amp; Speaking Videos:</strong>
+                  <span data-i18n="yt.p1Desc">Timed Hören and Sprechen practice with countdowns and timestamped answer explanations.</span>
                 </div>
               </li>
               <li>
                 <span class="pillar-icon">📖</span>
                 <div>
                   <strong data-i18n="yt.p2Title">Animated German Stories:</strong>
-                  <span data-i18n="yt.p2Desc">Everyday scenes with Tim &amp; Lea and story characters, featuring clear German narration and multilingual subtitles:</span>
+                  <span data-i18n="yt.p2Desc">Everyday dialogues with Tim &amp; Lea, clear German audio and multilingual subtitles:</span>
                   <div class="yt-lang-pills" aria-label="YouTube subtitle languages">
                     <span class="lang-tag">Deutsch</span>
                     <span class="lang-tag">English</span>
@@ -639,7 +515,7 @@
                 <span class="pillar-icon">⚡</span>
                 <div>
                   <strong data-i18n="yt.p3Title">Shorts &amp; Daily Tips:</strong>
-                  <span data-i18n="yt.p3Desc">Short clips covering articles (der/die/das), common exam pitfalls, and everyday phrases.</span>
+                  <span data-i18n="yt.p3Desc">Quick clips on der/die/das tricks, common exam pitfalls and real spoken phrases.</span>
                 </div>
               </li>
             </ul>
@@ -652,7 +528,7 @@
               </a>
               <span class="yt-cta-note" data-i18n="yt.ctaNote">Multilingual Subtitles · Independent Practice</span>
             </div>
-            <small class="yt-disclaimer" data-i18n="yt.disclaimer">* Independent exam-format practice; not official material of and not affiliated with or endorsed by Goethe-Institut, ÖSD or telc gGmbH.</small>
+            <small class="yt-disclaimer" data-i18n="yt.disclaimer">* Independent exam-format study material; not official material of and not affiliated with Goethe-Institut, ÖSD or telc gGmbH.</small>
           </div>
 
           <div class="yt-simple-right">
@@ -662,80 +538,43 @@
       </div>
     </section>
 
-    <!-- LAUNCH OFFER -->
-    <section class="launch-section" id="launch">
+    <!-- WARM CLOSING CTA -->
+    <section class="lf-final-cta" aria-labelledby="final-cta-title">
       <div class="container">
-        <div class="launch-box">
-          <div class="launch-left">
-            <div class="launch-mascot-row">
-              <img src="./07_Fino_Kitapla_Selam_Veriyor.png" alt="Fino waving" class="launch-mini-mascot" />
-              <span class="eyebrow-tag" data-i18n="launch.eyebrow">Now Available</span>
+        <div class="lf-final-box">
+          <img src="./07_Fino_Kitapla_Selam_Veriyor.png" alt="Fino waving with a book" class="lf-final-mascot" />
+          <div class="lf-final-copy">
+            <span class="eyebrow-tag" data-i18n="final.eyebrow">START IN 2 MINUTES</span>
+            <h2 id="final-cta-title" data-i18n="final.title">Ready to Master German with Fino?</h2>
+            <p data-i18n="final.desc">Try your very first lesson free on the web right now — or download Lernfino on iOS and Android. One account syncs everywhere.</p>
+            <div class="lf-final-actions">
+              <a class="lf-cta-web" href="https://app.lernfino.com">
+                <span><strong data-i18n="conversion.web">Start free on the web</strong><small data-i18n="conversion.webNote">First lesson · no install</small></span>
+                <span class="conversion-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="lf-store-btn" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="22" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
+                <span dir="ltr"><small data-i18n="conversion.appleBadge">Download on the</small><strong>App Store</strong></span>
+              </a>
+              <a class="lf-store-btn" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 512 512" width="20" height="22"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
+                <span dir="ltr"><small data-i18n="conversion.playBadge">Get it on</small><strong>Google Play</strong></span>
+              </a>
             </div>
-            <h2 data-i18n="launch.title">Lernfino is now available</h2>
-            <p data-i18n="launch.desc">Start learning German for free on the web or download Lernfino on the App Store and Google Play.</p>
-
-            <!-- Launch feature summary -->
-            <div class="launch-highlights-grid">
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">📚</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card1Tag">A1–C1</span>
-                </div>
-                <h4 data-i18n="launch.card1Title">Learning path</h4>
-                <p data-i18n="launch.card1Desc">Dialogues, stories, vocabulary and grammar, with on-device assessment for writing, speaking and role-play.</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">🩺</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card2Tag">Beta</span>
-                </div>
-                <h4 data-i18n="launch.card2Title">German for Healthcare</h4>
-                <p data-i18n="launch.card2Desc">Explore Pflege, Altenpflege, Medizin, Ergotherapie and Physiotherapie. FSP Patient Simulation is included in Pro and Exam Pass.</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">📝</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card3Tag">Independent practice</span>
-                </div>
-                <h4 data-i18n="launch.card3Title">Mock exams</h4>
-                <p data-i18n="launch.card3Desc">Prepare for Goethe, telc, ÖSD, DTZ, Goethe C1 and telc C1 Hochschule with independent practice and optional AI writing and speaking feedback.</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">🧠</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card4Tag">Study tools</span>
-                </div>
-                <h4 data-i18n="launch.card4Title">Practise with Fino</h4>
-                <p data-i18n="launch.card4Desc">Ask the Fino AI assistant for help, look up words in the book reader with one tap or listen to podcasts and use Commute Mode on the go.</p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="launch-download">
-            <div class="launch-actions">
-              <a href="https://app.lernfino.com" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Start Free on Web</a>
-              <a href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener" class="btn btn-secondary btn-lg" data-i18n="store.play">Get it on Google Play</a>
-              <a href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">App Store</a>
-            </div>
-            <a href="./pricing/" class="launch-pricing-link" data-i18n="plans.cta">See Pricing</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- CLEAN FOOTER (No Study Tools links) -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="./Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino" class="footer-logo" />
         <div>
           <strong>lernfino.com</strong>
-          <p data-i18n="footer.tagline">A1–C1 German and exam practice. Available on the web, App Store and Google Play.</p>
+          <p data-i18n="footer.tagline">All-in-one A1–C1 German &amp; exam prep. Web, App Store and Google Play.</p>
         </div>
       </div>
 
@@ -757,14 +596,6 @@
             <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.46 6.27 6.27 0 0 0 1.88-4.46V8.78a8.28 8.28 0 0 0 4.89 1.58V6.9a4.83 4.83 0 0 1-1-.21z"/></svg>
             <span>TikTok</span>
           </a>
-        </div>
-        <div class="footer-tools">
-          <span class="footer-tools-label" data-i18n="footer.toolsLabel">Study Tools:</span>
-          <a href="./exam-calculator/" class="footer-nav-link" data-i18n="footer.toolCalc">Goethe/ÖSD Score Calculator</a>
-          <span>·</span>
-          <a href="./word-counter/" class="footer-nav-link" data-i18n="footer.toolCounter">Schreiben Word Counter</a>
-          <span>·</span>
-          <a href="./level-test/" class="footer-nav-link" data-i18n="footer.toolLevel">German Level Test</a>
         </div>
         <div class="footer-links">
           <a href="./privacy/" class="footer-nav-link" data-i18n="footer.privacy">Privacy Policy</a>
@@ -796,6 +627,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=20261225-v109"></script>
+  <script src="./app.js?v=20261225-v2"></script>
 </body>
 </html>

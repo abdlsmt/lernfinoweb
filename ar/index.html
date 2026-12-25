@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lernfino — قليل من الألمانية في كل صفحة مع فينو · متاح الآن</title>
-  <meta name="description" content="تعلّم الألمانية من A1 إلى C1 عبر دروس موجّهة وتدريبات للامتحانات. ابدأ مجانًا على الويب أو نزّل التطبيق من App Store وGoogle Play. خصم 50% بمناسبة الإطلاق حتى 15 يناير 2027." />
+  <title>Lernfino · منظومة تعلم الألمانية الشاملة A1–C1، امتحانات تجريبية متجددة ومدرب ذكاء اصطناعي</title>
+  <meta name="description" content="استبدل 4 تطبيقات منفصلة بمنظومة متكاملة لتعلم الألمانية: مسار A1–C1، امتحانات تجريبية موقوتة متنامية باستمرار (Goethe، telc، ÖSD، DTZ، C1)، مدرب ذكاء اصطناعي للمحادثة والكتابة، كتب صوتية، ألعاب والألمانية الطبية. خصم إطلاق 50% حتى 15 يناير 2027." />
   <meta name="theme-color" content="#181E29" />
   <link rel="canonical" href="https://lernfino.com/ar/" />
   <link rel="alternate" hreflang="en" href="https://lernfino.com/" />
@@ -28,30 +28,54 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ar_AR" />
   <meta property="og:url" content="https://lernfino.com/ar/" />
-  <meta property="og:title" content="Lernfino — قليل من الألمانية في كل صفحة مع فينو · متاح الآن" />
-  <meta property="og:description" content="تعلّم الألمانية من A1 إلى C1 عبر دروس موجّهة وتدريبات للامتحانات. ابدأ مجانًا على الويب أو نزّل التطبيق من App Store وGoogle Play. خصم 50% بمناسبة الإطلاق حتى 15 يناير 2027." />
+  <meta property="og:title" content="Lernfino · منظومة تعلم الألمانية الشاملة A1–C1، امتحانات تجريبية متجددة ومدرب ذكاء اصطناعي" />
+  <meta property="og:description" content="استبدل 4 تطبيقات منفصلة بمنظومة متكاملة لتعلم الألمانية: مسار A1–C1، امتحانات تجريبية موقوتة متنامية باستمرار (Goethe، telc، ÖSD، DTZ، C1)، مدرب ذكاء اصطناعي للمحادثة والكتابة، كتب صوتية، ألعاب والألمانية الطبية. خصم إطلاق 50% حتى 15 يناير 2027." />
   <meta property="og:image" content="https://lernfino.com/Lernfino%20Deutsch%20Fox%20Icon.png" />
 
   <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
   <link rel="apple-touch-icon" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
-  <link rel="manifest" href="../site.webmanifest?v=20261220-v57" />
-  <link rel="stylesheet" href="../styles.css?v=20261220-v57" />
+  <link rel="manifest" href="../site.webmanifest?v=20261225-v2" />
+  <script id="auto-lang-redirect">
+    (() => {
+      const { pathname, protocol, search, hash } = window.location;
+      if (protocol === "file:" || (pathname !== "/" && pathname !== "/index.html")) return;
+      if (new URLSearchParams(search).has("lang")) return;
+      if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegram|twitterbot|linkedinbot|lighthouse|pagespeed/i.test(navigator.userAgent)) return;
+      try {
+        if (localStorage.getItem("lernfino_web_lang_manual") !== null) return;
+      } catch {}
+
+      const supported = /^(en|tr|de|es|pt|fr|it|pl|ar|ru|uk|hi|vi|id|zh)$/;
+      const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+      for (const locale of languages) {
+        const lang = locale?.split("-")[0].toLowerCase();
+        if (!supported.test(lang)) continue;
+        if (lang !== "en") {
+          window.location.replace(`/${lang}/${search}${hash}`);
+          document.documentElement.hidden = true;
+        }
+        return;
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="../styles.css?v=20261225-v2" />
 </head>
 <body>
   <!-- Header -->
   <header class="site-header home-header">
     <!-- launch-banner:start -->
     <div class="launch-promo" data-launch-offer>
-      <a class="container launch-promo-inner" href="#launch-offer">
+      <a class="container launch-promo-inner" href="#pricing">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9L12 2zM19 14v6m-3-3h6"/>
         </svg>
-        <strong data-i18n="conversion.offerTitle" dir="auto">خصم 50% بمناسبة الإطلاق</strong>
-        <time datetime="2027-01-15" data-i18n="conversion.deadline" dir="auto">حتى 15 يناير 2027</time>
-        <span class="launch-promo-action"><span data-i18n="conversion.offerLink" dir="auto">اطّلع على العرض</span> <span class="conversion-arrow" aria-hidden="true">→</span></span>
+        <strong data-i18n="conversion.offerTitle">خصم 50% بمناسبة الإطلاق</strong>
+        <time datetime="2027-01-15" data-i18n="conversion.deadline">حتى 15 يناير 2027</time>
+        <span class="launch-promo-action"><span data-i18n="conversion.offerLink">اطلع على العرض</span> <span class="conversion-arrow" aria-hidden="true">→</span></span>
       </a>
     </div>
     <!-- launch-banner:end -->
+
     <div class="container header-inner">
       <a href="#" class="brand-logo" aria-label="Lernfino Home">
         <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino Fino mascot logo" class="brand-img" />
@@ -62,24 +86,20 @@
       </a>
 
       <nav class="main-nav" aria-label="Main Navigation">
-        <a href="#demo" data-i18n="nav.demo">عرض مباشر</a>
-        <a href="#features" data-i18n="nav.features">ما الذي في الداخل؟</a>
-        <a href="#compare" data-i18n="nav.compare">متاح الآن في التطبيق</a>
-        <a href="#how" data-i18n="nav.how">كيف يعمل</a>
+        <a href="#why" data-i18n="nav.why">لماذا Lernfino؟</a>
+        <a href="#showcase" data-i18n="nav.showcase">داخل التطبيق</a>
+        <a href="#pricing" data-i18n="nav.pricing">الأسعار</a>
+        <a href="#how" data-i18n="nav.how">الروتين اليومي</a>
         <a href="#channel" data-i18n="nav.channel">YouTube</a>
-        <a href="#launch" data-i18n="nav.launch">الإطلاق</a>
-        <a href="../level-test/" data-i18n="nav.tools">أدوات الدراسة</a>
       </nav>
 
       <div class="header-actions">
-        <!-- Language Switcher (TR | EN | DE) -->
         <div class="lang-switcher" role="group" aria-label="Language Selection">
           <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
-          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
         </div>
 
-        <!-- Language Selector (all 15 languages) -->
         <select class="lang-select" id="langSelect" aria-label="Language">
           <option value="en">English</option>
           <option value="tr">Türkçe</option>
@@ -98,7 +118,6 @@
           <option value="zh">中文</option>
         </select>
 
-        <!-- Theme Toggle -->
         <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
           <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -116,483 +135,307 @@
           </svg>
         </button>
 
+        <a href="https://app.lernfino.com" class="header-cta-pill" data-i18n="nav.cta">ابدأ مجاناً</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- launch-hero:start -->
-    <section class="conversion-hero" aria-labelledby="conversion-title">
-      <div class="container conversion-grid">
-        <div class="conversion-copy">
-          <p class="conversion-kicker"><span aria-hidden="true"></span><span data-i18n="conversion.kicker" dir="auto">الألمانية A1–C1 والتحضير للامتحانات</span></p>
-          <h1 id="conversion-title" data-i18n="conversion.title" dir="auto">تعلّم الألمانية.<br><em>واستعد للامتحان.</em></h1>
-          <p class="conversion-subtitle" data-i18n="conversion.subtitle" dir="auto">تعلّم عبر دروس موجّهة وامتحانات تجريبية محدّدة الوقت. جرّب درسك الأول مباشرة في المتصفح.</p>
-        </div>
+    <!-- HERO -->
+    <section class="lf-hero" aria-labelledby="hero-title">
+      <div class="container lf-hero-grid">
+        <div class="lf-hero-copy">
+          <p class="lf-kicker"><span class="lf-kicker-dot" aria-hidden="true"></span><span data-i18n="conversion.kicker">A1–C1 · منظومة شاملة لتعلم الألمانية</span></p>
+          <h1 id="hero-title" data-i18n="conversion.title">تطبيق واحد.<br><em>كل خطوة نحو إتقان الألمانية بطلاقة.</em></h1>
+          <p class="lf-hero-sub" data-i18n="conversion.subtitle">تجاوز بكثير مجرد مطابقة الكلمات البسيطة: دروس منظمة من A1–C1، أرشيف متنامٍ من الامتحانات التجريبية الموقوتة، تدريب مباشر بالذكاء الاصطناعي على المحادثة والكتابة، كتب صوتية ألمانية فائقة الوضوح، بودكاست، ألعاب والألمانية الطبية — كلها في مكان واحد.</p>
 
-        <div class="conversion-preview">
-          <div class="preview-showcase">
-            <div class="preview-badges preview-badges-top">
-              <bdi class="preview-badge preview-badge-level">A1–C1</bdi>
-              <span class="preview-badge preview-badge-languages" data-i18n="conversion.previewLanguages">15 لغة</span>
+          <div class="lf-hero-actions" id="download">
+            <a class="lf-cta-web" href="https://app.lernfino.com">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4.5V21"/>
+              </svg>
+              <span><strong data-i18n="conversion.web">ابدأ مجاناً على الويب</strong><small data-i18n="conversion.webNote">الدرس الأول · دون تثبيت</small></span>
+              <span class="conversion-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="lf-store-btn" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="24" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
+              <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.appleBadge">نزّله من</small><strong>App Store</strong></span>
+              <span class="conversion-sr-only" data-i18n="conversion.appleAction">نزّله من App Store</span>
+            </a>
+
+            <a class="lf-store-btn" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 512 512" width="22" height="24"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
+              <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.playBadge">احصل عليه من</small><strong>Google Play</strong></span>
+              <span class="conversion-sr-only" data-i18n="conversion.playAction">احصل عليه من Google Play</span>
+            </a>
+          </div>
+
+          <div class="lf-hero-stats" aria-label="Highlights">
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat1Top">مسار A1–C1</strong>
+              <span data-i18n="hero.stat1Sub">من الصفر إلى المستوى الأكاديمي</span>
             </div>
-            <div class="preview-mascot">
-              <img src="../02_Fino_Selam_Veriyor.png" width="360" height="360" alt="Fino" fetchpriority="high">
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat2Top">امتحانات متنامية</strong>
+              <span data-i18n="hero.stat2Sub">Goethe · telc · ÖSD · DTZ · C1</span>
             </div>
-            <div class="preview-badges preview-badges-bottom">
-              <bdi class="preview-badge preview-badge-exams">Goethe · telc · ÖSD · DTZ</bdi>
-              <span class="preview-badge preview-badge-roleplay" dir="auto" data-i18n="demo.modeRoleplay">🎭 شخصية لتمثيل الدور</span>
-              <span class="preview-badge preview-badge-practice" data-i18n="conversion.previewPractice">تقييم اختياري بالذكاء الاصطناعي</span>
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat3Top">صوت فائق الوضوح</strong>
+              <span data-i18n="hero.stat3Sub">لكل كلمة وكتاب وامتحان</span>
+            </div>
+            <div class="lf-stat-pill">
+              <strong data-i18n="hero.stat4Top">15 لغة</strong>
+              <span data-i18n="hero.stat4Sub">ابدأ مجاناً · دون بطاقة</span>
             </div>
           </div>
-          <span class="conversion-sr-only" data-i18n="conversion.preview" dir="auto">مسار التعلّم</span>
-          <div class="preview-phone" aria-hidden="true">
-            <img src="../screens/hero-en-path.webp" width="420" height="791" alt="">
+        </div>
+
+        <div class="lf-hero-stage">
+          <div class="lf-stage-inner">
+            <div class="lf-stage-mascot-col">
+              <div class="lf-hero-mascot">
+                <img src="../02_Fino_Selam_Veriyor.png" width="360" height="360" alt="Fino mascot welcoming you" fetchpriority="high" />
+              </div>
+            </div>
+            <div class="lf-stage-phone" aria-hidden="true">
+              <img id="heroPhoneImg" src="../screens/hero-en-path.webp" width="420" height="791" alt="" />
+            </div>
+          </div>
+          <div class="lf-hero-float-badges">
+            <span class="lf-float-chip" data-i18n="hero.chip1">🎓 Goethe · telc · ÖSD · DTZ · C1</span>
+            <span class="lf-float-chip" data-i18n="hero.chip2">🎭 تمثيل أدوار مباشر مع Fino</span>
+            <span class="lf-float-chip" data-i18n="hero.chip3">🎧 كتب صوتية وبودكاست</span>
+            <span class="lf-float-chip" data-i18n="hero.chip4">🩺 الألمانية الطبية · FSP</span>
           </div>
         </div>
-
-        <div class="conversion-actions" id="download">
-          <a class="conversion-web" href="https://app.lernfino.com">
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4.5V21"/>
-            </svg>
-            <span><strong data-i18n="conversion.web" dir="auto">ابدأ مجانًا على الويب</strong><small data-i18n="conversion.webNote" dir="auto">الدرس الأول · دون تثبيت</small></span>
-            <span class="conversion-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="conversion-store" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="25" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
-            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.appleBadge" dir="auto">نزّله من</small><strong>App Store</strong></span>
-            <span class="conversion-sr-only" data-i18n="conversion.appleAction" dir="auto">نزّله من App Store</span>
-          </a>
-          <a class="conversion-store" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
-            <svg aria-hidden="true" viewBox="0 0 512 512" width="24" height="26"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
-            <span dir="ltr" aria-hidden="true"><small data-i18n="conversion.playBadge" dir="auto">احصل عليه من</small><strong>Google Play</strong></span>
-            <span class="conversion-sr-only" data-i18n="conversion.playAction" dir="auto">احصل عليه من Google Play</span>
-          </a>
-        </div>
-
-        <ul class="conversion-proof">
-          <li data-i18n="conversion.proofFree" dir="auto">ابدأ مجانًا</li>
-          <li data-i18n="conversion.proofCard" dir="auto">لا حاجة لبطاقة ائتمان</li>
-          <li><bdi>A1–C1</bdi></li>
-          <li><bdi>Goethe, telc, ÖSD, DTZ, Goethe C1, telc C1 Hochschule</bdi></li>
-          <li data-i18n="conversion.proofLanguages" dir="auto">15 لغة</li>
-        </ul>
       </div>
     </section>
-    <!-- launch-hero:end -->
 
-    <!-- launch-pricing:start -->
-    <section class="container conversion-offer" id="launch-offer" aria-labelledby="launch-offer-title" data-launch-offer>
-      <div class="conversion-offer-card">
-        <div class="conversion-offer-content">
-          <h2 id="launch-offer-title" data-i18n="conversion.offerTitle" dir="auto">خصم 50% بمناسبة الإطلاق</h2>
-          <time datetime="2027-01-15" data-i18n="conversion.deadline" dir="auto">حتى 15 يناير 2027</time>
-          <p data-i18n="conversion.offerDetails" dir="auto">تحصل اشتراكات الويب المؤهلة في Plus وPro على خصم 50% للشهر الأول أو السنة الأولى. تُطبّق الأسعار القياسية عند التجديد. تحقّق من الأهلية عند الدفع.</p>
-          <div class="conversion-offer-actions">
-            <a href="https://app.lernfino.com" class="btn btn-primary" data-i18n="conversion.web" dir="auto">ابدأ مجانًا على الويب</a>
-            <a href="../pricing/" class="btn conversion-all-plans" data-i18n="conversion.plans" dir="auto">عرض جميع الخطط</a>
+    <!-- WHY LERNFINO: ALL-IN-ONE DIFFERENTIATION -->
+    <section class="lf-sec lf-sec--soft" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="why.eyebrow">لماذا LERNFINO؟</span>
+          <h2 id="why-title" data-i18n="why.title">ألعاب الكلمات البسيطة لا تكفي لاجتياز الامتحانات — <em>احصل على كل شيء في تطبيق واحد.</em></h2>
+          <p data-i18n="why.subtitle">توقف عن التنقل بين تطبيق للدروس وكتب امتحانات باهظة ومدرب محادثة واشتراك للكتب الصوتية. يجمع Lernfino منظومة تعلم الألمانية بالكامل تحت سقف واحد.</p>
+        </div>
+
+        <div class="lf-replace-bar">
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old1">مطابقة كلمات أساسية فقط</span>
+            <span class="lf-replace-new" data-i18n="why.new1">مسار متكامل A1–C1 مع حوارات وقواعد</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old2">كتب امتحانات ورقية باهظة الثمن</span>
+            <span class="lf-replace-new" data-i18n="why.new2">أرشيف متنامٍ من الامتحانات التجريبية الموقوتة</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old3">تردد عند التحدث</span>
+            <span class="lf-replace-new" data-i18n="why.new3">تمثيل أدوار مع Fino ومدرب امتحان على مدار الساعة 24/7</span>
+          </div>
+          <div class="lf-replace-item">
+            <span class="lf-replace-old" data-i18n="why.old4">تطبيقات تعلم متفرقة</span>
+            <span class="lf-replace-new" data-i18n="why.new4">كتب صوتية وألعاب ومبارزات والألمانية الطبية</span>
           </div>
         </div>
-        <div class="conversion-offer-prices">
-          <div class="conversion-price-plan">
-            <h3>Plus</h3>
-            <dl>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstMonth" dir="auto">الشهر الأول</dt>
+
+        <div class="lf-bento-grid">
+          <article class="lf-bento-card" data-accent="gold">
+            <div class="lf-bento-icon" aria-hidden="true">🎓</div>
+            <span class="lf-bento-tag" data-i18n="why.b1Tag">تُضاف نماذج جديدة بانتظام</span>
+            <h3 data-i18n="why.b1Title">أرشيف متنامٍ من الامتحانات التجريبية</h3>
+            <p data-i18n="why.b1Desc">استعد لامتحانات Goethe وtelc وÖSD وDTZ وGoethe C1 وtelc C1 Hochschule بوقت حقيقي وبنوك كلمات وقواعد إعادة استماع — مع إضافة امتحانات كاملة جديدة باستمرار.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="sky">
+            <div class="lf-bento-icon" aria-hidden="true">🔊</div>
+            <span class="lf-bento-tag" data-i18n="why.b2Tag">يتضمن وضع التنقل</span>
+            <h3 data-i18n="why.b2Title">صوت ألماني فائق الوضوح في كل مكان</h3>
+            <p data-i18n="why.b2Desc">استمع إلى نطق ألماني واضح لكل كلمة وحوار وفصل كتاب وبودكاست ومقطع استماع امتحاني — مع التحكم بالسرعة ووضع التنقل أثناء قفل الشاشة.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="violet">
+            <div class="lf-bento-icon" aria-hidden="true">🎭</div>
+            <span class="lf-bento-tag" data-i18n="why.b3Tag">الذكاء الاصطناعي · EU AI Act، المادة 50(1)</span>
+            <h3 data-i18n="why.b3Title">مدرب ذكاء اصطناعي مباشر للمحادثة والكتابة</h3>
+            <p data-i18n="why.b3Desc">تدرّب مع Fino على مواقف يومية وامتحانية دون توتر، واحصل على تقييم اختياري بالذكاء الاصطناعي للكتابة والمحادثة وفق معايير الامتحان الرسمية.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="emerald">
+            <div class="lf-bento-icon" aria-hidden="true">📚</div>
+            <span class="lf-bento-tag" data-i18n="why.b4Tag">اضغط على أي كلمة + SRS</span>
+            <h3 data-i18n="why.b4Title">كتب صوتية متدرجة، بودكاست وقاموس ذكي</h3>
+            <p data-i18n="why.b4Desc">اقرأ قصصاً متدرجة المستوى واضغط على أي كلمة ألمانية لعرض أداة التعريف (der/die/das) وصيغة الجمع والملاحظات النحوية فوراً — مع حفظها مباشرة في بطاقات SRS الذكية.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="amber">
+            <div class="lf-bento-icon" aria-hidden="true">🎮</div>
+            <span class="lf-bento-tag" data-i18n="why.b5Tag">عادة يومية ممتعة</span>
+            <h3 data-i18n="why.b5Title">ألعاب، مبارزة مباشرة وخزانة Fino</h3>
+            <p data-i18n="why.b5Desc">أتقن أدوات التعريف والمفردات عبر لعبة مطر الأدوات، وWordle الألمانية، وسباق الكلمات، ودفتر الأخطاء، والصناديق اليومية، وأزياء Fino والمبارزات المباشرة مع الأصدقاء.</p>
+          </article>
+
+          <article class="lf-bento-card" data-accent="crimson">
+            <div class="lf-bento-icon" aria-hidden="true">🩺</div>
+            <span class="lf-bento-tag" data-i18n="why.b6Tag">مسار متخصص · تجريبي</span>
+            <h3 data-i18n="why.b6Title">الألمانية للقطاع الصحي (Pflege · Medizin · FSP)</h3>
+            <p data-i18n="why.b6Desc">مصمم للمختصين في القطاع الصحي بألمانيا: Pflege وAltenpflege وMedizin وErgotherapie وPhysiotherapie ومحاكاة مقابلات المرضى لامتحان FSP.</p>
+          </article>
+        </div>
+
+        <small class="exam-disclaimer" data-i18n="f4.disclaimer">Lernfino تطبيق تعليمي مستقل. امتحاناته التجريبية ليست مواد امتحان رسمية. لا يرتبط Lernfino بـ Goethe-Institut أو telc gGmbH أو ÖSD أو أي جهة امتحانية أخرى ولا يضمن نتائج الامتحانات.</small>
+      </div>
+    </section>
+
+    <!-- 5-TAB INTERACTIVE APP SHOWCASE -->
+    <section class="lf-sec" id="showcase" aria-labelledby="showcase-title">
+      <div class="container">
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="showcase.eyebrow">جولة تفاعلية داخل التطبيق</span>
+          <h2 id="showcase-title" data-i18n="showcase.title">استكشف كل زاوية في Lernfino</h2>
+          <p data-i18n="showcase.subtitle">بدّل بين التبويبات أدناه لاستعراض شاشات حقيقية من التطبيق وتشغيل عينات صوتية ألمانية مباشرة من متصفحك.</p>
+        </div>
+
+        <div class="lf-tab-bar" role="tablist" aria-label="App Modules">
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="true" data-tab="path">🗺️ <span data-i18n="showcase.tab1">مسار A1–C1</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="exams">🎓 <span data-i18n="showcase.tab2">الامتحانات والمدرب</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="roleplay">🦊 <span data-i18n="showcase.tab3">حوارات Fino</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="library">📚 <span data-i18n="showcase.tab4">الكتب والصوت والألعاب</span></button>
+          <button type="button" class="lf-tab-btn" role="tab" aria-selected="false" data-tab="health">🩺 <span data-i18n="showcase.tab5">الألمانية الطبية</span></button>
+        </div>
+
+        <div class="lf-showcase-panel" role="tabpanel" aria-live="polite">
+          <div class="lf-showcase-copy">
+            <span class="lf-showcase-kicker" id="showcaseKicker">مسار تعليمي منظم</span>
+            <h3 id="showcaseHeading">طلاقة خطوة بخطوة من A1 إلى C1</h3>
+            <p id="showcaseDesc">تمزج الدروس اليومية القصيرة بين الحوارات الواقعية والصوت الألماني الواضح وتمارين القواعد والتكرار المتباعد الذكي لتثبيت كل كلمة.</p>
+            <ul class="lf-showcase-bullets" id="showcaseBullets">
+              <li>منهج متكامل A1–C1 مع بطاقات بريدية مصورة للمدن</li>
+              <li>قاموس سياقي باللمس مع أدوات التعريف (der/die/das)</li>
+              <li>مدربو قواعد لحالات الإعراب Kasus وترتيب الجملة والأفعال مع حروف الجر</li>
+              <li>مزامنة كاملة على الويب وAndroid وiOS — مع حزم للاستخدام دون إنترنت</li>
+            </ul>
+            <p class="lf-showcase-sample-quote" id="showcaseQuote" lang="de">„Guten Morgen! Ich lerne jeden Tag zehn Minuten Deutsch mit Fino.“</p>
+            <div class="lf-showcase-controls">
+              <button type="button" class="lf-audio-sample-btn" id="showcaseAudioBtn">
+                <span aria-hidden="true">🔊</span>
+                <span id="showcaseAudioLabel" data-i18n="showcase.playAudio">تشغيل عينة صوتية ألمانية</span>
+              </button>
+              <a href="https://app.lernfino.com" class="btn btn-primary" data-i18n="showcase.tryWeb">جرّب مجاناً على الويب ←</a>
+            </div>
+          </div>
+
+          <div class="lf-showcase-visual">
+            <button type="button" class="lf-showcase-phone-btn" id="showcaseZoomBtn" aria-label="Enlarge screenshot">
+              <img id="showcasePhoneImg" src="../screens/en-01-ogrenme-yolu.png?v=20261220-v57" width="780" height="1688" alt="Lernfino App Screen" />
+              <span class="lf-showcase-zoom-hint" aria-hidden="true">⤢</span>
+            </button>
+            <div class="lf-showcase-subscreens" id="showcaseSubscreens" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL 9-SCREEN REAL APP GALLERY -->
+    <section class="app-gallery" id="app-gallery" aria-labelledby="app-gallery-title" hidden></section>
+
+    <!-- LIVE LOCALIZED PADDLE PRICING (50% LAUNCH OFFER) -->
+    <section class="lf-sec lf-sec--soft" id="pricing" aria-labelledby="pricing-title">
+      <div class="container" id="launch-offer">
+        <div class="lf-sec-head">
+          <span class="eyebrow-tag" data-i18n="pricing.eyebrow">خطط شفافة · عملتك المحلية</span>
+          <h2 id="pricing-title" data-i18n="pricing.title">ابدأ مجاناً وقم بالترقية بخصم إطلاق 50%</h2>
+          <p data-i18n="pricing.subtitle" data-launch-offer>تحصل اشتراكات الويب المؤهلة Plus وPro على خصم 50% للفترة الأولى حتى 15 يناير 2027. تظهر الأسعار تلقائياً بعملتك المحلية.</p>
+        </div>
+
+        <p class="lf-anchor-banner" data-i18n="pricing.anchor">💡 قارن عاماً كاملاً من Lernfino بساعة واحدة من الدروس الخصوصية أو كتاب امتحان ورقي واحد — عضوية واحدة تفتح المنظومة بأكملها على الويب وAndroid وiOS.</p>
+
+        <div class="lf-plans-grid">
+          <article class="lf-plan-card">
+            <div class="lf-plan-head">
+              <span aria-hidden="true">🌱</span>
+              <h3 data-i18n="plans.freeTitle">مجاني</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.freeLabel">خطة مجانية للأبد</dt>
+                <dd><strong data-i18n="plans.freePrice">€0</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.freeDesc">ابدأ بدروس A1، وجرّب وحدات وكتباً مختارة من مستويات أعلى، والعب جولات تدريب يومية، واختبر تقييمَين (2) للكتابة وتقييمَين (2) للمحادثة بالذكاء الاصطناعي لكل حساب. قد تظهر إعلانات.</p>
+            <a href="https://app.lernfino.com" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.freeCta">ابدأ مجاناً</a>
+          </article>
+
+          <article class="lf-plan-card">
+            <div class="lf-plan-head">
+              <span aria-hidden="true">⭐</span>
+              <h3 data-i18n="plans.plusTitle">Plus</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstMonth">الشهر الأول</dt>
                 <dd data-offer-price="plus-monthly" dir="ltr"><s>9,98 €</s><strong>4,99 €</strong></dd>
               </div>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstYear" dir="auto">السنة الأولى</dt>
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstYear">السنة الأولى</dt>
                 <dd data-offer-price="plus-yearly" dir="ltr"><s>59,98 €</s><strong>29,99 €</strong></dd>
               </div>
             </dl>
-          </div>
-          <div class="conversion-price-plan">
-            <h3>Pro</h3>
-            <dl>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstMonth" dir="auto">الشهر الأول</dt>
+            <p class="lf-plan-desc" data-i18n="plans.plusDesc">وصول دون إعلانات إلى مسار A1–C1 الكامل وجميع الكتب المتدرجة والبودكاست والألعاب وسيناريوهات الحياة في ألمانيا والامتحانات التجريبية الأساسية. يشمل 5 تقييمات كتابة و2 محادثة بالذكاء الاصطناعي شهرياً.</p>
+            <a href="https://app.lernfino.com/paywall?plan=plus" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.plusCta">اختر Plus (خصم 50%)</a>
+          </article>
+
+          <article class="lf-plan-card lf-plan-card--pro">
+            <span class="lf-plan-badge" data-i18n="pricing.popularBadge" data-launch-offer>الأكثر شعبية · خصم 50%</span>
+            <div class="lf-plan-head">
+              <span aria-hidden="true">👑</span>
+              <h3 data-i18n="plans.proTitle">Pro</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstMonth">الشهر الأول</dt>
                 <dd data-offer-price="pro-monthly" dir="ltr"><s>19,98 €</s><strong>9,99 €</strong></dd>
               </div>
-              <div class="conversion-price-row">
-                <dt data-i18n="conversion.firstYear" dir="auto">السنة الأولى</dt>
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.firstYear">السنة الأولى</dt>
                 <dd data-offer-price="pro-yearly" dir="ltr"><s>119,98 €</s><strong>59,99 €</strong></dd>
               </div>
             </dl>
-          </div>
+            <p class="lf-plan-desc" data-i18n="plans.proDesc">كل مزايا Plus، بالإضافة إلى امتحانات Goethe C1 وtelc C1 Hochschule الكاملة، ومحاكاة المريض FSP، وشريك المحادثة المباشر بالذكاء الاصطناعي، و45 تقييم كتابة + 15 تقييم محادثة شهرياً.</p>
+            <a href="https://app.lernfino.com/paywall?plan=pro" class="btn btn-primary lf-plan-cta" data-i18n="pricing.proCta">اختر Pro (خصم 50%)</a>
+          </article>
+
+          <article class="lf-plan-card">
+            <span class="lf-plan-badge" style="background:#181e29" data-i18n="pricing.passBadge">دون تجديد</span>
+            <div class="lf-plan-head">
+              <span aria-hidden="true">🎫</span>
+              <h3 data-i18n="plans.passTitle">تذكرة الامتحان</h3>
+            </div>
+            <dl class="lf-plan-price-box">
+              <div class="lf-plan-price-row">
+                <dt data-i18n="conversion.oneTime">دفعة واحدة · 12 أسبوعاً</dt>
+                <dd data-offer-price="exam-pass" dir="ltr"><strong data-i18n="plans.passPrice">34,99 €</strong></dd>
+              </div>
+            </dl>
+            <p class="lf-plan-desc" data-i18n="plans.passDesc">12 أسبوعاً من وصول Pro دون إعلانات مع 120 تقييم كتابة و40 تقييم محادثة بالذكاء الاصطناعي إجمالاً. مصممة لموعد امتحانك القريب — دفعة واحدة دون تجديد.</p>
+            <a href="https://app.lernfino.com/paywall?plan=exam-pass" class="btn btn-secondary lf-plan-cta" data-i18n="pricing.passCta">احصل على تذكرة الامتحان</a>
+          </article>
         </div>
-      </div>
-    </section>
-    <!-- launch-pricing:end -->
 
-    <!-- INTERACTIVE DEMO SECTION -->
-    <section class="demo-section" id="demo">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="demo.eyebrow">معاينة تفاعلية للتطبيق</span>
-          <h2 data-i18n="demo.title">اطّلع الآن على طريقة عمل Lernfino</h2>
-          <p data-i18n="demo.subtitle">غيّر مستوى الإطار الأوروبي (A1–B2) في جملة القصة، والمس أي كلمة لعرض بطاقتها النحوية السياقية، أو استمع إلى التسجيل الصوتي بالألمانية.</p>
-        </div>
-
-        <div class="interactive-workbench">
-          <!-- Left: Reader Paper -->
-          <div class="demo-reader-card">
-            <div class="reader-topbar">
-              <div class="story-meta-row">
-                <img src="../01_Fino_Kitap_Okuyor_Sade.png" alt="Fino reading a book" class="fino-reader-badge" />
-                <div class="story-meta">
-                  <span class="story-tag" data-i18n="demo.storyTag">قصة وحلقة فيديو</span>
-                  <strong id="demoStoryTitle">Der kleine Garten</strong>
-                </div>
-              </div>
-
-              <!-- CEFR Level Switcher -->
-              <div class="cefr-pills" role="tablist" aria-label="CEFR Level">
-                <button type="button" class="cefr-btn active" data-level="A1">A1</button>
-                <button type="button" class="cefr-btn" data-level="A2">A2</button>
-                <button type="button" class="cefr-btn" data-level="B1">B1</button>
-                <button type="button" class="cefr-btn" data-level="B2">B2</button>
-              </div>
-            </div>
-
-            <!-- Reader Mode Bar -->
-            <div class="reader-modes-bar">
-              <span class="mode-chip active">
-                <span class="dot-green"></span>
-                <span data-i18n="demo.modeRead">قراءة متزامنة</span>
-              </span>
-              <span class="mode-chip" data-i18n="demo.modeListenFirst">🎧 وضع «استمع أولًا»</span>
-              <span class="mode-chip" data-i18n="demo.modeRoleplay">🎭 شخصية لتمثيل الدور</span>
-            </div>
-
-            <!-- Active Sentence Area -->
-            <div class="sentence-stage">
-              <div class="sentence-header">
-                <span class="level-indicator" id="demoLevelBadge">A1 · Beginner (Präsens)</span>
-                <button type="button" class="audio-play-btn" id="speakSentenceBtn">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                  <span data-i18n="demo.listenBtn">الاستماع إلى الجملة</span>
-                </button>
-              </div>
-
-              <p class="german-sentence" id="demoGermanSentence" lang="de">
-                <!-- Populated dynamically by app.js -->
-              </p>
-
-              <p class="sentence-translation" id="demoSentenceTranslation">
-                <!-- Populated dynamically by app.js -->
-              </p>
-
-              <div class="tap-instruction">
-                <span class="pulse-ring"></span>
-                <span data-i18n="demo.tapHint">نصيحة: كل كلمة في الجملة قابلة للّمس. المس أي كلمة لتظهر فورًا أداة التعريف والملاحظة النحوية والنطق الألماني.</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Live Contextual Dictionary Panel -->
-          <aside class="demo-dict-card" aria-live="polite">
-            <div class="dict-card-header">
-              <span data-i18n="demo.dictHeader">قاموس سياقي ونحو</span>
-              <button type="button" class="dict-audio-btn" id="speakWordBtn" title="Play word audio">
-                🔊 <span id="dictWordAudioLabel" data-i18n="demo.listenWord">استماع</span>
-              </button>
-            </div>
-
-            <div class="dict-card-body">
-              <div class="dict-article" id="dictArticle">Preposition</div>
-              <h3 class="dict-headword" id="dictHeadword" lang="de">Brief</h3>
-              <div class="dict-meaning" id="dictMeaning">letter</div>
-
-              <div class="dict-grammar-box">
-                <strong data-i18n="demo.grammarTitle">ملاحظة نحوية وسياقية:</strong>
-                <p id="dictGrammarNote">Two-way preposition. Answers 'Where?' and therefore takes the Dative case: 'hinter ihrem Haus'.</p>
-              </div>
-
-              <div class="dict-example-box">
-                <small data-i18n="demo.exampleTitle">جملة مثال</small>
-                <p class="dict-example-de" id="dictExampleDe" lang="de">Ich schreibe meiner Mutter einen langen Brief.</p>
-                <p class="dict-example-tr" id="dictExampleTr">The garden is behind the building.</p>
-              </div>
-
-              <button type="button" class="btn btn-srs full-w" id="saveWordBtn">
-                <span id="saveWordIcon">＋</span>
-                <span id="saveWordText" data-i18n="demo.saveBtn">إضافة إلى مفرداتي (SRS)</span>
-              </button>
-            </div>
-          </aside>
+        <div class="lf-pricing-foot">
+          <a href="../pricing/" class="btn btn-secondary" data-i18n="pricing.allDetails">قارن جميع الميزات والحصص والشروط ←</a>
+          <p class="lf-pricing-note" data-i18n="pricing.legalNote">تُطبق الأسعار القياسية عند تجديد الخطط الشهرية/السنوية، ويمكن الإلغاء في أي وقت. تذكرة الامتحان دفعة واحدة لمدة 12 أسبوعاً ولا تتجدد تلقائياً. تتم معالجة طلبات الويب عبر Paddle (Merchant of Record).</p>
         </div>
       </div>
     </section>
 
-    <!-- 4 CORE MODULES (BENTO GRID) -->
-    <section class="features-section" id="features">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="features.eyebrow">ما الذي في Lernfino؟</span>
-          <h2 data-i18n="features.title">منظومة متكاملة لتعلّم الألمانية</h2>
-          <p data-i18n="features.subtitle">قصص قراءة متدرجة، ودروس فيديو تفاعلية، وقاموس سياقي، وتدريب بصيغة امتحانات Goethe/ÖSD في تطبيق واحد.</p>
-        </div>
-
-        <div class="bento-grid">
-          <!-- Feature 1: Stories -->
-          <article class="bento-card bento-large">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-amber" data-i18n="f1.badge">مكتبة متدرجة A1 · A2 · B1 · B2</span>
-              <img src="../06_Fino_Kitap_Okuyor_Alternatif.png" alt="Fino reading" class="bento-mini-fino" />
-            </div>
-            <h3 data-i18n="f1.title">قصص وكتب صوتية حسب المستوى</h3>
-            <p data-i18n="f1.desc">اتبعوا مسارًا تعليميًا منظّمًا من <bdi dir="ltr">A1</bdi> إلى <bdi dir="ltr">B2</bdi> مع قصص ومقالات تُقرأ بالألمانية.</p>
-            <ul class="feature-list">
-              <li data-i18n="f1.b1">تظليل صوتي متزامن كلمةً بكلمة مع التحكم في سرعة التشغيل</li>
-              <li data-i18n="f1.b2">وضع <strong>«استمع أولًا»</strong> لتدريب الأذن قبل إظهار النص</li>
-              <li data-i18n="f1.b3">وضع <strong>«شخصية لتمثيل الدور»</strong> للتناوب على الكلام في حوارات القصص</li>
-              <li data-i18n="f1.b4">ترجمات للجمل واختبارات قصيرة لفهم المقروء في نهاية كل فصل</li>
-              <li data-i18n="f1.b5"><strong>البدء من الصفر:</strong> مسار تعلّم خطوة بخطوة من A1 إلى B2 بدروس قصيرة</li>
-            </ul>
-          </article>
-
-          <!-- Feature 2: Interactive Videos -->
-          <article class="bento-card">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-gold" data-i18n="f2.badge">دروس فيديو وShorts</span>
-              <img src="../08_Fino_Klaper_Video.png" alt="Fino with clapperboard" class="bento-mini-fino fino-scale-up" />
-            </div>
-            <h3 data-i18n="f2.title">فيديو تفاعلي وShorts</h3>
-            <p data-i18n="f2.desc">شاهدوا الحلقة التفاعلية <em><bdi dir="ltr">Brief im falschen Kasten</bdi></em> (تيم وليا، A2) ومقاطع Shorts العمودية، أو انتقلوا إلى وضع <strong>«الدراسة كدرس»</strong> مع نقاط تحقق مشهدًا بمشهد.</p>
-            <ul class="feature-list">
-              <li data-i18n="f2.b1">أسئلة فهم تفاعلية تتوقف تلقائيًا عند نهاية المشاهد</li>
-              <li data-i18n="f2.b2">المس أي كلمة في نص الفيديو لفتح بطاقتها في القاموس</li>
-              <li data-i18n="f2.b3">دروس <strong>Shorts</strong> عمودية مع اختبارات قصيرة سريعة</li>
-              <li data-i18n="f2.b4"><strong>الحياة في ألمانيا:</strong> مواقف يومية مع حوارات وتمارين وتمثيل أدوار</li>
-            </ul>
-          </article>
-
-          <!-- Feature 3: Smart Dictionary & SRS -->
-          <article class="bento-card">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-crimson" data-i18n="f3.badge">قاموس ذكي وSRS</span>
-              <img src="../03_Fino_Basparmak_Gosteriyor.png" alt="Fino thumbs up" class="bento-mini-fino" />
-            </div>
-            <h3 data-i18n="f3.title">دفتر مفردات سياقي</h3>
-            <p data-i18n="f3.desc">أدوات تعريف الأسماء (<em><bdi dir="ltr">der/die/das</bdi></em>) والجموع وتصريفات الأفعال في متناول اليد. تحتفظ كل كلمة محفوظة بجمل القصص والفيديو التي صادفتها فيها.</p>
-
-            <div class="bento-stat-callout">
-              <div class="bento-stat-tag">
-                <span class="pulse-mini-dot"></span>
-                <span data-i18n="f3.statPill">قاموس صوتي</span>
-              </div>
-              <p data-i18n="f3.statHighlight">يضم أرشيف مفردات Lernfino تسجيلات صوتية للكلمات وأدلة أدوات التعريف والجموع وأمثلة حقيقية من القصص من A1 إلى B2.</p>
-            </div>
-
-            <ul class="feature-list">
-              <li data-i18n="f3.b1">خوارزمية التكرار المتباعد (SRS) لمراجعة يومية منظّمة</li>
-              <li data-i18n="f3.b2">عرض سياقات القصص المحفوظة مباشرةً على بطاقة المراجعة</li>
-              <li data-i18n="f3.b3">ملاحظات نحوية واضحة ومناسبة للمتعلّمين</li>
-              <li data-i18n="f3.b4"><strong>مدرّبات النحو:</strong> أدوات التعريف، والحالات وحروف الجر، وبناء الجمل، والأفعال</li>
-              <li data-i18n="f3.b5"><strong>واجهة بـ 15 لغة:</strong> استخدام التطبيق بلغتك الخاصة</li>
-            </ul>
-          </article>
-
-          <!-- Feature 4: Goethe & ÖSD Format Practice -->
-          <article class="bento-card bento-large">
-            <div class="bento-card-top">
-              <span class="bento-badge badge-navy" data-i18n="f4.badge">تدريب بصيغة GOETHE وÖSD</span>
-              <img src="../05_Fino_Lernfino_Kitabiyla.png" alt="Fino holding exam book" class="bento-mini-fino fino-scale-up" />
-            </div>
-            <h3 data-i18n="f4.title">تدريب بصيغة امتحانات Goethe/ÖSD</h3>
-            <p data-i18n="f4.desc">اختبارات تجريبية موقوتة في <bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Lesen</bdi> بصيغة Goethe/ÖSD من A1 إلى B2، ومجموعات تمارين، ومهام كتابة، ومجموعات تحدّث، مع ملاحظات اختيارية من الذكاء الاصطناعي (تُشترط موافقة صريحة من البالغين بعمر 18 عامًا فأكثر).</p>
-            <ul class="feature-list">
-              <li data-i18n="f4.b1"><strong>اختبارات <bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Lesen</bdi> التجريبية:</strong> اختبارات موقوتة في <bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Lesen</bdi> من A1 إلى B2 مع تنقّل بين الخطوات وقفزات إلى موضع الإجابة في التسجيل الصوتي</li>
-              <li data-i18n="f4.b2"><strong>مهام <bdi dir="ltr">Schreiben</bdi> و<bdi dir="ltr">Sprechen</bdi>:</strong> مهام كتابة <bdi dir="ltr">Schreiben</bdi> ومجموعات تحدّث <bdi dir="ltr">Sprechen</bdi> مع نصوص نموذجية وتقييم اختياري بالذكاء الاصطناعي لمن بلغ 18 عامًا فأكثر (بموافقة صريحة وضمن حدود الخطة)</li>
-              <li data-i18n="f4.b3"><strong>مجموعات تمارين الامتحان:</strong> مجموعات من A1 إلى B2 تغطي <bdi dir="ltr">Grammatik</bdi> و<bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Lesen</bdi> و<bdi dir="ltr">Wortschatz</bdi></li>
-              <li data-i18n="f4.b4"><strong>وضع الامتحان ووضع الدراسة:</strong> تدرّب بمؤقتات الصيغة أو ادرس بحرية وفق إعداداتك</li>
-              <li data-i18n="f4.b5"><strong>8 اختبارات تجريبية كاملة ومجموعات بصيغة telc:</strong> ثمانية اختبارات تجريبية كاملة بصيغة Goethe/ÖSD إضافةً إلى مجموعات تمارين مستقلة بصيغة telc</li>
-            </ul>
-            <small class="exam-disclaimer" data-i18n="f4.disclaimer">* ليست مادة امتحان رسمية من Goethe-Institut أو ÖSD أو telc gGmbH. تدريب مستقل بصيغة الامتحان؛ ولا يعني ضمان أي نتيجة في الامتحان.</small>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- LIVE IN THE APP SECTION (Lernfino-only, non-comparative) -->
-    <section class="compare-section" id="compare">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="compare.eyebrow">متاح اليوم في التطبيق</span>
-          <h2 data-i18n="compare.title">ما يقدّمه Lernfino اليوم</h2>
-          <p data-i18n="compare.subtitle">اكتشف الميزات المتاحة في Lernfino.</p>
-        </div>
-
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📖</span>
-              <h3 data-i18n="compare.c1Title">قصص حسب المستوى (A1–C1)</h3>
-            </div>
-            <p data-i18n="compare.c1Desc">نسخ من القصص من A1 إلى B2 مع تظليل متزامن كلمةً بكلمة، وترجمات للجمل، واختبارات قصيرة لفهم المقروء.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎙️</span>
-              <h3 data-i18n="compare.c2Title">كل جملة وكل كلمة بالصوت</h3>
-            </div>
-            <p data-i18n="compare.c2Desc">تسجيلات صوتية للكلمات، وسرد صوتي للقصص، ومقاطع استماع مع سرعة تشغيل قابلة للضبط ووضع «استمع أولًا».</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🔍</span>
-              <h3 data-i18n="compare.c3Title">قاموس سياقي وSRS</h3>
-            </div>
-            <p data-i18n="compare.c3Desc">المس أي كلمة في القصص أو في نصوص الفيديو لتعرض أداة التعريف (<bdi dir="ltr">der/die/das</bdi>) والجمع والملاحظات النحوية، وراجع الكلمات المحفوظة بالتكرار المتباعد.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎬</span>
-              <h3 data-i18n="compare.c4Title">فيديو تفاعلي ووحدات المسار</h3>
-            </div>
-            <p data-i18n="compare.c4Desc">وحدات منظّمة من A1 إلى B2، وفيديو تفاعلي بنقاط تحقق عند كل مشهد، ودروس Shorts، إضافةً إلى أدوات لأدوات التعريف والأعداد والأخطاء.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎓</span>
-              <h3 data-i18n="compare.c5Title">تدريب بصيغة Goethe وÖSD</h3>
-            </div>
-            <p data-i18n="compare.c5Desc">اختبارات تجريبية موقوتة في <bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Lesen</bdi>، ومجموعات تمارين، ومهام <bdi dir="ltr">Schreiben</bdi>، ومجموعات <bdi dir="ltr">Sprechen</bdi>. صيغة تدريب مستقلة؛ وليست مادة رسمية من Goethe-Institut أو ÖSD.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">⚡</span>
-              <h3 data-i18n="compare.c6Title">ابدأ مجانًا · خطط مدفوعة عبر المتاجر</h3>
-            </div>
-            <p data-i18n="compare.c6Desc">ابدأ مجانًا مع قصص A1 وفصول تجريبية من A2–B2؛ وللخطة المجانية حدود استخدام يومية تُرفع عند الاشتراك.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- V2: AND MORE -->
-    <section class="compare-section" id="more">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="more.eyebrow">المزيد من أدوات الدراسة</span>
-          <h2 data-i18n="more.title">ادرس بالوتيرة التي تناسبك</h2>
-          <p data-i18n="more.subtitle">مواقف يومية، وتمارين قواعد، وحزم للعمل دون إنترنت، ومتابعة للتقدّم.</p>
-        </div>
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">✍️</span>
-              <h3 data-i18n="more.m1Title">مدرّبو القواعد</h3>
-            </div>
-            <p data-i18n="more.m1Desc">الحالات الإعرابية وحروف الجر (Kasus)، وتكوين الجمل بترتيب الكلمات بما في ذلك وضع السرعة المحدّد بالوقت، والأفعال المقترنة بحروف الجر. وتُحفظ الإجابات الخاطئة في دفتر الأخطاء.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📚</span>
-              <h3 data-i18n="more.m2Title">قارئ الكتب والبودكاست ووضع الاستماع أثناء التنقل</h3>
-            </div>
-            <p data-i18n="more.m2Desc">اقرأ بسلاسة عبر قارئ الكتب واضغط على أي كلمة لفتح القاموس. استمع إلى البودكاست أو استخدم وضع الاستماع أثناء التنقل بالسماعات لمواصلة الاستماع في الخلفية عند قفل الشاشة.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🏠</span>
-              <h3 data-i18n="more.m3Title">الحياة في ألمانيا</h3>
-            </div>
-            <p data-i18n="more.m3Desc">تدرّب على الحوارات والتمارين ولعب الأدوار لمواقف الحياة اليومية. يبدأ الوصول المجاني من مستوى A1، وتشمل خطط Plus وPro وExam Pass جميع سيناريوهات الحياة في ألمانيا.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🤖</span>
-              <h3 data-i18n="more.m4Title">تقييم اختياري بالذكاء الاصطناعي</h3>
-            </div>
-            <p data-i18n="more.m4Desc">يعمل التقييم التلقائي المجاني على الجهاز بشكل منفصل. يحمل التقييم الاختياري للكتابة والتحدث وسم <strong>الذكاء الاصطناعي</strong>. وهو متاح لمن هم بعمر 18 عامًا فأكثر، ويتطلب حساب Lernfino وموافقة صريحة، ويخضع لحدود الخطة. ولا تُرسل الإجابات إلا بعد التأكيد.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">📴</span>
-              <h3 data-i18n="more.m5Title">حزم دون إنترنت</h3>
-            </div>
-            <p data-i18n="more.m5Desc">نزّل الحزم للمستويات المختارة وواصل التدريب دون اتصال بالإنترنت.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🔥</span>
-              <h3 data-i18n="more.m6Title">الأهداف والسلاسل والتقدّم</h3>
-            </div>
-            <p data-i18n="more.m6Desc">حدّد أهدافك اليومية، وحافظ على سلسلتك، وتابع تقدّمك بلمحة سريعة.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- V2: PLANS -->
-    <section class="compare-section" id="plans">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="plans.eyebrow">الخطط المجانية والمدفوعة</span>
-          <h2 data-i18n="plans.title">ابدأ مجانًا، ورقِّ خطتك عندما تريد المزيد</h2>
-          <p data-i18n="plans.subtitle">تحصل اشتراكات Plus وPro المؤهلة على خصم 50% لأول فترة فوترة. راجع صفحة الأسعار لمعرفة الدفعة الأولى وشروط التجديد والإلغاء.</p>
-        </div>
-        <div class="live-features-grid">
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🌱</span>
-              <h3 data-i18n="plans.freeTitle">مجاني</h3>
-            </div>
-            <p data-i18n="plans.freeDesc">ابدأ بمستوى A1 وجرّب وحدات وفصولًا مختارة من المستويات الأعلى. تُطبّق حدود تدريب يومية. يشمل تقييمَي كتابة وتقييمَي تحدث بالذكاء الاصطناعي لكل حساب. قد تظهر إعلانات.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">⭐</span>
-              <h3 data-i18n="plans.plusTitle">Plus</h3>
-            </div>
-            <p><strong data-i18n="plans.plusPrice" dir="rtl">9.98 € شهريًا · 59.98 € سنويًا</strong></p>
-            <p data-i18n="plans.plusDesc">ادرس دون إعلانات مع مسار A1–C1 الكامل، والكتب، وسيناريوهات الحياة في ألمانيا، والامتحانات التجريبية الأساسية. يشمل 5 تقييمات كتابة وتقييمَي تحدث بالذكاء الاصطناعي شهريًا.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🚀</span>
-              <h3 data-i18n="plans.proTitle">Pro</h3>
-            </div>
-            <p><strong data-i18n="plans.proPrice" dir="rtl">19.98 € شهريًا · 119.98 € سنويًا</strong></p>
-            <p data-i18n="plans.proDesc">تدرّب على الامتحانات الكاملة Goethe C1 وtelc C1 Hochschule ومحاكاة المريض لامتحان FSP وشريك التحدث المباشر بالذكاء الاصطناعي. يشمل 45 تقييم كتابة و15 تقييم تحدث بالذكاء الاصطناعي شهريًا.</p>
-          </article>
-
-          <article class="live-feature-card">
-            <div class="live-feature-head">
-              <span class="live-feature-icon">🎓</span>
-              <h3 data-i18n="plans.passTitle">Exam Pass</h3>
-            </div>
-            <p><strong data-i18n="plans.passPrice" dir="rtl">34.99 € لمرة واحدة</strong></p>
-            <p data-i18n="plans.passDesc">احصل على 12 أسبوعًا من وصول Pro دون إعلانات مع إجمالي 120 تقييم كتابة و40 تقييم تحدث بالذكاء الاصطناعي. لا يتجدد هذا الاشتراك تلقائيًا.</p>
-          </article>
-        </div>
-        <p style="text-align:center;margin-top:28px"><a href="../pricing/" class="btn btn-primary btn-lg" data-i18n="plans.cta">عرض الأسعار</a></p>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS / FINO ROUTINE -->
+    <!-- HOW IT WORKS / 10-MINUTE DAILY ROUTINE -->
     <section class="how-section" id="how">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow-tag" data-i18n="how.eyebrow">مسار التعلّم اليومي</span>
-          <h2 data-i18n="how.title">روتين يومي هادئ مع فينو</h2>
+          <span class="eyebrow-tag" data-i18n="how.eyebrow">الروتين اليومي</span>
+          <h2 data-i18n="how.title">10 دقائق يومياً مع Fino</h2>
         </div>
 
         <div class="steps-grid">
@@ -601,26 +444,26 @@
               <div class="step-num">01</div>
               <img src="../11_Fino_Kulaklikla_Dinliyor.png" alt="Fino listening" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s1Title">اختيار المستوى والقراءة والاستماع</h3>
-            <p data-i18n="how.s1Desc">متابعة الوحدة أو القصة من لوحة «اليوم». تابعوا الصوت الألماني الواضح كلمةً بكلمة، والمسوا الكلمات غير المألوفة بسهولة.</p>
+            <h3 data-i18n="how.s1Title">أكمل من حيث توقفت تماماً</h3>
+            <p data-i18n="how.s1Desc">افتح شاشة اليوم واضغط مرة واحدة لمتابعة درسك في A1–C1 أو قصتك المتدرجة أو البودكاست بصوت ألماني واضح.</p>
           </div>
 
           <div class="step-card">
             <div class="step-top-row">
               <div class="step-num">02</div>
-              <img src="../10_Fino_Mikrofon_Konusuyor.png" alt="Fino with studio microphone" class="step-fino-img" />
+              <img src="../10_Fino_Mikrofon_Konusuyor.png" alt="Fino speaking" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s2Title">مشاهدة الحلقات ومراجعة SRS</h3>
-            <p data-i18n="how.s2Desc">الإجابة عن أسئلة التحقق في دروس الفيديو وتثبيت الكلمات المحفوظة ببطاقات فينو اليومية للتكرار المتباعد.</p>
+            <h3 data-i18n="how.s2Title">تحدث، العب وثبّت المفردات</h3>
+            <p data-i18n="how.s2Desc">تدرّب على موقف واقعي، العب جولة مدتها دقيقتان (2) من مطر الأدوات أو Wordle، وراجع كلماتك المحفوظة بنظام SRS.</p>
           </div>
 
           <div class="step-card">
             <div class="step-top-row">
               <div class="step-num">03</div>
-              <img src="../09_Fino_Dusunuyor_Soru.png" alt="Fino solving exam question" class="step-fino-img" />
+              <img src="../09_Fino_Dusunuyor_Soru.png" alt="Fino solving exam" class="step-fino-img" />
             </div>
-            <h3 data-i18n="how.s3Title">التدريب بصيغة الامتحان</h3>
-            <p data-i18n="how.s3Desc">العمل على الاختبارات التجريبية في <bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Lesen</bdi> ومجموعات التمارين من A1 إلى B2 بصيغة Goethe/ÖSD (تدريب مستقل، وليس مادة امتحان رسمية).</p>
+            <h3 data-i18n="how.s3Title">اختبر نفسك واجتز امتحانك</h3>
+            <p data-i18n="how.s3Desc">خض امتحاناً تجريبياً موقوتاً متى كنت مستعداً، واحصل على ملاحظات فورية بالذكاء الاصطناعي للكتابة والمحادثة، وتابع جاهزيتك.</p>
           </div>
         </div>
       </div>
@@ -635,22 +478,22 @@
               <span class="yt-dot-live"></span>
               <span class="yt-brand-text" data-i18n="yt.brand">LERNFINO على YOUTUBE · @LernfinoDeutsch</span>
             </div>
-            <h2 data-i18n="yt.title">تعلّموا الألمانية على قناتنا في YouTube</h2>
-            <p data-i18n="yt.subtitle">شاهدوا واستمعوا إلى فيديوهات تدريب مستقلة بصيغة Goethe/ÖSD، وقصص متحركة، ودروس عملية قصيرة.</p>
+            <h2 data-i18n="yt.title">شاهد واستمع عبر قناتنا على YouTube</h2>
+            <p data-i18n="yt.subtitle">عزّز مستواك في الألمانية بفيديوهات مستقلة بصيغة Goethe/ÖSD وقصص متحركة ومقاطع Shorts يومية.</p>
 
             <ul class="yt-pillars-list">
               <li>
                 <span class="pillar-icon">🎓</span>
                 <div>
-                  <strong data-i18n="yt.p1Title">تدريب بصيغة Goethe وÖSD:</strong>
-                  <span data-i18n="yt.p1Desc">تدريب بالفيديو موقوت بصيغة امتحانَي <bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Sprechen</bdi> من A1 إلى B2 مع عدّ تنازلي وشروح بعلامات زمنية توضّح موضع الإجابة.</span>
+                  <strong data-i18n="yt.p1Title">فيديوهات استماع ومحادثة بصيغة الامتحان:</strong>
+                  <span data-i18n="yt.p1Desc">تدريب موقوت على Hören وSprechen مع عد تنازلي وشروحات مرتبطة بالتوقيت.</span>
                 </div>
               </li>
               <li>
                 <span class="pillar-icon">📖</span>
                 <div>
                   <strong data-i18n="yt.p2Title">قصص ألمانية متحركة:</strong>
-                  <span data-i18n="yt.p2Desc">مشاهد يومية مع تيم وليا وشخصيات أخرى، بسرد ألماني واضح وترجمات بعدة لغات:</span>
+                  <span data-i18n="yt.p2Desc">حوارات يومية مع Tim &amp; Lea بصوت ألماني واضح وترجمات متعددة اللغات:</span>
                   <div class="yt-lang-pills" aria-label="YouTube subtitle languages">
                     <span class="lang-tag">Deutsch</span>
                     <span class="lang-tag">English</span>
@@ -671,8 +514,8 @@
               <li>
                 <span class="pillar-icon">⚡</span>
                 <div>
-                  <strong data-i18n="yt.p3Title">Shorts ونصائح يومية:</strong>
-                  <span data-i18n="yt.p3Desc">مقاطع قصيرة عن أدوات التعريف (<bdi dir="ltr">der/die/das</bdi>) وأخطاء الامتحانات الشائعة وعبارات الحياة اليومية.</span>
+                  <strong data-i18n="yt.p3Title">مقاطع Shorts ونصائح يومية:</strong>
+                  <span data-i18n="yt.p3Desc">مقاطع سريعة حول حيل der/die/das وفخاخ الامتحانات الشائعة وعبارات الحياة اليومية.</span>
                 </div>
               </li>
             </ul>
@@ -680,12 +523,12 @@
             <div class="yt-cta-row">
               <a href="https://www.youtube.com/@LernfinoDeutsch" target="_blank" rel="noopener noreferrer" class="btn btn-youtube">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                <span data-i18n="yt.btn">زيارة قناتنا في YouTube</span>
+                <span data-i18n="yt.btn">زيارة قناتنا على YouTube</span>
                 <span>➔</span>
               </a>
-              <span class="yt-cta-note" data-i18n="yt.ctaNote">ترجمات بعدة لغات · تدريب مستقل</span>
+              <span class="yt-cta-note" data-i18n="yt.ctaNote">ترجمات متعددة اللغات · تدريب مستقل</span>
             </div>
-            <small class="yt-disclaimer" data-i18n="yt.disclaimer">* تدريب مستقل بصيغة الامتحان؛ وليس مادة رسمية ولا ينتمي إلى Goethe-Institut أو ÖSD أو telc gGmbH ولا يحظى بتأييدها.</small>
+            <small class="yt-disclaimer" data-i18n="yt.disclaimer">* مادة تدريبية مستقلة بصيغة الامتحان؛ وليست مادة رسمية ولا ترتبط بـ Goethe-Institut أو ÖSD أو telc gGmbH.</small>
           </div>
 
           <div class="yt-simple-right">
@@ -695,80 +538,43 @@
       </div>
     </section>
 
-    <!-- LAUNCH OFFER -->
-    <section class="launch-section" id="launch">
+    <!-- WARM CLOSING CTA -->
+    <section class="lf-final-cta" aria-labelledby="final-cta-title">
       <div class="container">
-        <div class="launch-box">
-          <div class="launch-left">
-            <div class="launch-mascot-row">
-              <img src="../07_Fino_Kitapla_Selam_Veriyor.png" alt="Fino waving" class="launch-mini-mascot" />
-              <span class="eyebrow-tag" data-i18n="launch.eyebrow">متاح الآن</span>
+        <div class="lf-final-box">
+          <img src="../07_Fino_Kitapla_Selam_Veriyor.png" alt="Fino waving with a book" class="lf-final-mascot" />
+          <div class="lf-final-copy">
+            <span class="eyebrow-tag" data-i18n="final.eyebrow">ابدأ خلال دقيقتين (2)</span>
+            <h2 id="final-cta-title" data-i18n="final.title">هل أنت مستعد لإتقان الألمانية مع Fino؟</h2>
+            <p data-i18n="final.desc">جرّب درسك الأول مجاناً على الويب الآن — أو نزّل Lernfino على iOS وAndroid. حساب واحد يتزامن في كل مكان.</p>
+            <div class="lf-final-actions">
+              <a class="lf-cta-web" href="https://app.lernfino.com">
+                <span><strong data-i18n="conversion.web">ابدأ مجاناً على الويب</strong><small data-i18n="conversion.webNote">الدرس الأول · دون تثبيت</small></span>
+                <span class="conversion-arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="lf-store-btn" href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="22" fill="currentColor"><path d="M17.05 12.54c-.03-3.23 2.64-4.8 2.76-4.88-1.51-2.2-3.85-2.5-4.68-2.52-1.97-.21-3.88 1.18-4.88 1.18-1.02 0-2.57-1.16-4.23-1.12-2.14.03-4.14 1.27-5.24 3.19-2.27 3.93-.58 9.72 1.6 12.9 1.09 1.56 2.36 3.29 4.03 3.23 1.63-.07 2.24-1.04 4.21-1.04 1.95 0 2.52 1.04 4.23 1 1.75-.03 2.85-1.56 3.9-3.13 1.26-1.79 1.77-3.55 1.79-3.64-.04-.01-3.46-1.32-3.49-5.17zM13.85 3.06c.88-1.1 1.48-2.6 1.31-4.11-1.27.06-2.86.88-3.78 1.96-.81.95-1.54 2.5-1.35 3.96 1.43.11 2.9-.72 3.82-1.81z" transform="translate(2 1) scale(.88)"/></svg>
+                <span dir="ltr"><small data-i18n="conversion.appleBadge">نزّله من</small><strong>App Store</strong></span>
+              </a>
+              <a class="lf-store-btn" href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 512 512" width="20" height="22"><path fill="#00d6ff" d="M28 8C19 14 14 26 14 42v428c0 16 5 28 14 34l248-248z"/><path fill="#00f076" d="M28 8c10-6 24-6 39 3l290 165-81 80z"/><path fill="#ffce00" d="m357 176 105 60c19 11 19 29 0 40l-105 60-81-80z"/><path fill="#ff3a44" d="m28 504 248-248 81 80L67 501c-15 9-29 9-39 3z"/></svg>
+                <span dir="ltr"><small data-i18n="conversion.playBadge">احصل عليه من</small><strong>Google Play</strong></span>
+              </a>
             </div>
-            <h2 data-i18n="launch.title">Lernfino متاح الآن</h2>
-            <p data-i18n="launch.desc">ابدأ تعلّم الألمانية مجانًا على الويب أو نزّل Lernfino من Google Play.</p>
-
-            <!-- Verified Live App Summary -->
-            <div class="launch-highlights-grid">
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">📚</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card1Tag">A1 · A2 · B1 · B2</span>
-                </div>
-                <h4 data-i18n="launch.card1Title">قصص وقراءة حسب المستوى</h4>
-                <p data-i18n="launch.card1Desc">قصص من A1 إلى B2 بنطق ألماني واضح.</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">🎬</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card2Tag">ممارسة تفاعلية</span>
-                </div>
-                <h4 data-i18n="launch.card2Title">حلقة فيديو وShorts</h4>
-                <p data-i18n="launch.card2Desc">حلقة فيديو تفاعلية بنقاط تحقق عند كل مشهد واختبارات قصيرة في Shorts.</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">📝</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card3Tag">صيغة الامتحان · A1–C1</span>
-                </div>
-                <h4 data-i18n="launch.card3Title">تدريب بصيغة Goethe وÖSD</h4>
-                <p data-i18n="launch.card3Desc">اختبارات تجريبية في <bdi dir="ltr">Hören</bdi> و<bdi dir="ltr">Lesen</bdi>، ومجموعات تمارين من A1 إلى B2، ومهام كتابة وتحدّث (مستقلة).</p>
-              </div>
-
-              <div class="launch-hl-card">
-                <div class="launch-hl-header">
-                  <span class="launch-hl-icon">🧠</span>
-                  <span class="launch-hl-tag" data-i18n="launch.card4Tag">قاموس صوتي · A1–C1</span>
-                </div>
-                <h4 data-i18n="launch.card4Title">قاموس سياقي وSRS</h4>
-                <p data-i18n="launch.card4Desc">تسجيلات صوتية للكلمات ودليل أدوات التعريف وSRS.</p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="launch-download">
-            <div class="launch-actions">
-              <a href="https://app.lernfino.com" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">ابدأ مجانًا على الويب</a>
-              <a href="https://play.google.com/store/apps/details?id=com.respecode.lernfino" target="_blank" rel="noopener" class="btn btn-secondary btn-lg" data-i18n="store.play">نزّل من Google Play</a>
-              <a href="https://apps.apple.com/app/id6832246679" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">App Store</a>
-            </div>
-            <a href="../pricing/" class="launch-pricing-link" data-i18n="plans.cta">عرض الأسعار</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- CLEAN FOOTER (No Study Tools links) -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino" class="footer-logo" />
         <div>
           <strong>lernfino.com</strong>
-          <p data-i18n="footer.tagline">الألمانية من A1 إلى C1 والتحضير للامتحانات. متاح على الويب وGoogle Play.</p>
+          <p data-i18n="footer.tagline">تعلم الألمانية A1–C1 والتحضير للامتحانات في تطبيق واحد. الويب وApp Store وGoogle Play.</p>
         </div>
       </div>
 
@@ -791,14 +597,6 @@
             <span>TikTok</span>
           </a>
         </div>
-        <div class="footer-tools">
-          <span class="footer-tools-label" data-i18n="footer.toolsLabel">أدوات الدراسة:</span>
-          <a href="../exam-calculator/" class="footer-nav-link" data-i18n="footer.toolCalc">حاسبة درجات Goethe/ÖSD</a>
-          <span>·</span>
-          <a href="../word-counter/" class="footer-nav-link" data-i18n="footer.toolCounter">عدّاد كلمات <bdi dir="ltr">Schreiben</bdi></a>
-          <span>·</span>
-          <a href="../level-test/" class="footer-nav-link" data-i18n="footer.toolLevel">اختبار تحديد المستوى A1–B2</a>
-        </div>
         <div class="footer-links">
           <a href="../privacy/" class="footer-nav-link" data-i18n="footer.privacy">سياسة الخصوصية</a>
           <span>·</span>
@@ -808,13 +606,13 @@
           <span>·</span>
           <a href="../delete-account/" class="footer-nav-link" data-i18n="footer.deleteAccount">حذف الحساب</a>
           <span>·</span>
-          <a href="../imprint/" class="footer-nav-link" data-i18n="footer.imprint">الإشعار القانوني</a>
+          <a href="../imprint/" class="footer-nav-link" data-i18n="footer.imprint">إشعار قانوني</a>
           <span>·</span>
           <a href="../pricing/" class="footer-nav-link" data-i18n="footer.pricing">الأسعار</a>
           <span>·</span>
-          <a href="../refund/" class="footer-nav-link" data-i18n="footer.refund">سياسة استرداد الأموال</a>
+          <a href="../refund/" class="footer-nav-link" data-i18n="footer.refund">سياسة الاسترداد</a>
           <span>·</span>
-          <a href="mailto:support@lernfino.com" class="footer-nav-link" data-i18n="footer.contact">التواصل: support@lernfino.com</a>
+          <a href="mailto:support@lernfino.com" class="footer-nav-link" data-i18n="footer.contact">تواصل مع الدعم</a>
         </div>
         <div class="footer-langs">
           <button type="button" class="text-link" data-lang-switch="tr">Türkçe</button>
@@ -823,12 +621,12 @@
           <span>·</span>
           <button type="button" class="text-link" data-lang-switch="de">Deutsch</button>
         </div>
-        <p class="footer-disclaimer" data-i18n="footer.disclaimer">Goethe-Zertifikat وÖSD وtelc علامات تجارية تعود إلى أصحابها. Lernfino منصة تعلّم مستقلة وليست مادة رسمية من Goethe-Institut أو ÖSD أو telc gGmbH.</p>
+        <p class="footer-disclaimer" data-i18n="footer.disclaimer">تُعد Goethe-Zertifikat وÖSD وtelc علامات تجارية مملوكة لأصحابها المعنيين. Lernfino منصة تعليمية مستقلة وليست مادة رسمية صادرة عن Goethe-Institut أو ÖSD أو telc gGmbH.</p>
         <small>© 2026 Lernfino · Respecode. <span data-i18n="footer.rights">جميع الحقوق محفوظة.</span></small>
       </div>
     </div>
   </footer>
 
-  <script src="../app.js?v=20261225-v109"></script>
+  <script src="../app.js?v=20261225-v2"></script>
 </body>
 </html>
