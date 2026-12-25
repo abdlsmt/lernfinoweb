@@ -1,6 +1,7 @@
 /* ==========================================================================
-   Lernfino Seasonal Theme Engine — Rich New Year / Winter 2027
-   Snowfall + Snowy Twinkling Pine Trees + Card Snow Caps + Garland + Fino Hat
+   Lernfino Seasonal Theme Engine — Realistic Winter & New Year 2027
+   Multi-Depth Snowfall + Realistic Layered Fir Trees + 3D Fallen Snow Drifts
+   & Icicles on Cards/Buttons + Garland + Fino Frosted Cap
    1-line instant removal: set enabled: false below.
    ========================================================================== */
 window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T00:00:00Z' };
@@ -150,54 +151,233 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
     }
   }
 
-  /* ---------- Snowy Twinkling Pine Trees (SVG) ---------- */
-  function buildPineTreeSvg(seed) {
-    var g1 = 'lfPineDark' + seed;
-    var g2 = 'lfPineMid' + seed;
-    var snow = 'lfPineSnow' + seed;
+  /* ---------- Realistic Multi-Layered Snowy Nordmann Fir Tree ---------- */
+  function buildBoughPaths(cx, yTop, halfW, height, tufts, seedNum) {
+    /* Generates an organic drooping spruce bough with serrated needle tips */
+    var leftX = cx - halfW;
+    var rightX = cx + halfW;
+    var yBase = yTop + height;
+    var d = 'M ' + cx.toFixed(1) + ' ' + yTop.toFixed(1);
+    /* Right slope down with subtle branch flares */
+    d += ' C ' + (cx + halfW * 0.32).toFixed(1) + ' ' + (yTop + height * 0.28).toFixed(1) + ', ' +
+         (cx + halfW * 0.72).toFixed(1) + ' ' + (yTop + height * 0.64).toFixed(1) + ', ' +
+         rightX.toFixed(1) + ' ' + (yBase - 2).toFixed(1);
+    /* Serrated drooping needle clumps right -> left */
+    var step = (halfW * 2) / tufts;
+    for (var i = 0; i < tufts; i++) {
+      var x0 = rightX - i * step;
+      var xMid = x0 - step * 0.48;
+      var x1 = x0 - step;
+      var centerBoost = Math.sin(((i + 0.5) / tufts) * Math.PI) * 9.5;
+      var wobble = ((i * 7 + seedNum * 3) % 5 - 2) * 1.1;
+      var dipY = yBase + centerBoost + 5.5 + wobble;
+      var notchY = yBase + centerBoost * 0.55 - 2.8;
+      d += ' Q ' + (x0 - step * 0.22).toFixed(1) + ' ' + (dipY + 1.2).toFixed(1) + ', ' + xMid.toFixed(1) + ' ' + dipY.toFixed(1);
+      d += ' Q ' + (x0 - step * 0.78).toFixed(1) + ' ' + (notchY + 2).toFixed(1) + ', ' + x1.toFixed(1) + ' ' + notchY.toFixed(1);
+    }
+    /* Left slope back to apex */
+    d += ' C ' + (cx - halfW * 0.72).toFixed(1) + ' ' + (yTop + height * 0.64).toFixed(1) + ', ' +
+         (cx - halfW * 0.32).toFixed(1) + ' ' + (yTop + height * 0.28).toFixed(1) + ', ' +
+         cx.toFixed(1) + ' ' + yTop.toFixed(1) + ' Z';
+    return d;
+  }
+
+  function buildBoughSnow(cx, yTop, halfW, height, tufts, seedNum) {
+    /* Soft accumulated snow resting naturally across upper branch surfaces */
+    var yMid = yTop + height * 0.66;
+    var leftX = cx - halfW * 0.94;
+    var rightX = cx + halfW * 0.94;
+    var d = 'M ' + (cx - halfW * 0.14).toFixed(1) + ' ' + (yTop + height * 0.16).toFixed(1);
+    d += ' Q ' + cx.toFixed(1) + ' ' + (yTop + height * 0.04).toFixed(1) + ', ' + (cx + halfW * 0.16).toFixed(1) + ' ' + (yTop + height * 0.16).toFixed(1);
+    d += ' C ' + (cx + halfW * 0.52).toFixed(1) + ' ' + (yTop + height * 0.44).toFixed(1) + ', ' +
+         (cx + halfW * 0.82).toFixed(1) + ' ' + (yMid + 4).toFixed(1) + ', ' +
+         rightX.toFixed(1) + ' ' + (yTop + height * 0.91).toFixed(1);
+    var lumps = Math.max(4, Math.floor(tufts * 0.7));
+    var span = rightX - leftX;
+    var step = span / lumps;
+    for (var i = 0; i < lumps; i++) {
+      var x0 = rightX - i * step;
+      var xMid = x0 - step * 0.5;
+      var x1 = x0 - step;
+      var arch = Math.sin(((i + 0.5) / lumps) * Math.PI) * 7.5;
+      var jiggle = ((i * 5 + seedNum) % 3 - 1) * 1.6;
+      var lowY = yTop + height * 0.94 + arch + 3.5 + jiggle;
+      var highY = yTop + height * 0.78 + arch * 0.5;
+      d += ' Q ' + xMid.toFixed(1) + ' ' + lowY.toFixed(1) + ', ' + x1.toFixed(1) + ' ' + highY.toFixed(1);
+    }
+    d += ' C ' + (cx - halfW * 0.82).toFixed(1) + ' ' + (yMid + 4).toFixed(1) + ', ' +
+         (cx - halfW * 0.52).toFixed(1) + ' ' + (yTop + height * 0.44).toFixed(1) + ', ' +
+         (cx - halfW * 0.14).toFixed(1) + ' ' + (yTop + height * 0.16).toFixed(1) + ' Z';
+    return d;
+  }
+
+  function buildPineTreeSvg(seed, mirror) {
+    var s = seed;
+    var sNum = s.charCodeAt(0) + (s.charCodeAt(1) || 0);
+    var cx = 110;
+    var tiers = [
+      { y: 158, w: 94, h: 66, tufts: 9, shade: 'deep' },
+      { y: 128, w: 82, h: 58, tufts: 8, shade: 'dark' },
+      { y: 98,  w: 69, h: 52, tufts: 7, shade: 'mid'  },
+      { y: 72,  w: 56, h: 46, tufts: 6, shade: 'mid'  },
+      { y: 49,  w: 42, h: 39, tufts: 5, shade: 'light'},
+      { y: 31,  w: 27, h: 32, tufts: 4, shade: 'light'}
+    ];
+
+    var boughsMarkup = '';
+    for (var i = 0; i < tiers.length; i++) {
+      var t = tiers[i];
+      /* Back shadow foliage for authentic 3D conifer depth */
+      boughsMarkup += '<path d="' + buildBoughPaths(cx, t.y + 4, t.w * 1.03, t.h + 2, t.tufts, sNum + i + 2) + '" fill="url(#lfFirDeep' + s + ')" opacity="0.92"/>';
+      /* Main rich pine needle bough */
+      var fillId = t.shade === 'deep' ? 'lfFirDeep' + s : (t.shade === 'dark' ? 'lfFirDark' + s : (t.shade === 'mid' ? 'lfFirMid' + s : 'lfFirLight' + s));
+      boughsMarkup += '<path d="' + buildBoughPaths(cx, t.y, t.w, t.h, t.tufts, sNum + i) + '" fill="url(#' + fillId + ')"/>';
+      /* Subtle needle highlight strokes along front tips */
+      boughsMarkup += '<path d="' + buildBoughPaths(cx, t.y + 2, t.w * 0.86, t.h * 0.86, t.tufts, sNum + i + 1) + '" fill="url(#lfFirHighlight' + s + ')" opacity="0.26"/>';
+      /* Fresh snow cushion resting on top of the branches */
+      boughsMarkup += '<path d="' + buildBoughSnow(cx, t.y - 1, t.w * 0.94, t.h * 0.72, t.tufts, sNum + i) + '" fill="url(#lfTreeSnow' + s + ')" opacity="' + (0.72 + i * 0.045).toFixed(2) + '"/>';
+    }
+
+    /* Fine pine needle feather strokes at outer silhouette */
+    var needles = [
+      'M34 214 l-9 5 M39 208 l-10 3 M186 214 l9 5 M181 208 l10 3',
+      'M44 176 l-9 4 M176 176 l9 4 M54 142 l-8 4 M166 142 l8 4',
+      'M66 112 l-7 3 M154 112 l7 3 M78 82 l-6 3 M142 82 l6 3'
+    ].join(' ');
+
+    /* Draped warm gold garland strands */
+    var garlands =
+      '<path d="M84 74 Q112 90 137 78" stroke="url(#lfGoldGarland' + s + ')" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.88"/>' +
+      '<path d="M68 112 Q110 134 154 118" stroke="url(#lfGoldGarland' + s + ')" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.86"/>' +
+      '<path d="M51 154 Q110 180 171 160" stroke="url(#lfGoldGarland' + s + ')" stroke-width="2.7" stroke-linecap="round" fill="none" opacity="0.84"/>' +
+      '<path d="M36 196 Q110 222 184 202" stroke="url(#lfGoldGarland' + s + ')" stroke-width="2.8" stroke-linecap="round" fill="none" opacity="0.8"/>';
+
+    /* Glossy 3D glass baubles (red, gold, champagne, ice-blue) */
+    var baubles = [
+      { x: 96,  y: 86,  r: 5.2, g: 'Red' },
+      { x: 126, y: 92,  r: 4.8, g: 'Gold' },
+      { x: 78,  y: 126, r: 5.8, g: 'Gold' },
+      { x: 112, y: 132, r: 6.2, g: 'Red' },
+      { x: 142, y: 128, r: 5.4, g: 'Ice' },
+      { x: 64,  y: 168, r: 6.4, g: 'Red' },
+      { x: 98,  y: 174, r: 6.0, g: 'Ice' },
+      { x: 134, y: 170, r: 6.5, g: 'Gold' },
+      { x: 158, y: 174, r: 5.6, g: 'Red' },
+      { x: 52,  y: 210, r: 6.4, g: 'Gold' },
+      { x: 86,  y: 214, r: 6.8, g: 'Red' },
+      { x: 124, y: 216, r: 6.4, g: 'Gold' },
+      { x: 164, y: 212, r: 6.2, g: 'Ice' }
+    ];
+    var baubleMarkup = baubles.map(function (b) {
+      return (
+        '<g>' +
+          '<rect x="' + (b.x - 1.6).toFixed(1) + '" y="' + (b.y - b.r - 1.8).toFixed(1) + '" width="3.2" height="2.4" rx="0.6" fill="#d4a63a"/>' +
+          '<circle cx="' + b.x + '" cy="' + b.y + '" r="' + b.r + '" fill="url(#lfBauble' + b.g + s + ')"/>' +
+          '<ellipse cx="' + (b.x - b.r * 0.32).toFixed(1) + '" cy="' + (b.y - b.r * 0.34).toFixed(1) + '" rx="' + (b.r * 0.3).toFixed(1) + '" ry="' + (b.r * 0.2).toFixed(1) + '" transform="rotate(-28 ' + (b.x - b.r * 0.32).toFixed(1) + ' ' + (b.y - b.r * 0.34).toFixed(1) + ')" fill="#ffffff" opacity="0.72"/>' +
+        '</g>'
+      );
+    }).join('');
+
+    /* Warm twinkling fairy lights with soft bokeh halos */
+    var lights = [
+      { x: 108, y: 58,  cls: '',                  col: '#fff4c2', halo: 'Warm' },
+      { x: 92,  y: 74,  cls: 'lf-tree-light--2',  col: '#ffd86b', halo: 'Warm' },
+      { x: 126, y: 78,  cls: 'lf-tree-light--3',  col: '#d9f2ff', halo: 'Ice'  },
+      { x: 84,  y: 108, cls: 'lf-tree-light--4',  col: '#fff2b8', halo: 'Warm' },
+      { x: 114, y: 114, cls: '',                  col: '#ffd86b', halo: 'Warm' },
+      { x: 142, y: 112, cls: 'lf-tree-light--2',  col: '#fff4c2', halo: 'Warm' },
+      { x: 60,  y: 148, cls: 'lf-tree-light--3',  col: '#ffd86b', halo: 'Warm' },
+      { x: 92,  y: 152, cls: 'lf-tree-light--4',  col: '#d9f2ff', halo: 'Ice'  },
+      { x: 124, y: 156, cls: '',                  col: '#fff2b8', halo: 'Warm' },
+      { x: 156, y: 152, cls: 'lf-tree-light--2',  col: '#ffd86b', halo: 'Warm' },
+      { x: 46,  y: 192, cls: 'lf-tree-light--4',  col: '#fff2b8', halo: 'Warm' },
+      { x: 76,  y: 196, cls: '',                  col: '#ffd86b', halo: 'Warm' },
+      { x: 108, y: 198, cls: 'lf-tree-light--3',  col: '#fff4c2', halo: 'Warm' },
+      { x: 144, y: 196, cls: 'lf-tree-light--2',  col: '#d9f2ff', halo: 'Ice'  },
+      { x: 174, y: 194, cls: 'lf-tree-light--4',  col: '#ffd86b', halo: 'Warm' }
+    ];
+    var lightMarkup = lights.map(function (l) {
+      return (
+        '<g class="lf-tree-light ' + l.cls + '">' +
+          '<circle cx="' + l.x + '" cy="' + l.y + '" r="10.5" fill="url(#lfHalo' + l.halo + s + ')"/>' +
+          '<circle cx="' + l.x + '" cy="' + l.y + '" r="2.6" fill="' + l.col + '"/>' +
+          '<circle cx="' + l.x + '" cy="' + l.y + '" r="1.2" fill="#ffffff"/>' +
+        '</g>'
+      );
+    }).join('');
+
+    var wrapStart = mirror ? '<g transform="translate(220 0) scale(-1 1)">' : '<g>';
+
     return (
-      '<svg viewBox="0 0 180 230" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+      '<svg viewBox="0 0 220 278" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
         '<defs>' +
-          '<linearGradient id="' + g1 + '" x1="90" y1="20" x2="90" y2="210" gradientUnits="userSpaceOnUse">' +
-            '<stop offset="0%" stop-color="#22684c"/>' +
-            '<stop offset="100%" stop-color="#0f382a"/>' +
+          '<linearGradient id="lfFirDeep' + s + '" x1="110" y1="30" x2="110" y2="236" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#0e3b29"/><stop offset="100%" stop-color="#061d14"/>' +
           '</linearGradient>' +
-          '<linearGradient id="' + g2 + '" x1="90" y1="25" x2="90" y2="180" gradientUnits="userSpaceOnUse">' +
-            '<stop offset="0%" stop-color="#2f8562"/>' +
-            '<stop offset="100%" stop-color="#174d38"/>' +
+          '<linearGradient id="lfFirDark' + s + '" x1="70" y1="50" x2="150" y2="230" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#19593e"/><stop offset="55%" stop-color="#11422e"/><stop offset="100%" stop-color="#09281c"/>' +
           '</linearGradient>' +
-          '<linearGradient id="' + snow + '" x1="90" y1="20" x2="90" y2="180" gradientUnits="userSpaceOnUse">' +
-            '<stop offset="0%" stop-color="#ffffff"/>' +
-            '<stop offset="100%" stop-color="#d9ebff"/>' +
+          '<linearGradient id="lfFirMid' + s + '" x1="80" y1="36" x2="145" y2="195" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#277553"/><stop offset="55%" stop-color="#1a583d"/><stop offset="100%" stop-color="#0e3726"/>' +
+          '</linearGradient>' +
+          '<linearGradient id="lfFirLight' + s + '" x1="90" y1="24" x2="135" y2="120" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#378e66"/><stop offset="60%" stop-color="#236a4a"/><stop offset="100%" stop-color="#144530"/>' +
+          '</linearGradient>' +
+          '<linearGradient id="lfFirHighlight' + s + '" x1="80" y1="26" x2="110" y2="220" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#7cd1a4"/><stop offset="100%" stop-color="#1d5b40"/>' +
+          '</linearGradient>' +
+          '<linearGradient id="lfTreeSnow' + s + '" x1="110" y1="20" x2="110" y2="236" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#ffffff"/><stop offset="62%" stop-color="#eef6ff"/><stop offset="100%" stop-color="#b9d6f4"/>' +
+          '</linearGradient>' +
+          '<linearGradient id="lfTrunk' + s + '" x1="94" y1="220" x2="126" y2="262" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#694127"/><stop offset="50%" stop-color="#4c2c18"/><stop offset="100%" stop-color="#2c170b"/>' +
+          '</linearGradient>' +
+          '<linearGradient id="lfGoldGarland' + s + '" x1="36" y1="74" x2="184" y2="206" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#d49b27"/><stop offset="50%" stop-color="#ffe799"/><stop offset="100%" stop-color="#c48719"/>' +
+          '</linearGradient>' +
+          '<radialGradient id="lfBaubleRed' + s + '" cx="35%" cy="30%" r="70%">' +
+            '<stop offset="0%" stop-color="#ff8599"/><stop offset="45%" stop-color="#d61f3c"/><stop offset="100%" stop-color="#780b1d"/>' +
+          '</radialGradient>' +
+          '<radialGradient id="lfBaubleGold' + s + '" cx="35%" cy="30%" r="70%">' +
+            '<stop offset="0%" stop-color="#fff4c4"/><stop offset="48%" stop-color="#e8ad2e"/><stop offset="100%" stop-color="#8a5607"/>' +
+          '</radialGradient>' +
+          '<radialGradient id="lfBaubleIce' + s + '" cx="35%" cy="30%" r="70%">' +
+            '<stop offset="0%" stop-color="#ffffff"/><stop offset="45%" stop-color="#8acbff"/><stop offset="100%" stop-color="#2c69a8"/>' +
+          '</radialGradient>' +
+          '<radialGradient id="lfHaloWarm' + s + '" cx="50%" cy="50%" r="50%">' +
+            '<stop offset="0%" stop-color="#ffe38a" stop-opacity="0.88"/><stop offset="45%" stop-color="#ffbf47" stop-opacity="0.34"/><stop offset="100%" stop-color="#ffbf47" stop-opacity="0"/>' +
+          '</radialGradient>' +
+          '<radialGradient id="lfHaloIce' + s + '" cx="50%" cy="50%" r="50%">' +
+            '<stop offset="0%" stop-color="#c4ecff" stop-opacity="0.88"/><stop offset="45%" stop-color="#73c2ff" stop-opacity="0.32"/><stop offset="100%" stop-color="#73c2ff" stop-opacity="0"/>' +
+          '</radialGradient>' +
+          '<linearGradient id="lfStarGold' + s + '" x1="94" y1="6" x2="126" y2="38" gradientUnits="userSpaceOnUse">' +
+            '<stop offset="0%" stop-color="#fff8d1"/><stop offset="50%" stop-color="#ffd24c"/><stop offset="100%" stop-color="#cf8711"/>' +
           '</linearGradient>' +
         '</defs>' +
-        /* Trunk + Snow Mound */
-        '<ellipse cx="90" cy="218" rx="68" ry="11" fill="url(#' + snow + ')" opacity="0.82"/>' +
-        '<rect x="78" y="186" width="24" height="32" rx="4" fill="#5c3a21"/>' +
-        /* Bottom Tier */
-        '<path d="M90 108 L162 192 Q90 202 18 192 Z" fill="url(#' + g1 + ')"/>' +
-        '<path d="M90 108 L156 184 C142 188 128 179 114 185 C102 190 92 182 78 186 C64 190 48 181 26 184 Z" fill="url(#' + snow + ')" opacity="0.24"/>' +
-        /* Middle Tier */
-        '<path d="M90 66 L146 142 Q90 151 34 142 Z" fill="url(#' + g2 + ')"/>' +
-        '<path d="M90 66 L142 135 C128 140 116 130 104 136 C91 142 78 132 66 137 C54 141 44 134 38 135 Z" fill="url(#' + snow + ')" opacity="0.32"/>' +
-        /* Top Tier */
-        '<path d="M90 26 L130 92 Q90 100 50 92 Z" fill="url(#' + g2 + ')"/>' +
-        /* Crisp Snow Drifts resting on tiers */
-        '<path d="M90 26 L109 56 C103 60 96 54 90 58 C84 62 77 54 71 57 Z" fill="url(#' + snow + ')" opacity="0.92"/>' +
-        '<path d="M51 90 C62 96 76 89 90 94 C104 99 118 89 129 90 C123 99 109 101 90 101 C71 101 57 98 51 90 Z" fill="url(#' + snow + ')" opacity="0.88"/>' +
-        '<path d="M35 140 C49 147 68 139 90 145 C112 150 131 139 145 140 C138 149 116 152 90 152 C64 152 42 149 35 140 Z" fill="url(#' + snow + ')" opacity="0.85"/>' +
-        /* Star Topper */
-        '<path class="lf-tree-light" d="M90 6 L94 17 L106 18 L97 25 L100 36 L90 29 L80 36 L83 25 L74 18 L86 17 Z" fill="#ffd859" stroke="#fff9d6" stroke-width="1.2" stroke-linejoin="round"/>' +
-        /* Twinkling Garland Bulbs */
-        '<circle class="lf-tree-light" cx="76" cy="74" r="4.2" fill="#ffd86b"/>' +
-        '<circle class="lf-tree-light lf-tree-light--2" cx="106" cy="80" r="4" fill="#ff6b6b"/>' +
-        '<circle class="lf-tree-light lf-tree-light--3" cx="63" cy="118" r="4.5" fill="#9be0ff"/>' +
-        '<circle class="lf-tree-light lf-tree-light--4" cx="92" cy="112" r="4.3" fill="#ffd86b"/>' +
-        '<circle class="lf-tree-light lf-tree-light--2" cx="118" cy="124" r="4.4" fill="#ff7878"/>' +
-        '<circle class="lf-tree-light lf-tree-light--3" cx="50" cy="168" r="4.8" fill="#ffd86b"/>' +
-        '<circle class="lf-tree-light" cx="82" cy="164" r="4.6" fill="#ff6b6b"/>' +
-        '<circle class="lf-tree-light lf-tree-light--4" cx="112" cy="168" r="4.6" fill="#9be0ff"/>' +
-        '<circle class="lf-tree-light lf-tree-light--2" cx="134" cy="176" r="4.5" fill="#ffd86b"/>' +
+        wrapStart +
+          /* Soft Ground Shadow + Fluffy Snow Drift Bank */
+          '<ellipse cx="110" cy="264" rx="88" ry="11" fill="#0f2942" opacity="0.16"/>' +
+          '<path d="M22 263 C44 249, 78 246, 110 250 C142 254, 178 248, 198 263 C176 271, 144 273, 110 273 C76 273, 44 271, 22 263 Z" fill="url(#lfTreeSnow' + s + ')" stroke="#cbe1f7" stroke-width="1"/>' +
+          /* Textured Tree Trunk */
+          '<path d="M97 220 L123 220 L127 258 Q110 263 93 258 Z" fill="url(#lfTrunk' + s + ')"/>' +
+          '<path d="M104 224 L103 256 M113 226 L115 257 M119 224 L121 255" stroke="#261308" stroke-width="1.3" stroke-linecap="round" opacity="0.45"/>' +
+          /* Multi-layered Realistic Pine Boughs + Snow */
+          boughsMarkup +
+          /* Delicate Outer Needle Wisps */
+          '<path d="' + needles + '" stroke="#19593e" stroke-width="2" stroke-linecap="round" opacity="0.72"/>' +
+          /* Draped Gold Garland */
+          garlands +
+          /* Glossy 3D Baubles */
+          baubleMarkup +
+          /* Twinkling Fairy Lights */
+          lightMarkup +
+          /* Radiant Star Topper */
+          '<g class="lf-tree-light">' +
+            '<circle cx="110" cy="21" r="21" fill="url(#lfHaloWarm' + s + ')"/>' +
+            '<path d="M110 3 L114.6 14.5 L127 15.6 L117.5 23.6 L120.4 35.8 L110 29.2 L99.6 35.8 L102.5 23.6 L93 15.6 L105.4 14.5 Z" fill="url(#lfStarGold' + s + ')" stroke="#fffbe6" stroke-width="1.1" stroke-linejoin="round"/>' +
+            '<path d="M110 6 L110 29.2 M96 16.5 L124 16.5" stroke="#ffffff" stroke-width="0.9" opacity="0.55"/>' +
+          '</g>' +
+        '</g>' +
       '</svg>'
     );
   }
@@ -208,11 +388,11 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
       var left = document.createElement('div');
       left.className = 'lf-pine-tree lf-pine-tree--hero-left';
       left.setAttribute('aria-hidden', 'true');
-      left.innerHTML = buildPineTreeSvg('HL');
+      left.innerHTML = buildPineTreeSvg('HL', false);
       var right = document.createElement('div');
       right.className = 'lf-pine-tree lf-pine-tree--hero-right';
       right.setAttribute('aria-hidden', 'true');
-      right.innerHTML = buildPineTreeSvg('HR');
+      right.innerHTML = buildPineTreeSvg('HR', true);
       hero.appendChild(left);
       hero.appendChild(right);
     }
@@ -221,35 +401,123 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
       var cl = document.createElement('div');
       cl.className = 'lf-pine-tree lf-pine-tree--cta-left';
       cl.setAttribute('aria-hidden', 'true');
-      cl.innerHTML = buildPineTreeSvg('CL');
+      cl.innerHTML = buildPineTreeSvg('CL', false);
       var cr = document.createElement('div');
       cr.className = 'lf-pine-tree lf-pine-tree--cta-right';
       cr.setAttribute('aria-hidden', 'true');
-      cr.innerHTML = buildPineTreeSvg('CR');
+      cr.innerHTML = buildPineTreeSvg('CR', true);
       cta.appendChild(cl);
       cta.appendChild(cr);
     }
   }
 
-  /* ---------- Soft Snow Caps on Featured Cards ---------- */
-  function buildSnowCapSvg() {
+  /* ---------- 3D Fallen Snow Drifts & Subtle Icicles on Surfaces ---------- */
+  function buildSnowDriftSvg(id, variant) {
+    if (variant === 'corner') {
+      return (
+        '<svg viewBox="0 0 220 34" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">' +
+          '<defs>' +
+            '<linearGradient id="lfDrift' + id + '" x1="0" y1="0" x2="0" y2="1">' +
+              '<stop offset="0%" stop-color="#ffffff"/>' +
+              '<stop offset="68%" stop-color="#f2f8ff"/>' +
+              '<stop offset="100%" stop-color="#c3ddf7"/>' +
+            '</linearGradient>' +
+            '<linearGradient id="lfIce' + id + '" x1="0" y1="0" x2="0" y2="1">' +
+              '<stop offset="0%" stop-color="#eaf5ff" stop-opacity="0.95"/>' +
+              '<stop offset="100%" stop-color="#8cc4f2" stop-opacity="0.52"/>' +
+            '</linearGradient>' +
+          '</defs>' +
+          /* Delicate translucent icicles hanging below the drift */
+          '<path d="M44 18 L48 32 L52 18 Z M118 16 L121 27 L124 16 Z M162 15 L164.5 24 L167 15 Z" fill="url(#lfIce' + id + ')"/>' +
+          /* Fluffy piled snow mound */
+          '<path d="M2 14 C16 3, 44 1, 72 6 C96 10, 122 3, 152 7 C178 10, 202 8, 218 13 C206 18, 190 15, 174 19 C156 23, 138 15, 118 19 C96 24, 74 16, 52 21 C32 25, 14 19, 2 14 Z" fill="url(#lfDrift' + id + ')" stroke="#cde2f7" stroke-width="1"/>' +
+          /* Bright top specular ridge */
+          '<path d="M16 10 C38 4, 62 5, 86 9 M126 7 C148 5, 170 8, 196 11" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.9"/>' +
+        '</svg>'
+      );
+    }
+
+    if (variant === 'button') {
+      return (
+        '<svg viewBox="0 0 260 22" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">' +
+          '<defs>' +
+            '<linearGradient id="lfDrift' + id + '" x1="0" y1="0" x2="0" y2="1">' +
+              '<stop offset="0%" stop-color="#ffffff"/>' +
+              '<stop offset="72%" stop-color="#edf6ff"/>' +
+              '<stop offset="100%" stop-color="#bedaf5"/>' +
+            '</linearGradient>' +
+          '</defs>' +
+          '<path d="M6 11 C24 2, 54 1, 86 6 C114 10, 148 2, 182 6 C212 9, 238 4, 254 10 C244 15, 224 13, 204 16 C180 19, 154 13, 128 16 C98 19, 68 13, 40 16 C22 18, 12 14, 6 11 Z" fill="url(#lfDrift' + id + ')" stroke="#cbe0f5" stroke-width="0.9"/>' +
+          '<path d="M24 7 C48 4, 72 5, 96 8 M152 6 C178 4, 206 7, 232 8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.95"/>' +
+        '</svg>'
+      );
+    }
+
+    /* Full-width thick fallen snow blanket with fluffy mounds & rounded drips (clean at any width) */
     return (
-      '<svg viewBox="0 0 400 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">' +
-        '<path d="M0 8 C32 1 68 1 104 6 C140 11 174 2 212 6 C250 10 286 1 326 6 C358 10 382 4 400 7 L400 12 C376 16 352 10 326 14 C292 18 260 11 224 14 C186 17 152 10 114 14 C76 17 38 11 0 13 Z" fill="#ffffff" fill-opacity="0.93"/>' +
+      '<svg viewBox="0 0 640 42" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">' +
+        '<defs>' +
+          '<linearGradient id="lfDrift' + id + '" x1="0" y1="0" x2="0" y2="1">' +
+            '<stop offset="0%" stop-color="#ffffff"/>' +
+            '<stop offset="58%" stop-color="#f3f9ff"/>' +
+            '<stop offset="100%" stop-color="#bad6f4"/>' +
+          '</linearGradient>' +
+        '</defs>' +
+        /* Main lush fallen snow drift with soft pillowy drips */
+        '<path d="M0 17 C28 3, 74 1, 124 9 C168 16, 214 2, 272 8 C326 14, 376 1, 434 8 C488 14, 542 2, 598 9 C618 11, 632 13, 640 17 C626 24, 608 19, 588 26 C572 32, 558 21, 538 25 C514 30, 494 20, 466 28 C446 34, 428 21, 404 25 C376 30, 352 19, 322 27 C298 33, 278 21, 252 25 C224 30, 198 19, 168 27 C144 34, 122 21, 96 25 C66 30, 42 20, 18 25 C8 27, 3 22, 0 17 Z" fill="url(#lfDrift' + id + ')" stroke="#c5def6" stroke-width="1"/>' +
+        /* Crisp bright snow crest highlights */
+        '<path d="M26 11 C64 5, 102 6, 144 11 M228 8 C272 5, 312 9, 352 11 M414 8 C462 5, 512 9, 566 8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.96"/>' +
+        /* Tiny snow sparkles */
+        '<circle cx="104" cy="15" r="1.5" fill="#ffffff"/>' +
+        '<circle cx="310" cy="15" r="1.7" fill="#ffffff"/>' +
+        '<circle cx="508" cy="15" r="1.5" fill="#ffffff"/>' +
       '</svg>'
     );
   }
 
+  function attachSnowCap(el, className, id, variant) {
+    if (!el || el.querySelector('.lf-snow-cap')) return;
+    var cap = document.createElement('div');
+    cap.className = 'lf-snow-cap ' + className;
+    cap.setAttribute('aria-hidden', 'true');
+    cap.innerHTML = buildSnowDriftSvg(id, variant);
+    el.appendChild(cap);
+  }
+
   function mountSnowCaps() {
-    var targets = document.querySelectorAll('.lf-hero-stage, .lf-showcase-panel, .lf-anchor-banner, .lf-final-box');
-    targets.forEach(function (el) {
-      if (el.querySelector('.lf-snow-cap')) return;
-      var cap = document.createElement('div');
-      cap.className = 'lf-snow-cap';
-      cap.setAttribute('aria-hidden', 'true');
-      cap.innerHTML = buildSnowCapSvg();
-      el.appendChild(cap);
+    var idx = 0;
+    /* Wide snow blankets on hero stage, showcase panel, YouTube card & closing CTA */
+    document.querySelectorAll('.lf-hero-stage, .lf-showcase-panel, .yt-simple-card, .lf-final-box').forEach(function (el) {
+      attachSnowCap(el, 'lf-snow-cap--wide', 'W' + (++idx), 'wide');
     });
+    /* Snow caps on pricing anchor banner & launch offer card */
+    document.querySelectorAll('.lf-anchor-banner, .pricing-launch-offer').forEach(function (el) {
+      attachSnowCap(el, '', 'M' + (++idx), 'wide');
+    });
+    /* Snow resting on hero CTA & dark App Store / Google Play buttons + header CTA */
+    var heroCta = document.querySelector('.lf-hero .lf-cta-web');
+    if (heroCta) attachSnowCap(heroCta, 'lf-snow-cap--btn', 'B1', 'button');
+    document.querySelectorAll('.lf-hero .lf-store-btn').forEach(function (btn, i) {
+      attachSnowCap(btn, 'lf-snow-cap--btn', 'SB' + (i + 1), 'button');
+    });
+    var headerCta = document.querySelector('.header-cta-pill');
+    if (headerCta) attachSnowCap(headerCta, 'lf-snow-cap--pill', 'HC1', 'button');
+
+    /* Natural corner snow piles on alternating Bento feature cards */
+    var bentoCards = document.querySelectorAll('.lf-bento-card');
+    bentoCards.forEach(function (card, i) {
+      if (i === 0 || i === 2 || i === 4) {
+        attachSnowCap(card, i === 2 ? 'lf-snow-cap--corner-right' : 'lf-snow-cap--corner-left', 'C' + (++idx), 'corner');
+      }
+    });
+
+    /* Subtle snow corner on Pro pricing card (leaves center Popular badge completely clear) */
+    var proCard = document.querySelector('.lf-plan-card--pro');
+    if (proCard) attachSnowCap(proCard, 'lf-snow-cap--corner-right', 'P1', 'corner');
+
+    /* Soft winter snow ridge along the top edge of the footer */
+    var footer = document.querySelector('.site-footer');
+    if (footer) attachSnowCap(footer, 'lf-snow-cap--footer', 'F1', 'wide');
   }
 
   /* ---------- Hero Fino Festive Frosted Mortarboard + Holly & Gold Glints ---------- */
@@ -263,12 +531,12 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
         '</linearGradient>' +
         '<linearGradient id="lfFrostCap" x1="0%" y1="0%" x2="0%" y2="100%">' +
           '<stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>' +
-          '<stop offset="100%" stop-color="#dbeeff" stop-opacity="0.9"/>' +
+          '<stop offset="100%" stop-color="#cfe5fc" stop-opacity="0.94"/>' +
         '</linearGradient>' +
       '</defs>' +
-      /* Crisp snow drift hugging Fino\'s existing mortarboard cap naturally */
-      '<path d="M108 82 C136 60, 170 46, 198 46 C228 46, 258 60, 274 74 C256 76, 236 68, 212 66 C186 64, 152 72, 126 84 Z" fill="url(#lfFrostCap)" stroke="#c7def5" stroke-width="1.5" stroke-linejoin="round"/>' +
-      /* Festive holly leaves + crimson berries pinned neatly on the right side of the cap */
+      /* Crisp snow drift hugging Fino's mortarboard cap naturally */
+      '<path d="M106 83 C135 58, 170 44, 198 44 C229 44, 259 58, 276 74 C258 77, 236 68, 212 66 C186 64, 152 73, 124 85 Z" fill="url(#lfFrostCap)" stroke="#bdd8f4" stroke-width="1.5" stroke-linejoin="round"/>' +
+      /* Festive holly leaves + crimson berries pinned neatly on the cap */
       '<g transform="translate(226 56) rotate(12)">' +
         '<path d="M0 0 C10 -12, 26 -10, 30 0 C20 6, 10 8, 0 0 Z" fill="#1b7f4e" stroke="#0f4d30" stroke-width="1.2"/>' +
         '<path d="M0 2 C-12 -10, -26 -6, -28 4 C-18 9, -8 10, 0 2 Z" fill="#22995f" stroke="#0f4d30" stroke-width="1.2"/>' +
@@ -311,7 +579,7 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
   /* ---------- Apply / Remove Seasonal State ---------- */
   function getDecoratedTargets() {
     return document.querySelectorAll(
-      '.site-header, .launch-promo, .lf-hero-mascot, .preview-mascot, .lf-hero-stage, .lf-cta-web, .conversion-web, .lf-showcase-panel, .lf-plan-card--pro, .lf-final-box, .pricing-launch-offer'
+      '.site-header, .header-cta-pill, .launch-promo, .lf-hero-mascot, .preview-mascot, .lf-hero-stage, .lf-cta-web, .lf-store-btn, .conversion-web, .lf-bento-card, .lf-showcase-panel, .lf-anchor-banner, .lf-plan-card--pro, .yt-simple-card, .lf-final-box, .site-footer, .pricing-launch-offer'
     );
   }
 
@@ -339,26 +607,26 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
   /* ---------- Natural Multi-Depth Snowfall Canvas ---------- */
   function createFlake(randomY) {
     var rRoll = Math.random();
-    var layer = rRoll < 0.45 ? 0 : rRoll < 0.85 ? 1 : 2;
-    var isCrystal = layer === 2 && Math.random() < 0.55;
+    var layer = rRoll < 0.42 ? 0 : rRoll < 0.82 ? 1 : 2;
+    var isCrystal = layer === 2 && Math.random() < 0.58;
     var radius = layer === 0 ? 1.6 + Math.random() * 1.4
-               : layer === 1 ? 2.6 + Math.random() * 1.8
-               : 4.2 + Math.random() * 2.2;
+               : layer === 1 ? 2.6 + Math.random() * 1.9
+               : 4.3 + Math.random() * 2.3;
     return {
       x: Math.random() * state.width,
       y: randomY ? Math.random() * state.height : -16 - Math.random() * 40,
       r: radius,
       layer: layer,
       crystal: isCrystal,
-      vy: (layer === 0 ? 16 : layer === 1 ? 27 : 38) + Math.random() * 14,
+      vy: (layer === 0 ? 15 : layer === 1 ? 26 : 36) + Math.random() * 14,
       driftAmp: (layer === 0 ? 10 : layer === 1 ? 18 : 26) + Math.random() * 10,
       driftFreq: 0.45 + Math.random() * 0.55,
       phase: Math.random() * Math.PI * 2,
       rot: Math.random() * Math.PI * 2,
       rotSpeed: (Math.random() - 0.5) * 0.65,
-      alpha: layer === 0 ? 0.36 + Math.random() * 0.2
-           : layer === 1 ? 0.56 + Math.random() * 0.24
-           : 0.72 + Math.random() * 0.22
+      alpha: layer === 0 ? 0.38 + Math.random() * 0.2
+           : layer === 1 ? 0.58 + Math.random() * 0.24
+           : 0.74 + Math.random() * 0.22
     };
   }
 
@@ -376,7 +644,7 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
 
   function seedParticles() {
     var isMobile = window.innerWidth < 640;
-    var flakeCount = isMobile ? 24 : 42;
+    var flakeCount = isMobile ? 28 : 48;
     var glintCount = isMobile ? 6 : 10;
     state.particles = [];
     state.glints = [];

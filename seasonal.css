@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Lernfino Seasonal Theme — Rich New Year / Winter 2027
+   Lernfino Seasonal Theme — Realistic Winter & New Year 2027
    Self-contained: active ONLY when [data-seasonal="new_year"] is applied.
    Toggle off in 1 line inside seasonal.js (enabled: false) or via ❄️ button.
    ========================================================================== */
@@ -126,108 +126,205 @@
 .lf-banner-flake--end { color: rgba(255, 224, 138, 0.82); animation-delay: -3.2s; }
 @media (max-width: 720px) { .lf-banner-flake { display: none; } }
 
-/* ---------- Snow Caps on Header & Featured Cards ---------- */
+/* ---------- Realistic Fallen Snow Drifts, Frost Caps & Icicles ---------- */
 .site-header[data-seasonal="new_year"] {
-  border-bottom-color: rgba(182, 214, 246, 0.62);
-  box-shadow: 0 6px 22px rgba(120, 168, 224, 0.12);
+  border-bottom-color: rgba(164, 204, 244, 0.72);
+  box-shadow: 0 6px 22px rgba(102, 152, 212, 0.14);
 }
 
 .lf-hero-stage[data-seasonal="new_year"],
 .lf-showcase-panel[data-seasonal="new_year"],
+.lf-anchor-banner[data-seasonal="new_year"],
 .lf-plan-card--pro[data-seasonal="new_year"],
-.lf-final-box[data-seasonal="new_year"] {
+.lf-bento-card[data-seasonal="new_year"],
+.yt-simple-card[data-seasonal="new_year"],
+.lf-final-box[data-seasonal="new_year"],
+.site-footer[data-seasonal="new_year"] {
   position: relative;
+}
+
+/* Ensure snow caps sit cleanly over edges without clipping */
+.lf-hero-stage[data-seasonal="new_year"],
+.lf-showcase-panel[data-seasonal="new_year"],
+.lf-bento-card[data-seasonal="new_year"],
+.lf-plan-card--pro[data-seasonal="new_year"],
+.yt-simple-card[data-seasonal="new_year"] {
+  overflow: visible;
 }
 
 .lf-snow-cap {
   position: absolute;
-  top: -5px;
-  left: 16px;
-  right: 16px;
-  height: 15px;
+  top: -11px;
+  left: 14px;
+  right: 14px;
+  height: 28px;
   pointer-events: none;
-  z-index: 4;
+  z-index: 6;
   overflow: visible;
+}
+
+.lf-snow-cap--wide {
+  top: -13px;
+  left: 18px;
+  right: 18px;
+  height: 32px;
+}
+
+.lf-snow-cap--corner-left {
+  top: -9px;
+  left: 10px;
+  right: auto;
+  width: min(56%, 190px);
+  height: 22px;
+}
+
+.lf-snow-cap--corner-right {
+  top: -9px;
+  left: auto;
+  right: 10px;
+  width: min(54%, 185px);
+  height: 22px;
+}
+
+.lf-snow-cap--btn {
+  top: -7px;
+  left: 10px;
+  right: 10px;
+  height: 15px;
+  z-index: 7;
+}
+
+.lf-snow-cap--pill {
+  top: -6px;
+  left: 10px;
+  right: 10px;
+  height: 12px;
+  z-index: 7;
+}
+
+.lf-store-btn[data-seasonal="new_year"],
+.header-cta-pill[data-seasonal="new_year"] {
+  position: relative;
+  overflow: visible;
+}
+
+.lf-snow-cap--footer {
+  top: -12px;
+  left: 0;
+  right: 0;
+  height: 22px;
+  z-index: 4;
 }
 
 .lf-snow-cap svg {
   width: 100%;
   height: 100%;
   display: block;
-  filter: drop-shadow(0 2px 4px rgba(120, 164, 216, 0.28));
+  overflow: visible;
+  filter: drop-shadow(0 3px 5px rgba(74, 120, 176, 0.28));
 }
 
 [data-theme="dark"] .lf-snow-cap svg {
-  filter: drop-shadow(0 2px 6px rgba(173, 216, 255, 0.35));
+  filter: drop-shadow(0 4px 10px rgba(164, 214, 255, 0.32));
 }
 
-/* ---------- Decorated Snowy Pine Trees with Twinkling Lights ---------- */
+/* Soft frosted rim along top of snow-covered surfaces */
+.lf-hero-stage[data-seasonal="new_year"],
+.lf-showcase-panel[data-seasonal="new_year"],
+.yt-simple-card[data-seasonal="new_year"] {
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.72),
+    0 14px 36px rgba(24, 48, 86, 0.08);
+}
+
+[data-theme="dark"] .lf-hero-stage[data-seasonal="new_year"],
+[data-theme="dark"] .lf-showcase-panel[data-seasonal="new_year"],
+[data-theme="dark"] .yt-simple-card[data-seasonal="new_year"] {
+  box-shadow:
+    inset 0 2px 0 rgba(220, 240, 255, 0.22),
+    0 16px 40px rgba(0, 0, 0, 0.34);
+}
+
+/* ---------- Realistic Multi-Layered Snowy Fir Trees ---------- */
 .lf-pine-tree {
   position: absolute;
-  bottom: -4px;
+  bottom: -6px;
   pointer-events: none;
-  z-index: 1;
+  z-index: 2;
   user-select: none;
+  filter: drop-shadow(0 12px 18px rgba(10, 24, 20, 0.22));
+}
+
+[data-theme="dark"] .lf-pine-tree {
+  filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.55));
+}
+
+.lf-pine-tree svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
 }
 
 .lf-pine-tree--hero-left {
-  left: max(-18px, calc(50% - 700px));
-  width: 152px;
-  opacity: 0.92;
+  left: max(-22px, calc(50% - 730px));
+  width: 184px;
+  opacity: 0.96;
 }
 
 .lf-pine-tree--hero-right {
-  right: max(-18px, calc(50% - 700px));
-  width: 142px;
-  opacity: 0.9;
+  right: max(-22px, calc(50% - 730px));
+  width: 170px;
+  opacity: 0.95;
 }
 
 .lf-pine-tree--cta-left {
-  left: -16px;
-  width: 96px;
-  opacity: 0.72;
+  left: -18px;
+  bottom: -8px;
+  width: 122px;
+  opacity: 0.86;
   z-index: 1;
 }
 
 .lf-pine-tree--cta-right {
-  right: 8px;
-  width: 108px;
-  opacity: 0.9;
+  right: 4px;
+  bottom: -8px;
+  width: 132px;
+  opacity: 0.94;
   z-index: 1;
 }
 
 .lf-tree-light {
-  animation: lf-bulb-twinkle 2.4s ease-in-out infinite;
+  animation: lf-bulb-twinkle 2.6s ease-in-out infinite;
   transform-box: fill-box;
   transform-origin: center;
 }
-.lf-tree-light--2 { animation-delay: -0.7s; animation-duration: 2.9s; }
-.lf-tree-light--3 { animation-delay: -1.4s; animation-duration: 2.1s; }
-.lf-tree-light--4 { animation-delay: -2.0s; animation-duration: 3.2s; }
+.lf-tree-light--2 { animation-delay: -0.75s; animation-duration: 3.1s; }
+.lf-tree-light--3 { animation-delay: -1.45s; animation-duration: 2.3s; }
+.lf-tree-light--4 { animation-delay: -2.1s; animation-duration: 3.4s; }
 
-@media (max-width: 1280px) {
-  .lf-pine-tree--hero-left,
-  .lf-pine-tree--hero-right {
-    width: 108px;
-    opacity: 0.74;
-  }
+@media (max-width: 1320px) {
+  .lf-pine-tree--hero-left { width: 134px; left: -16px; opacity: 0.82; }
+  .lf-pine-tree--hero-right { width: 126px; right: -16px; opacity: 0.82; }
 }
 
 @media (max-width: 980px) {
-  .lf-pine-tree--hero-left { left: -12px; width: 78px; opacity: 0.65; }
-  .lf-pine-tree--hero-right { right: -12px; width: 78px; opacity: 0.65; }
+  .lf-pine-tree--hero-left { left: -18px; width: 96px; opacity: 0.72; }
+  .lf-pine-tree--hero-right { right: -18px; width: 92px; opacity: 0.72; }
   .lf-pine-tree--cta-left,
-  .lf-pine-tree--cta-right { width: 74px; opacity: 0.6; }
+  .lf-pine-tree--cta-right { width: 84px; opacity: 0.68; }
 }
 
 @media (max-width: 560px) {
   .lf-pine-tree--hero-left,
-  .lf-pine-tree--hero-right { width: 62px; opacity: 0.55; }
+  .lf-pine-tree--hero-right { width: 72px; opacity: 0.6; }
   .lf-pine-tree--cta-left,
-  .lf-pine-tree--cta-right { width: 58px; opacity: 0.5; }
+  .lf-pine-tree--cta-right { width: 64px; opacity: 0.55; }
+  .lf-snow-cap--corner-left,
+  .lf-snow-cap--corner-right { height: 18px; top: -7px; }
 }
 
-/* ---------- Hero Fino New Year Hat & Sparkle Overlay ---------- */
+/* ---------- Hero Fino Festive Frosted Mortarboard + Holly & Gold Glints ---------- */
 .lf-fino-overlay {
   position: absolute;
   inset: 0;
@@ -253,37 +350,21 @@
 }
 .lf-fino-flake--2 { animation-delay: -2.5s; }
 
-/* ---------- Hero CTA Festive Sheen ---------- */
+/* ---------- Hero CTA Festive Sheen + Top Snow Accent ---------- */
 .lf-cta-web[data-seasonal="new_year"],
 .conversion-web[data-seasonal="new_year"] {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   box-shadow:
     0 10px 26px rgba(214, 146, 20, 0.34),
     0 0 22px rgba(255, 218, 118, 0.32),
     inset 0 1px 0 rgba(255, 252, 230, 0.72);
 }
 
-.lf-cta-web[data-seasonal="new_year"]::after,
-.conversion-web[data-seasonal="new_year"]::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(115deg, transparent 24%, rgba(255, 255, 255, 0.42) 50%, transparent 76%);
-  transform: translateX(-140%);
-  transition: transform 0.65s ease;
-}
-
-.lf-cta-web[data-seasonal="new_year"]:hover::after,
-.conversion-web[data-seasonal="new_year"]:hover::after {
-  transform: translateX(140%);
-}
-
 /* ---------- Pricing Page Launch Offer Card ---------- */
 .pricing-launch-offer[data-seasonal="new_year"] {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   padding: 16px 20px;
   border-radius: 14px;
   border: 1px solid rgba(255, 214, 112, 0.42);
@@ -309,8 +390,8 @@
   50% { transform: scale(1.18); opacity: 1; }
 }
 @keyframes lf-bulb-twinkle {
-  0%, 100% { opacity: 0.55; transform: scale(0.92); }
-  50% { opacity: 1; transform: scale(1.16); }
+  0%, 100% { opacity: 0.58; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.15); }
 }
 @keyframes lf-gentle-float {
   0%, 100% { transform: translateY(0) rotate(0deg); }
@@ -320,7 +401,6 @@
 /* ---------- Reduced Motion Safety ---------- */
 @media (prefers-reduced-motion: reduce) {
   .launch-promo[data-seasonal="new_year"]::after,
-  .lf-cta-web[data-seasonal="new_year"]::after,
   .lf-banner-flake,
   .lf-garland-bulb,
   .lf-tree-light,
