@@ -1129,6 +1129,23 @@
     }
 
     applySharedI18n();
+
+    // Seasonal theme loader (set enabled: false in seasonal.js to disable completely)
+    var seasonalBase = (document.documentElement.getAttribute("data-base") || "..").replace(/\/+$/, "");
+    if (!document.querySelector('link[data-lf-seasonal]')) {
+      var seasonalCss = document.createElement("link");
+      seasonalCss.rel = "stylesheet";
+      seasonalCss.href = seasonalBase + "/seasonal.css?v=20261225-ny1";
+      seasonalCss.setAttribute("data-lf-seasonal", "css");
+      document.head.appendChild(seasonalCss);
+    }
+    if (!document.querySelector('script[data-lf-seasonal]')) {
+      var seasonalJs = document.createElement("script");
+      seasonalJs.src = seasonalBase + "/seasonal.js?v=20261225-ny1";
+      seasonalJs.defer = true;
+      seasonalJs.setAttribute("data-lf-seasonal", "js");
+      document.body.appendChild(seasonalJs);
+    }
   }
 
   if (typeof document !== "undefined") {

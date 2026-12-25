@@ -986,4 +986,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 5. Initial language render
   setLegalLanguage(detectLegalLang());
+
+  // Seasonal theme loader (set enabled: false in seasonal.js to disable completely)
+  const seasonalBase = (document.documentElement.getAttribute("data-base") || "..").replace(/\/+$/, "");
+  if (!document.querySelector('link[data-lf-seasonal]')) {
+    const seasonalCss = document.createElement("link");
+    seasonalCss.rel = "stylesheet";
+    seasonalCss.href = `${seasonalBase}/seasonal.css?v=20261225-ny1`;
+    seasonalCss.setAttribute("data-lf-seasonal", "css");
+    document.head.appendChild(seasonalCss);
+  }
+  if (!document.querySelector('script[data-lf-seasonal]')) {
+    const seasonalJs = document.createElement("script");
+    seasonalJs.src = `${seasonalBase}/seasonal.js?v=20261225-ny1`;
+    seasonalJs.defer = true;
+    seasonalJs.setAttribute("data-lf-seasonal", "js");
+    document.body.appendChild(seasonalJs);
+  }
 });
