@@ -520,7 +520,7 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
     if (footer) attachSnowCap(footer, 'lf-snow-cap--footer', 'F1', 'wide');
   }
 
-  /* ---------- Hero Fino Festive Frosted Mortarboard + Holly & Gold Glints ---------- */
+  /* ---------- Hero Fino Christmas Beanie Swap + Twinkling Gold Glints ---------- */
   function buildFinoOverlayMarkup() {
     return (
       '<defs>' +
@@ -529,21 +529,7 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
           '<stop offset="50%" stop-color="#ffd15c"/>' +
           '<stop offset="100%" stop-color="#e59e1a"/>' +
         '</linearGradient>' +
-        '<linearGradient id="lfFrostCap" x1="0%" y1="0%" x2="0%" y2="100%">' +
-          '<stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>' +
-          '<stop offset="100%" stop-color="#cfe5fc" stop-opacity="0.94"/>' +
-        '</linearGradient>' +
       '</defs>' +
-      /* Crisp snow drift hugging Fino's mortarboard cap naturally */
-      '<path d="M106 83 C135 58, 170 44, 198 44 C229 44, 259 58, 276 74 C258 77, 236 68, 212 66 C186 64, 152 73, 124 85 Z" fill="url(#lfFrostCap)" stroke="#bdd8f4" stroke-width="1.5" stroke-linejoin="round"/>' +
-      /* Festive holly leaves + crimson berries pinned neatly on the cap */
-      '<g transform="translate(226 56) rotate(12)">' +
-        '<path d="M0 0 C10 -12, 26 -10, 30 0 C20 6, 10 8, 0 0 Z" fill="#1b7f4e" stroke="#0f4d30" stroke-width="1.2"/>' +
-        '<path d="M0 2 C-12 -10, -26 -6, -28 4 C-18 9, -8 10, 0 2 Z" fill="#22995f" stroke="#0f4d30" stroke-width="1.2"/>' +
-        '<circle cx="0" cy="1" r="5" fill="#e11d48" stroke="#fff" stroke-width="1"/>' +
-        '<circle cx="6.5" cy="5.5" r="4.2" fill="#dc2626" stroke="#fff" stroke-width="0.9"/>' +
-        '<circle cx="-5.5" cy="6" r="4" fill="#ef4444" stroke="#fff" stroke-width="0.9"/>' +
-      '</g>' +
       /* Twinkling Gold New Year Stars */
       '<g class="lf-fino-star"><path d="M56 54 L59 65 L70 68 L59 71 L56 82 L53 71 L42 68 L53 65 Z" fill="url(#lfGoldStar)" stroke="#ffffff" stroke-width="1.2"/></g>' +
       '<g class="lf-fino-star lf-fino-star--2"><path d="M302 44 L305 53 L314 56 L305 59 L302 68 L299 59 L290 56 L299 53 Z" fill="url(#lfGoldStar)" stroke="#ffffff" stroke-width="1"/></g>' +
@@ -560,7 +546,16 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
 
   function mountFinoOverlay() {
     var mascot = document.querySelector('.lf-hero-mascot, .preview-mascot');
-    if (!mascot || mascot.querySelector('.lf-fino-overlay')) return;
+    if (!mascot) return;
+    var img = mascot.querySelector('img');
+    if (img) {
+      var curSrc = img.getAttribute('src') || '';
+      if (curSrc.indexOf('02_Fino_Selam_Veriyor.png') !== -1) {
+        if (!img.dataset.lfOrigSrc) img.dataset.lfOrigSrc = curSrc;
+        img.setAttribute('src', curSrc.replace('02_Fino_Selam_Veriyor.png', '02_Fino_Selam_Veriyor_Yilbasi.png'));
+      }
+    }
+    if (mascot.querySelector('.lf-fino-overlay')) return;
     var svg = document.createElementNS(SVG_NS, 'svg');
     svg.setAttribute('class', 'lf-fino-overlay');
     svg.setAttribute('viewBox', '0 0 360 360');
@@ -573,6 +568,11 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
   function unmountAllDecor() {
     document.querySelectorAll('.lf-banner-flake, .lf-banner-garland, .lf-pine-tree, .lf-snow-cap, .lf-fino-overlay').forEach(function (el) {
       el.remove();
+    });
+    document.querySelectorAll('.lf-hero-mascot img, .preview-mascot img').forEach(function (img) {
+      if (img.dataset.lfOrigSrc) {
+        img.setAttribute('src', img.dataset.lfOrigSrc);
+      }
     });
   }
 

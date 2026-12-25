@@ -3864,13 +3864,13 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!document.querySelector('link[data-lf-seasonal]')) {
     const seasonalCss = document.createElement("link");
     seasonalCss.rel = "stylesheet";
-    seasonalCss.href = `${ASSET_BASE}/seasonal.css?v=20261225-ny3`;
+    seasonalCss.href = `${ASSET_BASE}/seasonal.css?v=20261225-ny4`;
     seasonalCss.setAttribute("data-lf-seasonal", "css");
     document.head.appendChild(seasonalCss);
   }
   if (!document.querySelector('script[data-lf-seasonal]')) {
     const seasonalJs = document.createElement("script");
-    seasonalJs.src = `${ASSET_BASE}/seasonal.js?v=20261225-ny3`;
+    seasonalJs.src = `${ASSET_BASE}/seasonal.js?v=20261225-ny4`;
     seasonalJs.defer = true;
     seasonalJs.setAttribute("data-lf-seasonal", "js");
     document.head.appendChild(seasonalJs);
