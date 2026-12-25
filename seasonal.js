@@ -552,7 +552,7 @@ window.LERNFINO_SEASONAL = { id: 'new_year', enabled: true, until: '2027-01-06T0
       var curSrc = img.getAttribute('src') || '';
       if (curSrc.indexOf('02_Fino_Selam_Veriyor.png') !== -1) {
         if (!img.dataset.lfOrigSrc) img.dataset.lfOrigSrc = curSrc;
-        img.setAttribute('src', curSrc.replace('02_Fino_Selam_Veriyor.png', '02_Fino_Selam_Veriyor_Yilbasi.png'));
+        img.setAttribute('src', curSrc.replace('02_Fino_Selam_Veriyor.png', '02_Fino_Selam_Veriyor_Yilbasi.png?v=20261225-ny5'));
       }
     }
     if (mascot.querySelector('.lf-fino-overlay')) return;

@@ -1135,13 +1135,13 @@
     if (!document.querySelector('link[data-lf-seasonal]')) {
       var seasonalCss = document.createElement("link");
       seasonalCss.rel = "stylesheet";
-      seasonalCss.href = seasonalBase + "/seasonal.css?v=20261225-ny4";
+      seasonalCss.href = seasonalBase + "/seasonal.css?v=20261225-ny5";
       seasonalCss.setAttribute("data-lf-seasonal", "css");
       document.head.appendChild(seasonalCss);
     }
     if (!document.querySelector('script[data-lf-seasonal]')) {
       var seasonalJs = document.createElement("script");
-      seasonalJs.src = seasonalBase + "/seasonal.js?v=20261225-ny4";
+      seasonalJs.src = seasonalBase + "/seasonal.js?v=20261225-ny5";
       seasonalJs.defer = true;
       seasonalJs.setAttribute("data-lf-seasonal", "js");
       document.body.appendChild(seasonalJs);
