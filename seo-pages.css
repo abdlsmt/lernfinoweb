@@ -1,0 +1,354 @@
+/* Lernfino SEO Exam Guide Pages — Light & Dark Theme Compatible */
+.seo-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+
+.seo-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--text-muted, #565f70);
+  margin-bottom: 18px;
+}
+.seo-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+.seo-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.seo-hero {
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e7dfd0);
+  border-radius: 22px;
+  padding: 32px 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 28px rgba(24, 30, 41, 0.06);
+}
+[data-theme="dark"] .seo-hero,
+[data-theme="dark"] .seo-card,
+[data-theme="dark"] .seo-faq details,
+[data-theme="dark"] .seo-hub-card {
+  background: #171d29;
+  border-color: #283144;
+  color: #edf1f7;
+}
+
+.seo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(181, 84, 15, 0.12);
+  color: #b5540f;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 14px;
+}
+[data-theme="dark"] .seo-badge {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+}
+
+.seo-hero h1 {
+  font-size: clamp(1.65rem, 3.6vw, 2.35rem);
+  line-height: 1.2;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+
+.seo-lead {
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: var(--text-muted, #475062);
+  margin: 0 0 22px;
+  max-width: 72ch;
+}
+[data-theme="dark"] .seo-lead,
+[data-theme="dark"] .seo-muted {
+  color: #b4bfd2;
+}
+
+.seo-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.seo-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 14px;
+  background: #c85a11;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 0.96rem;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.seo-btn-primary:hover {
+  background: #a8490b;
+  transform: translateY(-1px);
+}
+
+.seo-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: 1px solid var(--border, #d8cfc0);
+  background: transparent;
+  color: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+[data-theme="dark"] .seo-btn-secondary {
+  border-color: #364158;
+}
+.seo-btn-secondary:hover {
+  border-color: #c85a11;
+}
+
+.seo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.seo-card {
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e7dfd0);
+  border-radius: 18px;
+  padding: 22px 22px;
+  margin-bottom: 20px;
+}
+.seo-card h2 {
+  font-size: 1.28rem;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+.seo-card h3 {
+  font-size: 1.04rem;
+  margin: 0 0 8px;
+}
+.seo-card p,
+.seo-card li {
+  line-height: 1.65;
+  font-size: 0.97rem;
+}
+.seo-card ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.seo-card li + li {
+  margin-top: 8px;
+}
+
+.seo-table-wrap {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+.seo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+.seo-table th,
+.seo-table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border, #ebe3d1);
+}
+[data-theme="dark"] .seo-table th,
+[data-theme="dark"] .seo-table td {
+  border-color: #283144;
+}
+.seo-table th {
+  font-weight: 700;
+  background: rgba(181, 84, 15, 0.06);
+}
+[data-theme="dark"] .seo-table th {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.seo-faq {
+  display: grid;
+  gap: 10px;
+}
+.seo-faq details {
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e7dfd0);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+.seo-faq summary {
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.seo-faq summary::after {
+  content: "+";
+  font-size: 1.2rem;
+  color: #c85a11;
+}
+.seo-faq details[open] summary::after {
+  content: "−";
+}
+.seo-faq details p {
+  margin: 12px 0 2px;
+  line-height: 1.62;
+  color: var(--text-muted, #475062);
+}
+[data-theme="dark"] .seo-faq details p {
+  color: #b4bfd2;
+}
+
+.seo-cta-box {
+  background: linear-gradient(135deg, #1b2434 0%, #27344a 100%);
+  color: #fff;
+  border-radius: 22px;
+  padding: 28px 26px;
+  margin: 26px 0;
+}
+.seo-cta-box h2 {
+  color: #fff;
+  margin: 0 0 10px;
+  font-size: 1.4rem;
+}
+.seo-cta-box p {
+  color: #d6dfee;
+  margin: 0 0 18px;
+  line-height: 1.6;
+}
+.seo-cta-box .seo-btn-secondary {
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #fff;
+}
+
+.seo-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+.seo-pill-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border, #e0d6c4);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: inherit;
+  text-decoration: none;
+}
+[data-theme="dark"] .seo-pill-link {
+  border-color: #323e54;
+}
+.seo-pill-link:hover {
+  border-color: #c85a11;
+  color: #c85a11;
+}
+
+.seo-hub-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e7dfd0);
+  border-radius: 18px;
+  padding: 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.seo-hub-card:hover {
+  transform: translateY(-2px);
+  border-color: #c85a11;
+}
+.seo-hub-card h2 {
+  font-size: 1.12rem;
+  margin: 0 0 8px;
+}
+.seo-hub-card p {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 0 0 14px;
+  color: var(--text-muted, #565f70);
+}
+[data-theme="dark"] .seo-hub-card p {
+  color: #b4bfd2;
+}
+.seo-hub-more {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #c85a11;
+}
+
+.seo-lang-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.seo-lang-links a {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid transparent;
+}
+.seo-lang-links a.active {
+  background: rgba(200, 90, 17, 0.14);
+  color: #c85a11;
+  border-color: rgba(200, 90, 17, 0.3);
+}
+
+.seo-note {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-muted, #5c6576);
+  margin-top: 16px;
+}
+
+@media (max-width: 640px) {
+  .site-header .header-actions .seo-btn-primary {
+    display: none;
+  }
+  .seo-lang-links a {
+    padding: 4px 7px;
+    font-size: 0.78rem;
+  }
+  .seo-wrap {
+    padding: 18px 14px 48px;
+  }
+  .seo-hero {
+    padding: 22px 18px;
+  }
+  .seo-card {
+    padding: 18px 16px;
+  }
+  .seo-cta-box {
+    padding: 22px 18px;
+  }
+}
