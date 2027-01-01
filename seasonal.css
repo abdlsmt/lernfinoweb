@@ -152,6 +152,14 @@
   overflow: visible;
 }
 
+.lf-plan-card--pro[data-seasonal="new_year"] .lf-snow-cap {
+  z-index: 2;
+}
+
+.lf-plan-card--pro[data-seasonal="new_year"] .lf-plan-badge {
+  z-index: 8;
+}
+
 .lf-snow-cap {
   position: absolute;
   top: -11px;

@@ -1135,7 +1135,7 @@
     if (!document.querySelector('link[data-lf-seasonal]')) {
       var seasonalCss = document.createElement("link");
       seasonalCss.rel = "stylesheet";
-      seasonalCss.href = seasonalBase + "/seasonal.css?v=20261225-ny5";
+      seasonalCss.href = seasonalBase + "/seasonal.css?v=20270101-ny6";
       seasonalCss.setAttribute("data-lf-seasonal", "css");
       document.head.appendChild(seasonalCss);
     }
