@@ -550,4 +550,446 @@
     <lastmod>2026-12-29</lastmod>
     <priority>0.2</priority>
   </url>
+  <url>
+    <loc>https://lernfino.com/chancenkarte/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/bavarian-grade-sperrkonto/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/a1-artikel-der-die-das/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-artikel-der-die-das/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/a1-artikel-der-die-das/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-artikel-der-die-das/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/a1-artikel-der-die-das/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-artikel-der-die-das/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-artikel-der-die-das/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/a1-satzbau-verbposition/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-satzbau-verbposition/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/a1-satzbau-verbposition/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-satzbau-verbposition/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/a1-satzbau-verbposition/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-satzbau-verbposition/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-satzbau-verbposition/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/a1-trennbare-verben-modalverben/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-trennbare-verben-modalverben/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/a1-trennbare-verben-modalverben/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-trennbare-verben-modalverben/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/a1-trennbare-verben-modalverben/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a1-trennbare-verben-modalverben/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a1-trennbare-verben-modalverben/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/a2-perfekt-haben-sein/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-perfekt-haben-sein/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/a2-perfekt-haben-sein/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-perfekt-haben-sein/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/a2-perfekt-haben-sein/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-perfekt-haben-sein/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-perfekt-haben-sein/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/a2-wechselpraepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-wechselpraepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/a2-wechselpraepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-wechselpraepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/a2-wechselpraepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-wechselpraepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-wechselpraepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/a2-nebensaetze-weil-dass-wenn/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-nebensaetze-weil-dass-wenn/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/a2-nebensaetze-weil-dass-wenn/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-nebensaetze-weil-dass-wenn/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/a2-nebensaetze-weil-dass-wenn/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-nebensaetze-weil-dass-wenn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-nebensaetze-weil-dass-wenn/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/b1-passiv-praesens-praeteritum/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-passiv-praesens-praeteritum/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/b1-passiv-praesens-praeteritum/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-passiv-praesens-praeteritum/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/b1-passiv-praesens-praeteritum/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-passiv-praesens-praeteritum/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-passiv-praesens-praeteritum/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/b1-konjunktiv-2-wuensche-hoeflichkeit/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/b1-konjunktiv-2-wuensche-hoeflichkeit/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/b1-konjunktiv-2-wuensche-hoeflichkeit/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-konjunktiv-2-wuensche-hoeflichkeit/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/b1-relativsaetze-relativpronomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-relativsaetze-relativpronomen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/b1-relativsaetze-relativpronomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-relativsaetze-relativpronomen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/b1-relativsaetze-relativpronomen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-relativsaetze-relativpronomen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-relativsaetze-relativpronomen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/b2-zweiteilige-konnektoren/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b2-zweiteilige-konnektoren/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/b2-zweiteilige-konnektoren/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b2-zweiteilige-konnektoren/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/b2-zweiteilige-konnektoren/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b2-zweiteilige-konnektoren/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b2-zweiteilige-konnektoren/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/b2-verben-mit-praepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b2-verben-mit-praepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/b2-verben-mit-praepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b2-verben-mit-praepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/b2-verben-mit-praepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b2-verben-mit-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b2-verben-mit-praepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/c1-nominalisierung-partizipialattribute/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/c1-nominalisierung-partizipialattribute/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/c1-nominalisierung-partizipialattribute/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/c1-nominalisierung-partizipialattribute/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/c1-nominalisierung-partizipialattribute/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/c1-nominalisierung-partizipialattribute/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/c1-nominalisierung-partizipialattribute/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/a2-dativ-verben-praepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-dativ-verben-praepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/a2-dativ-verben-praepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-dativ-verben-praepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/a2-dativ-verben-praepositionen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/a2-dativ-verben-praepositionen/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/a2-dativ-verben-praepositionen/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/b1-praeteritum-plusquamperfekt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-praeteritum-plusquamperfekt/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/b1-praeteritum-plusquamperfekt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-praeteritum-plusquamperfekt/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/b1-praeteritum-plusquamperfekt/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/b1-praeteritum-plusquamperfekt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/b1-praeteritum-plusquamperfekt/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/grammar/c1-indirekte-rede-konjunktiv-1/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/c1-indirekte-rede-konjunktiv-1/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/tr/gramer/c1-indirekte-rede-konjunktiv-1/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/c1-indirekte-rede-konjunktiv-1/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lernfino.com/de/grammatik/c1-indirekte-rede-konjunktiv-1/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lernfino.com/grammar/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lernfino.com/tr/gramer/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lernfino.com/de/grammatik/c1-indirekte-rede-konjunktiv-1/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lernfino.com/grammar/c1-indirekte-rede-konjunktiv-1/" />
+    <priority>0.7</priority>
+  </url>
 </urlset>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>German Grade Converter (Bavarian Formula) &amp; Sperrkonto Calculator | Lernfino</title>
+  <meta name="description" content="Convert your university GPA to the German 1.0–4.0 grading scale with the official Bavarian Formula (Bayerische Formel) and calculate your Germany Blocked Account (Sperrkonto) amount." />
+  <link rel="canonical" href="https://lernfino.com/bavarian-grade-sperrkonto/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lernfino.com/bavarian-grade-sperrkonto/" />
+  <meta property="og:title" content="German Grade Converter (Bavarian Formula) &amp; Sperrkonto Calculator | Lernfino" />
+  <meta property="og:description" content="Calculate your German university grade (Bayerische Formel) and plan your Blocked Account (Sperrkonto) budget for studying or Chancenkarte in Germany." />
+  <meta property="og:image" content="https://lernfino.com/Lernfino%20Deutsch%20Fox%20Icon.png" />
+  <link rel="icon" type="image/png" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
+  <link rel="apple-touch-icon" href="../Lernfino%20Deutsch%20Fox%20Icon.png" />
+  <link rel="stylesheet" href="../styles.css?v=20261225-v2" />
+  <style>
+    .bv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 12px; }
+    .bv-presets { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+    .bv-big { font-size: 2rem; font-weight: 800; line-height: 1.1; }
+  </style>
+</head>
+<body>
+  <div class="flag-topline" aria-hidden="true">
+    <span class="flag-black"></span><span class="flag-red"></span><span class="flag-gold"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../" class="brand-logo" aria-label="Lernfino Home">
+        <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino Logo" class="brand-img" />
+        <div class="brand-text-wrap"><span class="brand-name">Lernfino</span><span class="brand-badge">Deutsch</span></div>
+      </a>
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <a href="https://app.lernfino.com" class="btn btn-primary btn-sm header-cta" data-bv="cta">Start Free on Web</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="legal-page-header">
+    <div class="legal-header-inner">
+      <a href="../" class="legal-back-link"><span>←</span> <span data-bv="back">Back to Lernfino Home</span></a>
+      <div class="legal-title-wrap">
+        <h1 data-bv="title">German Grade Converter (Bavarian Formula) &amp; Sperrkonto Planner</h1>
+        <p class="legal-subtitle" data-bv="subtitle">Convert your GPA to the German 1.0–4.0 scale (uni-assist / Bayerische Formel) and calculate your Germany Blocked Account (Sperrkonto) budget.</p>
+      </div>
+      <nav class="legal-nav-tabs" aria-label="Lernfino Free Tools" style="flex-wrap:wrap;">
+        <a href="../exam-calculator/" class="legal-nav-tab" data-bv="tabCalc">Exam Score Calculator</a>
+        <a href="../word-counter/" class="legal-nav-tab" data-bv="tabCounter">Schreiben Word Counter</a>
+        <a href="../level-test/" class="legal-nav-tab" data-bv="tabLevel">Placement Level Test</a>
+        <a href="../chancenkarte/" class="legal-nav-tab" data-bv="tabChance">Chancenkarte Points</a>
+        <a href="./" class="legal-nav-tab active" data-bv="tabBavaria">Bavarian Grade &amp; Sperrkonto</a>
+      </nav>
+    </div>
+  </section>
+
+  <main class="legal-main">
+    <div class="legal-container">
+      <div class="tool-stack">
+        <!-- 1. Bavarian Formula -->
+        <div class="legal-card tool-card">
+          <h2 style="margin-top:0;" data-bv="sec1">1. Bavarian Formula (Bayerische Formel) Grade Converter</h2>
+          <p class="tool-module-note" style="margin-bottom:8px;">German Grade = 1 + 3 × (N_max − N_d) / (N_max − N_min)</p>
+          <div class="bv-presets">
+            <button type="button" class="tool-seg-btn active" data-preset="4,2,3.2">4.00 Scale (TR / US)</button>
+            <button type="button" class="tool-seg-btn" data-preset="100,50,80">100 Scale (TR / %)</button>
+            <button type="button" class="tool-seg-btn" data-preset="10,5,8.2">10.0 CGPA (IN / EU)</button>
+            <button type="button" class="tool-seg-btn" data-preset="100,40,70">UK % (40 Pass)</button>
+          </div>
+          <div class="bv-grid">
+            <div><label class="tool-label" for="nMax" data-bv="nMax">Best Possible Grade (N_max)</label><input id="nMax" class="tool-input" type="number" step="0.01" value="4" /></div>
+            <div><label class="tool-label" for="nMin" data-bv="nMin">Minimum Passing Grade (N_min)</label><input id="nMin" class="tool-input" type="number" step="0.01" value="2" /></div>
+            <div><label class="tool-label" for="nGot" data-bv="nGot">Your Grade / GPA (N_d)</label><input id="nGot" class="tool-input" type="number" step="0.01" value="3.2" /></div>
+          </div>
+          <div class="tool-verdict" id="bvResult" aria-live="polite" style="margin-top:16px;"></div>
+        </div>
+
+        <!-- 2. Sperrkonto Calculator -->
+        <div class="legal-card tool-card">
+          <h2 style="margin-top:0;" data-bv="sec2">2. Germany Blocked Account (Sperrkonto) Planner</h2>
+          <div class="bv-presets">
+            <button type="button" class="tool-seg-btn active" data-sperr="992,12" data-bv="spStud">Student / Ausbildung (€992/mo · 12m)</button>
+            <button type="button" class="tool-seg-btn" data-sperr="1091,12" data-bv="spChance">Chancenkarte / Job Seeker (€1,091/mo · 12m)</button>
+            <button type="button" class="tool-seg-btn" data-sperr="992,6" data-bv="spSem">1 Semester (€992/mo · 6m)</button>
+          </div>
+          <div class="bv-grid">
+            <div><label class="tool-label" for="spMonthly" data-bv="spMonthly">Monthly Required Amount (€)</label><input id="spMonthly" class="tool-input" type="number" min="100" step="1" value="992" /></div>
+            <div><label class="tool-label" for="spMonths" data-bv="spMonths">Duration (Months)</label><input id="spMonths" class="tool-input" type="number" min="1" max="24" step="1" value="12" /></div>
+            <div><label class="tool-label" for="spFee" data-bv="spFee">Setup + Monthly Provider Fee (€)</label><input id="spFee" class="tool-input" type="number" min="0" step="1" value="120" /></div>
+            <div><label class="tool-label" for="spFx" data-bv="spFx">Optional EUR → TRY Rate (editable)</label><input id="spFx" class="tool-input" type="number" min="0" step="0.1" value="39.5" /></div>
+          </div>
+          <div class="tool-verdict" id="spResult" aria-live="polite" style="margin-top:16px;"></div>
+          <span class="exam-disclaimer" data-bv="disclaimer">Informational planning tool only. Always verify official BAföG/Sperrkonto thresholds and university-specific grade conversion rules (uni-assist / German embassy) before applying.</span>
+        </div>
+
+        <div class="launch-actions">
+          <a href="https://app.lernfino.com/exams" class="btn btn-primary" data-bv="webCta">Prepare for TestDaF, telc C1 Hochschule &amp; Goethe B2/C1 →</a>
+          <a href="../chancenkarte/" class="btn btn-secondary" data-bv="chanceCta">Check Chancenkarte Points →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="../Lernfino%20Deutsch%20Fox%20Icon.png" alt="Lernfino" class="footer-logo" />
+        <div><strong>Lernfino</strong><p>© 2027 Lernfino · lernfino.com</p></div>
+      </div>
+      <div class="footer-meta">
+        <div class="footer-links">
+          <a href="../grammar/" class="footer-nav-link">Grammar Guides</a><span>·</span>
+          <a href="../exams/" class="footer-nav-link">Exam Guides</a><span>·</span>
+          <a href="../pricing/" class="footer-nav-link">Pricing</a><span>·</span>
+          <a href="../privacy/" class="footer-nav-link">Privacy</a><span>·</span>
+          <a href="mailto:support@lernfino.com" class="footer-nav-link">support@lernfino.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    var T = {
+      en: {
+        cta: "Start Free on Web", back: "Back to Lernfino Home",
+        title: "German Grade Converter (Bavarian Formula) & Sperrkonto Planner",
+        subtitle: "Convert your GPA to the German 1.0–4.0 scale (uni-assist / Bayerische Formel) and calculate your Germany Blocked Account (Sperrkonto) budget.",
+        tabCalc: "Exam Score Calculator", tabCounter: "Schreiben Word Counter", tabLevel: "Placement Level Test", tabChance: "Chancenkarte Points", tabBavaria: "Bavarian Grade & Sperrkonto",
+        sec1: "1. Bavarian Formula (Bayerische Formel) Grade Converter",
+        nMax: "Best Possible Grade (N_max)", nMin: "Minimum Passing Grade (N_min)", nGot: "Your Grade / GPA (N_d)",
+        sec2: "2. Germany Blocked Account (Sperrkonto) Planner",
+        spStud: "Student / Ausbildung (€992/mo · 12m)", spChance: "Chancenkarte / Job Seeker (€1,091/mo · 12m)", spSem: "1 Semester (€992/mo · 6m)",
+        spMonthly: "Monthly Required Amount (€)", spMonths: "Duration (Months)", spFee: "Provider Setup/Service Fee (€)", spFx: "Optional EUR → TRY Rate (editable)",
+        disclaimer: "Informational planning tool only. Always verify official Sperrkonto thresholds and university-specific grade conversion rules with uni-assist or the German embassy.",
+        webCta: "Prepare for TestDaF, telc C1 Hochschule & Goethe B2/C1 →", chanceCta: "Check Chancenkarte Points →",
+        errRange: "Please ensure N_max > N_min and your grade is between N_min and N_max.",
+        gradeLbl: "German Grade: {g} ({word})",
+        gradeSub: "1.0 is the highest German grade; 4.0 is the minimum passing grade. Many competitive Master's programs look for <= 2.5.",
+        spTitle: "Total Blocked Deposit: €{base} (+ €{fee} fee = €{total})",
+        spSub: "Monthly payout: €{m} × {mo} months.{tryPart}"
+      },
+      tr: {
+        cta: "Web’de Ücretsiz Başla", back: "lernfino.com Ana Sayfasına Dön",
+        title: "Bavyera Not Dönüştürücü (Bayerische Formel) & Sperrkonto Hesaplayıcı",
+        subtitle: "Üniversite ortalamanızı (4’lük veya 100’lük) Alman 1,0–4,0 sistemine çevirin ve Almanya Bloke Hesap (Sperrkonto) bütçenizi planlayın.",
+        tabCalc: "Sınav Puan Hesaplayıcı", tabCounter: "Schreiben Kelime Sayacı", tabLevel: "Seviye Tespit Testi", tabChance: "Chancenkarte Puanı", tabBavaria: "Bavyera Notu & Sperrkonto",
+        sec1: "1. Bavyera Formülü (Bayerische Formel) Not Hesaplayıcı",
+        nMax: "En Yüksek Not (N_max)", nMin: "En Düşük Geçer Not (N_min)", nGot: "Sizin Notunuz / AGNO (N_d)",
+        sec2: "2. Almanya Bloke Hesap (Sperrkonto) Planlayıcı",
+        spStud: "Üniversite / Ausbildung (€992/ay · 12 ay)", spChance: "Chancenkarte / İş Arama (€1.091/ay · 12 ay)", spSem: "1 Dönem (€992/ay · 6 ay)",
+        spMonthly: "Aylık Zorunlu Tutar (€)", spMonths: "Süre (Ay)", spFee: "Sağlayıcı Açılış/İşlem Ücreti (€)", spFx: "İsteğe bağlı EUR → TL Kuru",
+        disclaimer: "Yalnızca bilgilendirme ve planlama aracıdır. Güncel Sperrkonto tutarlarını ve üniversitenizin not dönüşüm kuralını başvuru öncesi uni-assist / Alman Konsolosluğu üzerinden doğrulayın.",
+        webCta: "TestDaF, telc C1 Hochschule ve Goethe B2/C1’e Hazırlan →", chanceCta: "Chancenkarte Puanını Hesapla →",
+        errRange: "Lütfen N_max > N_min olduğundan ve notunuzun bu aralıkta yer aldığından emin olun.",
+        gradeLbl: "Alman Not Karşılığı: {g} ({word})",
+        gradeSub: "Alman sisteminde 1,0 en yüksek nottur; 4,0 en düşük geçer nottur. Pek çok yüksek lisans programı <= 2,5 (Gut) ister.",
+        spTitle: "Toplam Bloke Tutar: €{base} (+ €{fee} ücret = €{total})",
+        spSub: "Aylık ödeme: €{m} × {mo} ay.{tryPart}"
+      },
+      de: {
+        cta: "Kostenlos im Web starten", back: "Zurück zur Startseite",
+        title: "Notenumrechner (Bayerische Formel) & Sperrkonto-Rechner",
+        subtitle: "Rechne ausländische Noten ins deutsche 1,0–4,0-System um und plane dein Sperrkonto für Studium oder Chancenkarte.",
+        tabCalc: "Prüfungsrechner", tabCounter: "Schreiben-Wortzähler", tabLevel: "Einstufungstest", tabChance: "Chancenkarte-Rechner", tabBavaria: "Bayerische Formel & Sperrkonto",
+        sec1: "1. Bayerische Formel (Notenumrechnung)",
+        nMax: "Bestmögliche Note (N_max)", nMin: "Bestehensgrenze (N_min)", nGot: "Eigene Note (N_d)",
+        sec2: "2. Sperrkonto-Budgetplaner",
+        spStud: "Studium / Ausbildung (992 €/Mon. · 12 Mon.)", spChance: "Chancenkarte (1.091 €/Mon. · 12 Mon.)", spSem: "1 Semester (992 €/Mon. · 6 Mon.)",
+        spMonthly: "Monatlicher Regelsatz (€)", spMonths: "Laufzeit (Monate)", spFee: "Anbietergebühr (€)", spFx: "Optionaler EUR → TRY Kurs",
+        disclaimer: "Unverbindliches Planungstool. Bitte aktuelle Regelsätze und Umrechnungsregeln direkt bei uni-assist oder der Auslandsvertretung prüfen.",
+        webCta: "Jetzt für TestDaF, telc C1 Hochschule & Goethe B2/C1 üben →", chanceCta: "Chancenkarte-Punkte berechnen →",
+        errRange: "Bitte prüfe, dass N_max > N_min gilt und deine Note dazwischen liegt.",
+        gradeLbl: "Deutsche Note: {g} ({word})",
+        gradeSub: "1,0 ist die Bestnote, 4,0 die Bestehensgrenze. Viele Masterstudiengänge verlangen <= 2,5.",
+        spTitle: "Sperrkonto-Betrag: {base} € (+ {fee} € Gebühr = {total} €)",
+        spSub: "Monatliche Auszahlung: {m} € × {mo} Monate.{tryPart}"
+      }
+    };
+
+    var lang = (navigator.language || "en").toLowerCase().startsWith("tr") ? "tr" : (navigator.language || "en").toLowerCase().startsWith("de") ? "de" : "en";
+
+    function germanWord(g) {
+      if (g <= 1.5) return "Sehr gut";
+      if (g <= 2.5) return "Gut";
+      if (g <= 3.5) return "Befriedigend";
+      return "Ausreichend";
+    }
+
+    function update() {
+      var t = T[lang];
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-bv]").forEach(function (el) {
+        var k = el.getAttribute("data-bv");
+        if (t[k]) el.textContent = t[k];
+      });
+      document.querySelectorAll(".lang-btn").forEach(function (b) {
+        var a = b.getAttribute("data-lang") === lang;
+        b.classList.toggle("active", a);
+        b.setAttribute("aria-pressed", String(a));
+      });
+
+      // Bavarian formula
+      var nMax = Number(document.getElementById("nMax").value);
+      var nMin = Number(document.getElementById("nMin").value);
+      var nGot = Number(document.getElementById("nGot").value);
+      var bv = document.getElementById("bvResult");
+      if (!Number.isFinite(nMax) || !Number.isFinite(nMin) || !Number.isFinite(nGot) || nMax <= nMin || nGot < nMin || nGot > nMax) {
+        bv.className = "tool-verdict is-fail";
+        bv.innerHTML = '<div class="tool-verdict-title">' + t.errRange + "</div>";
+      } else {
+        var g = Math.max(1.0, Math.min(4.0, 1 + 3 * (nMax - nGot) / (nMax - nMin)));
+        var gStr = (Math.floor(g * 100 + 1e-9) / 100).toFixed(2);
+        bv.className = "tool-verdict " + (g <= 2.5 ? "is-pass" : "is-measured");
+        bv.innerHTML = '<div class="tool-verdict-title bv-big"></div><div class="tool-verdict-desc" style="margin-top:6px;"></div>';
+        bv.querySelector(".tool-verdict-title").textContent = t.gradeLbl.replace("{g}", gStr).replace("{word}", germanWord(g));
+        bv.querySelector(".tool-verdict-desc").textContent = t.gradeSub;
+      }
+
+      // Sperrkonto
+      var m = Math.max(0, Number(document.getElementById("spMonthly").value) || 0);
+      var mo = Math.max(1, Number(document.getElementById("spMonths").value) || 1);
+      var fee = Math.max(0, Number(document.getElementById("spFee").value) || 0);
+      var fx = Math.max(0, Number(document.getElementById("spFx").value) || 0);
+      var base = Math.round(m * mo);
+      var total = Math.round(base + fee);
+      var fmtN = function (n) { return n.toLocaleString(lang === "en" ? "en-US" : "de-DE"); };
+      var tryPart = fx > 0 ? " ≈ " + fmtN(Math.round(total * fx)) + " TRY" : "";
+      var sp = document.getElementById("spResult");
+      sp.className = "tool-verdict is-pass";
+      sp.innerHTML = '<div class="tool-verdict-title"></div><div class="tool-verdict-desc" style="margin-top:6px;"></div>';
+      sp.querySelector(".tool-verdict-title").textContent = t.spTitle.replace("{base}", fmtN(base)).replace("{fee}", fmtN(fee)).replace("{total}", fmtN(total));
+      sp.querySelector(".tool-verdict-desc").textContent = t.spSub.replace("{m}", fmtN(m)).replace("{mo}", mo).replace("{tryPart}", tryPart);
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      var themeBtn = document.getElementById("themeToggle");
+      var saved = localStorage.getItem("lernfino-theme");
+      if (saved === "dark" || saved === "light") document.documentElement.setAttribute("data-theme", saved);
+      if (themeBtn) themeBtn.addEventListener("click", function () {
+        var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("lernfino-theme", next);
+      });
+      document.querySelectorAll(".lang-btn").forEach(function (b) {
+        b.addEventListener("click", function () { lang = b.getAttribute("data-lang"); update(); });
+      });
+      document.querySelectorAll("[data-preset]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          document.querySelectorAll("[data-preset]").forEach(function (x) { x.classList.remove("active"); });
+          b.classList.add("active");
+          var p = b.getAttribute("data-preset").split(",");
+          document.getElementById("nMax").value = p[0];
+          document.getElementById("nMin").value = p[1];
+          document.getElementById("nGot").value = p[2];
+          update();
+        });
+      });
+      document.querySelectorAll("[data-sperr]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          document.querySelectorAll("[data-sperr]").forEach(function (x) { x.classList.remove("active"); });
+          b.classList.add("active");
+          var p = b.getAttribute("data-sperr").split(",");
+          document.getElementById("spMonthly").value = p[0];
+          document.getElementById("spMonths").value = p[1];
+          update();
+        });
+      });
+      document.querySelectorAll("input").forEach(function (el) { el.addEventListener("input", update); });
+      update();
+    });
+  })();
+  </script>
+</body>
+</html>
